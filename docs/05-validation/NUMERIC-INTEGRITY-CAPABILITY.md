@@ -25,7 +25,7 @@ Compare the numbers written with digits in an original and a candidate text, and
 | `id` | `CAP-VALIDATE-FACTUAL-STRUCTURED-NUMERIC` |
 | `name` | Numeric integrity of digit-written numbers |
 | `category` | `VALIDATE-FACTUAL-STRUCTURED` |
-| `version` | 0.11.0 |
+| `version` | 0.11.1 |
 | `status` | `EXPERIMENTAL` |
 | `languages` | `EXPERIMENTAL` for the 13 target languages; `unsupported` otherwise |
 | `dependencies` | None |
@@ -52,7 +52,7 @@ Compare the numbers written with digits in an original and a candidate text, and
 
 **Qualifiers (0.10.0):** a phrase directly before a number that bounds or approximates it is read from closed lists for nine languages (`src/text_integrity/number_qualifiers.py`; Polish and Russian since 0.11.0) and assigned one of three classes: about (`circa`, `about`), the number or more (`almeno`, `oltre`, `più di`, `at least`) and the number or less (`fino a`, `meno di`, `quasi`, `up to`). For paired numbers, a change of class fails and is listed in `qualifier_changed`; a qualifier on one side only gives at best `partially measured` and is listed in `qualifier_uncertain`; a change within a class is not reported. Strict and non-strict bounds share a class, so `fino a` and `meno di` are not distinguished. Verbs that qualify a number (`atteindre`, `dépasser`) are not read. The rule is the agent's, on the owner's delegation (`DEC-076`). Since 0.10.2 the lists include comparatives such as `superiore a`, `superiores a`, `supérieur à`, `oberhalb von`, `greater than` and their opposites (`DEC-079`).
 
-**Times (0.11.0):** `14:30`, `14h30` and `22 h 30` are read as times; `14.30` only after a word that introduces a time (`ore`, `alle`, `at`, `um`, `a las`, `om` and others), because otherwise it is a number. Times are compared by hour and minute in `comparison.times`, so `08:30` and `8.30` are equal; a changed time fails.
+**Times (0.11.0):** `14:30`, `14h30` and `22 h 30` are read as times; `14.30` only after a word that introduces a time; since 0.11.1 a time before a full stop (`ore 12.00.`) is read too (`ore`, `alle`, `at`, `um`, `a las`, `om` and others), because otherwise it is a number. Times are compared by hour and minute in `comparison.times`, so `08:30` and `8.30` are equal; a changed time fails.
 
 **Two-part number words (0.11.0):** numbers from 21 to 99 written as one word or with a hyphen are read in Italian (`ventiquattro`, `ventitré`), English (`twenty-four`), French (`vingt-quatre`, `quatre-vingt-deux`), German (`vierundzwanzig`) and Spanish (`veinticuatro`). A percent word after a number word makes it a percentage (`dodici per cento`).
 

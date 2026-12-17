@@ -22,7 +22,7 @@ from typing import Any
 from text_integrity import number_qualifiers, number_words, unit_words
 
 CAPABILITY_ID = "CAP-VALIDATE-FACTUAL-STRUCTURED-NUMERIC"
-CAPABILITY_VERSION = "0.11.0"
+CAPABILITY_VERSION = "0.11.1"
 FAMILY = "VALIDATE-FACTUAL-STRUCTURED"
 DECIMAL_POINT = frozenset({"en", "ja", "zh"})
 DECIMAL_COMMA = frozenset({"de", "es", "fr", "id", "it", "nl", "pl", "pt", "ru", "tr"})
@@ -222,8 +222,8 @@ def _mention_from(match: re.Match[str], language: str, month_index: dict[str, in
 # introduces a time, because 14.30 is otherwise a number.
 _TIME_WORDS = r"(?:ore|alle|dalle|entro le|at|from|until|à|de|vers|um|bis|ab|a las|de las|hasta las|às|das|até às|om|van|tot|o godz\.|godz\.|o|в|с|до)"
 _TIME_COLON = re.compile(r"(?<![\d.,:])(?P<h>[01]?\d|2[0-3]):(?P<m>[0-5]\d)(?![\d:])")
-_TIME_DOT = re.compile(rf"(?i)(?<!\w){_TIME_WORDS}\s+(?P<time>(?P<h>[01]?\d|2[0-3])\.(?P<m>[0-5]\d))(?![\d.,])")
-_TIME_H = re.compile(r"(?<![\d.,])(?P<time>(?P<h>[01]?\d|2[0-3])\s?h\s?(?P<m>[0-5]\d))(?![\d.,])")
+_TIME_DOT = re.compile(rf"(?i)(?<!\w){_TIME_WORDS}\s+(?P<time>(?P<h>[01]?\d|2[0-3])\.(?P<m>[0-5]\d))(?!\d|[.,]\d)")
+_TIME_H = re.compile(r"(?<![\d.,])(?P<time>(?P<h>[01]?\d|2[0-3])\s?h\s?(?P<m>[0-5]\d))(?!\d|[.,]\d)")
 
 
 def find_times(text: str) -> list[tuple[int, int, str, tuple[int, int]]]:

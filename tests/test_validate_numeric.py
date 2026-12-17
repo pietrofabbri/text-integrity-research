@@ -539,3 +539,6 @@ class ReserveFindings(unittest.TestCase):
         self.assertEqual(run("o co najmniej 85%", "o co najwyżej 85%", language="pl")["outcome"], "FAIL")
         self.assertEqual(run("не менее чем на 15%", "не более чем на 15%", language="ru")["outcome"], "FAIL")
 
+    def test_time_at_end_of_sentence(self):
+        self.assertEqual(run("entro le ore 12:00.", "entro le ore 12.00.", language="it")["outcome"], "PASS")
+

@@ -42,7 +42,7 @@ Detect, in sentences that correspond between an original and a candidate text, a
    - **negation:** the number of listed negation words (`non`, `né`, `senza`; `not`, `no`, `never`, `n't`; `ne`, `pas`, `aucun`; `nicht`, `kein`; and so on). Different counts are a change;
    - **modality:** counts of verbs of possibility (`può`, `can`, `peut`, `kann`, `puede`) and of obligation (`deve`, `must`, `doit`, `muss`, `debe`). Different counts per class are a change;
    - **opposites:** a closed list of pairs per language (`prima`/`dopo`, `before`/`after`, `aumento`/`diminuzione`, `increase`/`decrease`, `massimo`/`minimo`). A different count of either side is a change.
-4. **Outcome:** `FAIL` (severity `MAJOR`, `FID-046`) if any aligned pair shows a change; otherwise `partially measured` if some sentences could not be aligned, else `PASS`. The severity and the outcome rule are the agent's proposal under `DEC-080`, awaiting the owner's confirmation (`DEC-004`).
+4. **Outcome:** `FAIL` (severity `MAJOR`, `FID-046`) if any aligned pair shows a change; otherwise `partially measured` if some sentences could not be aligned, else `PASS`. The severity and the outcome rule were proposed under `DEC-080` and decided on the owner's delegation in `DEC-083`.
 
 # 4. Outcomes
 

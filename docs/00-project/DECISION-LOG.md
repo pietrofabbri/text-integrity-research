@@ -5331,3 +5331,106 @@ None new.
 ### Related Decisions
 
 `DEC-075`, `DEC-078`, `DEC-080`, `DEC-081`.
+
+
+---
+
+## DEC-083 — Outcome Rule of the Negation and Modality Check, on Delegation
+
+### Date
+
+2026-11-26 (recorded 2026-12-17)
+
+### Status
+
+ACCEPTED
+
+### Decision
+
+Asked whether a change of a listed negation, modal or opposite should fail with severity `MAJOR` or only be reported (`DEC-080`), the owner answered "non saprei facciamo la cosa che ti sembra più sensata" (2026-11-26). The agent keeps the proposed rule: such a change fails, with severity `MAJOR`.
+
+### Rationale
+
+The owner's lists classify these changes as alterations of meaning (`SENSO`), and the check raised no false signal on the eight reserve cases without such changes (`TRIAL-GIT-HISTORY.md` §24). `MAJOR` keeps them below the `CRITICAL` given to altered figures and dates (`FID-046`). Failing is also what the frozen commit of `DEC-082` already does, so the second reserve series measures the rule as decided.
+
+### Alternatives Considered
+
+Reporting without failing: rejected, because a reversed obligation or a removed negation would then leave the outcome at `PASS`.
+
+### Consequences
+
+No code change. If the second reserve series shows false alarms of this check on its controls, the rule should be reconsidered and the score reported under both rules.
+
+### Affected Areas
+
+`docs/05-validation/POLARITY-MODALITY-CAPABILITY.md`.
+
+### Reversal Conditions
+
+Owner reversal; false alarms on held-out controls.
+
+### Related Research
+
+None applicable.
+
+### Related Questions
+
+None new.
+
+### Related Decisions
+
+`DEC-004`, `DEC-080`, `DEC-082`.
+
+
+---
+
+## DEC-084 — Handoff Without the Conversations; Trial Runner; Numeric Integrity 0.11.1
+
+### Date
+
+2026-12-17
+
+### Status
+
+ACCEPTED
+
+### Decision
+
+On the owner's question whether the project could be resumed by another AI account with no knowledge of it, and his instruction to align everything ("in caso allinea il tutto", 2026-12-17):
+
+1. `docs/00-project/HANDOFF.md` records the current state, the owner's way of working, the rules of work and the procedure for blind and held-out trials; `START-HERE.md` and `README.md` point to it.
+2. `tools/run_trial.py` runs every available capability on text pairs in the owner's format, against any checkout (a frozen commit for held-out runs), printing outcomes, hashes and differences; until now this was done with temporary scripts that were lost when the agent's environment was replaced.
+3. The prompt of the second reserve series is preserved verbatim in `docs/05-validation/prompts/SECOND-RESERVE-SERIES-PROMPT.md`.
+4. Numeric integrity 0.11.1: a time followed by a full stop is read (found while testing the runner).
+
+### Rationale
+
+The conversations with the agent are not stored in the repository, and the agent's working environment is replaced from time to time. Anything needed to continue must therefore be in the repository.
+
+### Alternatives Considered
+
+Exporting the conversations: not possible from the agent's environment, and they would contain the owner's texts, which must not be stored (`ACCEPTANCE-CRITERIA-OPTIONS.md` D4).
+
+### Consequences
+
+The prompts of the 2026-11-12 test kit and of the 2026-11-18 group prompts are not recoverable and are summarised only through the trial records. The time fix is on `main` only; the frozen commit of `DEC-082` is unchanged.
+
+### Affected Areas
+
+`docs/00-project/HANDOFF.md`, `docs/00-project/START-HERE.md`, `README.md`, `tools/run_trial.py`, `tests/test_run_trial.py`, `docs/05-validation/prompts/SECOND-RESERVE-SERIES-PROMPT.md`, `src/text_integrity/validate_numeric.py`, `docs/05-validation/NUMERIC-INTEGRITY-CAPABILITY.md`.
+
+### Reversal Conditions
+
+Owner reversal.
+
+### Related Research
+
+None applicable.
+
+### Related Questions
+
+None new.
+
+### Related Decisions
+
+`DEC-066`, `DEC-075`, `DEC-078`, `DEC-082`, `DEC-083`.
