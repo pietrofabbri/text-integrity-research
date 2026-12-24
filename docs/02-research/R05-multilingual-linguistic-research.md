@@ -597,6 +597,13 @@ here is a requirement (`DEC-009`).
 - **Watermarks.** The audit R-0151 covers eight of the 13 target languages, not
   Italian or German.
 
-No threshold follows for any language, and no capability state changes.
+- **German.** On parliamentary text a zero-shot detector flags 14.0% of
+  human texts by mistake, a trained one 4.3% (R-0123). Texts that mix human
+  and generated passages are the hard case: with them the zero-shot F1 falls
+  from 0.892 to 0.674, for German and English together.
+- **Polish.** Trained classifiers hold on a generator never seen (0.969 to
+  0.968) and lose ten points or more on domains never seen (0.868). No
+  false-positive rate is given (R-0124). INFERENCE: a threshold may need to
+  change with the genre as well as with the language.
 
-**Still unread:** R-0123 (German), R-0124 (Polish).
+No threshold follows for any language, and no capability state changes.

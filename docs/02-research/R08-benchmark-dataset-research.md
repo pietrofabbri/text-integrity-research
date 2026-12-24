@@ -672,6 +672,8 @@ here is a requirement (`DEC-009`).
 | Source | Languages | Size | Useful for | Main limit |
 |---|---|---|---|---|
 | R-0122 | 8, no Italian | 3,456,000 samples | attacks, length, refined text | non-commercial use |
+| R-0123 | German, English | per-domain counts only in a figure | mixed human and generated text, German | mixed licences, some non-commercial |
+| R-0124 | Polish | 64,538 texts, balanced | unseen generators against unseen domains | accuracy only; licence not checked |
 | R-0125† | Italian | 28,403 texts | Italian news | one domain; data terms not verified |
 | R-0126 | 15 in the test, Italian included | 5,296 Italian test texts | comparison across languages | no human Italian text in the training data |
 | R-0129† | not established | 1,260 texts | shortcut control | small |
@@ -682,4 +684,6 @@ here is a requirement (`DEC-009`).
 None was downloaded. Licences must be checked before any use (`Q-007`).
 R-0148 was read in part.
 
-**Still unread:** R-0123 (German), R-0124 (Polish).
+**Clean before measuring.** In R-0123, cleaning the texts lowered a simple
+classifier's F1 by 0.238 on average: part of its success came from
+superficial traces. This agrees with the shortcuts of R-0128 and R-0129.

@@ -7382,13 +7382,35 @@ Large bilingual dataset with several generators and domains. It includes AI
 passages placed inside human-written texts, and deliberately deceptive
 ghostwriting scenarios.
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): human texts from
+seven domains, all older than 2021, and eight generators. Some texts are
+fully generated; in the "fusion" texts up to half of the segments are
+replaced. The best trained baseline (a fine-tuned RoBERTa) reaches a macro
+F1 of 0.892 and a false-positive rate of 0.047 on three classes.
+
+Without training, Binoculars scores F1 0.674 when fusion texts are included
+and 0.892 when they are not; Fast-DetectGPT 0.676 and 0.859. A single score
+therefore does not separate mixed texts from human ones. On German
+parliamentary text Binoculars has a false-positive rate of 0.140, a trained
+model 0.043.
+
+A classifier that sees only surface features reaches 0.706. Cleaning the
+texts lowered the F1 of a simple classifier by 0.238 on average: before it,
+the classifier was reading superficial traces. Ten people judged 20 texts:
+by majority they called every partly generated text human. The authors warn
+against punitive use.
+
 ### Methodology
 
-Dataset construction.
+Dataset construction; zero-shot and trained baselines; surface-feature
+check; small human evaluation.
 
 ### Limitations
 
-Abstract read, full text not read. The abstract reports no detector result.
+Full text read (main body; appendices not read). Zero-shot thresholds were
+fitted on the same domains, so those figures are a best case. The human
+evaluation is small. The number of texts per domain is given only in a
+figure. The paper is not consistent on the size of one of its models.
 
 ### Relevance
 
@@ -7401,11 +7423,12 @@ Research (R05, R08)
 
 ### Reproducibility
 
-Unknown (release terms not stated in the abstract)
+Partial (dataset linked on HuggingFace, not opened; licences differ by
+source, some non-commercial; German news removed for licence reasons)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7441,15 +7464,28 @@ text in Polish: human fragments from 6 domains, 8 generators, over 462K
 generated texts. General-purpose classifiers generalize well to new
 generators but struggle on genres absent from training (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): the eight generators
+are open models. After filtering, which discards 30% to 40% of the generated
+texts, the balanced set holds 64,538 texts, with length matched between the
+two classes.
+
+The best classifier (Gemma 2B, fine-tuned) reaches an accuracy of 0.969 on
+known generators, 0.968 on a generator absent from training and 0.868 on
+domains absent from training (news and parliament). For BERT the figures are
+0.898, 0.899 and 0.759. The loss comes from the change of domain, not of
+generator.
+
 ### Methodology
 
-Dataset construction and preliminary classifier experiments.
+Dataset construction and three trained classifiers, tested on known data, an
+unseen generator and unseen domains.
 
 ### Limitations
 
-Abstract read, full text not read. Experiments are described by the authors
-as preliminary. The "first" claim is theirs; compare R-0052, an earlier
-Polish shared-task system.
+Full text read (main body; appendices not read). Only accuracy is reported,
+no false-positive rate. The authors suggest that Polish may be easier
+because the models write it less well. The "first" claim is theirs; compare
+R-0052, an earlier Polish shared-task system.
 
 ### Relevance
 
@@ -7462,11 +7498,12 @@ Research (R05, R08)
 
 ### Reproducibility
 
-Partial (described as open; licence not checked)
+Partial (data on Zenodo, DOI 10.5281/zenodo.18919631; licence not checked,
+data not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
