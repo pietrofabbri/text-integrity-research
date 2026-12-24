@@ -554,3 +554,42 @@ now assigns real per-language states for factual/claim-consistency
 validation, grounded in R-0109-R-0112 (all 12 non-English languages
 `NOT_SUPPORTED`, English `RESEARCH_ONLY`). The `ARCHITECTURE-MAP.md`
 portion remains deferred for the reason stated above.
+
+---
+
+## DCQ-009 — Propagate the 2026-12-24 Source Update
+
+### Trigger
+
+Registration of R-0122 to R-0150 and publication check of 16 existing
+entries (2026-12-24).
+
+### Source
+
+`RESEARCH-REGISTRY.md`; `KNOWLEDGE-BACKLOG.md` KB-008 to KB-016; `OPEN-QUESTIONS.md`.
+
+### Required Updates
+
+Not yet performed. They wait for a full read of the sources, since only
+abstracts were read:
+
+- R02, R03: short-text limits, spoofing, damage to facts (R-0137 to R-0144);
+- R04, R07, R08: benchmark shortcuts, polished text, drift (R-0127 to R-0134);
+- R05: German, Polish and Italian resources (R-0122 to R-0126);
+- R06, R09: factuality metrics and quantization (R-0146 to R-0150);
+- `DETECTOR-VALIDATION-PROTOCOL.md`: consider a shortcut control and a set of
+  human texts lightly revised with AI;
+- documents that cite R-0063 or R-0066: check venue and title.
+
+### Potentially Affected Areas
+
+02-research, 03-scientific-specification, 05-validation.
+
+### Required Verification
+
+- each updated document cites the `R-` identifier it relies on;
+- no document uses a figure from these entries before the full text is read.
+
+### Status
+
+PENDING
