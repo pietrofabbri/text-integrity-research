@@ -7515,7 +7515,7 @@ trained from scratch on Italian are the hardest to detect, with recall near
 
 ### Methodology
 
-Shared task; not reviewed.
+Shared task with common data and rankings; two sub-tasks.
 
 ### Limitations
 
@@ -7526,8 +7526,8 @@ and 0.178 in the text: recorded as inconsistent, not resolved.
 
 ### Relevance
 
-First shared task found on detection in Italian. High priority for a full
-read, because Italian is the owner's language and a project target.
+First shared task found on detection in Italian, a project target. Compare
+R-0126, where Italian on mixed sources gives much lower results.
 
 ### Potential Project Impact
 
@@ -8075,8 +8075,8 @@ Student research workshop paper.
 
 ### Relevance
 
-Contradicts a generalization of R-0022 to other languages and newer
-detectors. Both findings are preserved, per RESEARCH-MAP.md §22.
+Contradicts a generalization of R-0022 to other languages. For newer detectors
+on English the gap is smaller, but does not disappear. Both findings are preserved, per RESEARCH-MAP.md §22.
 
 ### Potential Project Impact
 
@@ -8615,7 +8615,8 @@ party without the provider's cooperation. English only.
 
 ### Relevance
 
-Addresses the key-agnostic detection question that KB-010 left open. R-0042
+Addresses in part the key-agnostic detection question that KB-010 left open:
+the provider must still cooperate. R-0042
 describes a deployment that can be checked only with the provider's key.
 
 ### Potential Project Impact
