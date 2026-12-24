@@ -539,5 +539,14 @@ here is a requirement (`DEC-009`).
   are 0.008 to 0.070 F1 (R-0135).
 - **Bounding false positives.** Conformal calibration can keep the rate under a
   chosen bound, only if the text resembles the calibration texts (R-0134).
-
-**Still unread:** R-0131.
+- **Evidence for the reader.** In a study with 90 people, accuracy was 54.3%
+  with a score alone, 62.8% with a generic explanation and 74.1% with
+  evidence records. The explanation did not lower false accusations (23.3%
+  and 33.3%); the evidence records gave 17.8% (R-0131). Each group also used
+  a different detector, so the effect of the evidence alone is not isolated.
+- **Mixed and new texts.** Zero-shot scores do not separate mixed texts from
+  human ones (R-0123); trained classifiers lose more on a new domain than on
+  a new generator (R-0124).
+- **Against watermarks.** On short texts automatic detectors find far more
+  than watermark detectors, but the comparison has no human texts and so no
+  false-positive rate (R-0145).

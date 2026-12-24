@@ -517,6 +517,9 @@ here is a requirement (`DEC-009`).
 - **A positive does not identify the author model**, because marks can be
   imitated (R-0140).
 - **A negative on a short or edited text means little** (R-0137†, R-0152).
+- **Length decides.** For most schemes detection stays below 10% under 100
+  words and passes 90% above 450 (R-0145). The unmarked texts of that
+  study were generated too, so it says nothing about human ones.
 - **Tokenization mismatch** between generation and detection is frequent at
   text level and rare at token level; correcting it helps only a little
   (R-0144).
@@ -524,4 +527,4 @@ here is a requirement (`DEC-009`).
 The European code of practice on marking AI content exists in final form and
 is voluntary (R-0153). Its technical content was not read.
 
-**Still unread:** R-0139, R-0143, R-0145.
+**Still unread:** R-0139, R-0143.

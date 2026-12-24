@@ -7956,7 +7956,7 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English.
 
 ### Claims Relevant to Project
 
@@ -7966,15 +7966,27 @@ records had decision accuracy 19.8 points higher than with a score alone and
 11.3 points higher than with score plus explanation; overtrust when the
 detector was wrong was 17.8 and 18.3 points lower (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): 90 participants were
+kept, 30 per group, each judging the same 18 texts. Accuracy was 54.3% with
+a score alone, 62.8% with score and explanation, 74.1% with evidence
+records. People trusted a wrong detector in 64.4%, 65.0% and 46.7% of cases.
+
+False accusations were 23.3%, 33.3% and 17.8%: adding a generic explanation
+to the score raised accuracy but did not lower false accusations. An audit
+found 79 of 90 evidence records (87.8%) fully in order. The authors'
+detector has a mean accuracy of 83.93, the best baseline 77.78.
+
 ### Methodology
 
-Position, system (AGENT-XTrust) and controlled user study.
+Position, system (AGENT-XTrust), detector benchmark on three domains and
+four generators, evidence audit, controlled user study with separate groups.
 
 ### Limitations
 
-Abstract read, full text not read. The evaluated system is the authors' own.
-The study compares complete interface packages, so the effect of a single
-element is not isolated.
+Full text read (main body; appendices not read). The evaluated system is the
+authors' own. Each group saw a different detector as well as a different
+interface, so the effect of the evidence alone is not isolated. Unedited
+texts only; 18 items.
 
 ### Relevance
 
@@ -7987,11 +7999,11 @@ Architecture (REPORTING-ARCHITECTURE); Scientific Specification
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (code linked at github.com/leejamesss/AGENT-XTrust; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8894,7 +8906,7 @@ WATERMARKING, AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English (INFERENCE from the datasets; not stated).
 
 ### Claims Relevant to Project
 
@@ -8903,13 +8915,28 @@ altered text. No detector is best in all scenarios; automatic detectors do
 better on short text, watermark detectors do better against the word-level
 attack.
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): on texts of fewer
+than 100 words watermarks are detected in less than 10% of cases, with one
+exception (about 60% for UPV on the smallest model); above 450 words in more
+than 90%. The trained detector MAGE finds 86% to 98% of the short texts, the
+zero-shot detector Binoculars 55% to 80%.
+
+Replacing letters with look-alikes defeats almost every detector. Against
+misspellings four watermarks hold and the automatic detectors fail. Against
+paraphrase only MAGE holds.
+
 ### Methodology
 
-Six sizes of Qwen2.5, three obfuscation methods, two datasets.
+Qwen2.5 in six sizes (1.5B to 72B), six watermarks, two automatic detectors,
+three alterations; 1,066 short and 1,035 long prompts.
 
 ### Limitations
 
-Abstract read, full text not read. One model family; single author.
+Full text read (main body; appendices not read). No human-written text was
+tested, so there is no false-positive rate: a detector that calls everything
+generated would score well. One watermark (TS) also flags texts without a
+mark, so its robustness is partly an artefact. Most results are readable
+only from plots. One model family; single author.
 
 ### Relevance
 
@@ -8926,7 +8953,7 @@ Unknown (not stated in the abstract)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
