@@ -507,3 +507,36 @@ detection research still measures detector behavior, not ground truth
 about authorship. If anything, §39.3's findings (drift, bias, paraphrase
 fragility, contested theoretical limits) reinforce §38 rather than
 qualify it.
+
+## 39.6 Update of 2026-12-24 — Shortcuts, Polished Text, Drift
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
+tool, so their figures must be rechecked before any normative use. Nothing
+here is a requirement (`DEC-009`).
+
+- **Shortcuts.** Surface features alone reach an AUROC of 0.97 to 0.999 inside
+  three benchmarks and 0.28 to 0.72 across them (R-0128†). Once shortcuts are
+  controlled, a surface-only model falls from 0.884 to 0.528, and existing
+  detectors lose 0.10 to 0.29 on average (R-0129†). The two studies measure
+  different things, but both show that a benchmark score can be inflated.
+- **Polished text.** Detectors tuned to 1% to 8% false positives on untouched
+  human text flag far more once the text is lightly polished: 40.87% for one
+  detector, 32% to 65% for three commercial ones with one polishing model
+  (R-0130). They do not grade the amount of AI use.
+- **Human text by non-native writers.** On manuscripts older than ChatGPT, 13
+  detectors go from 0% to 100% false positives; professional human editing
+  raises the rate of some and lowers that of others (R-0132). In Czech no
+  systematic bias was found, but on the English essays of the earlier study
+  the gap remains: 23.1% against 0% (R-0133).
+- **Drift of generators.** The same detector loses quality between versions of
+  the same model family (R-0127†).
+- **Evasion.** Style transfer defeats most detectors tested; training against
+  it costs 18.7% of accuracy on clean text (R-0136, read in part).
+- **Replication.** A published system could not be replicated exactly; the gaps
+  are 0.008 to 0.070 F1 (R-0135).
+- **Bounding false positives.** Conformal calibration can keep the rate under a
+  chosen bound, only if the text resembles the calibration texts (R-0134).
+
+**Still unread:** R-0131.

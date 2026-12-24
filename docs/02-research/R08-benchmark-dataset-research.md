@@ -660,3 +660,26 @@ own human-text sources under R08 §4/§22.
    topic, to avoid duplicate registry entries — this pass already merged
    what would have been a duplicate into R-0087's existing entry rather
    than creating a new one.
+
+## 69.9 Update of 2026-12-24 — New Benchmarks and Their Coverage
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
+tool, so their figures must be rechecked before any normative use. Nothing
+here is a requirement (`DEC-009`).
+
+| Source | Languages | Size | Useful for | Main limit |
+|---|---|---|---|---|
+| R-0122 | 8, no Italian | 3,456,000 samples | attacks, length, refined text | non-commercial use |
+| R-0125† | Italian | 28,403 texts | Italian news | one domain; data terms not verified |
+| R-0126 | 15 in the test, Italian included | 5,296 Italian test texts | transfer across languages | two classes only |
+| R-0129† | not established | 1,260 texts | shortcut control | small |
+| R-0130 | English | 14.7K from 300 human texts | lightly polished text | few source texts |
+| R-0134 | Chinese, English | 847k texts | calibration of false positives | two languages |
+| R-0148 | 14, Italian included | 63,792 + 2,897 examples | errors at word level | labels from a model |
+
+None was downloaded. Licences must be checked before any use (`Q-007`).
+R-0148 was read in part.
+
+**Still unread:** R-0123 (German), R-0124 (Polish).

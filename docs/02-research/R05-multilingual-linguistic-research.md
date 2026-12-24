@@ -566,3 +566,35 @@ explicit, honestly-recorded gap rather than an assumption.
    not be cited for any specific numeric claim.
 6. The Japanese "best vs. hardest" tension (§47.2) has not been resolved
    and should not be silently picked one way in any downstream document.
+
+## 47.9 Update of 2026-12-24 — Italian and Other Languages
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
+tool, so their figures must be rechecked before any normative use. Nothing
+here is a requirement (`DEC-009`).
+
+- **Italian, news.** In a dedicated shared task the best system reaches an
+  accuracy of 0.946 with 0.5% false positives; models trained from scratch on
+  Italian are caught only about half of the time (R-0125†). One participant
+  reports 76.83% on texts shorter than 128 tokens, mostly missed machine text
+  (R-0154†).
+- **Italian, mixed sources.** In a multilingual task nearly every system stops
+  at 52.9% on Italian (R-0126). The two results are not in contradiction: the
+  first has training data in Italian news, the second tests transfer. Both are
+  kept.
+- **Eight languages under attack.** The benchmark R-0122 covers English,
+  Chinese, Spanish, Arabic, French, Russian, Portuguese and German. **It does
+  not cover Italian, Japanese, Polish, Dutch, Turkish or Indonesian.** Moving a
+  trained detector to a new language costs little with two classes (F1 95.3 to
+  91.4) and much with three (87.10 to 66.28).
+- **Japanese.** 77.0% for the top team of R-0126, on 600 texts.
+- **Non-native writers.** Bias measured in English does not transfer to Czech
+  (R-0133).
+- **Watermarks.** The audit R-0151 covers eight of the 13 target languages, not
+  Italian or German.
+
+No threshold follows for any language, and no capability state changes.
+
+**Still unread:** R-0123 (German), R-0124 (Polish).

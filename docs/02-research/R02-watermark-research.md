@@ -563,3 +563,37 @@ is thin for most of the project's 13 target languages.
    confirmed to exist and be on-topic but not read in full — a follow-up
    pass should read them directly before citing specific findings from
    them.
+
+## 37.6 Update of 2026-12-24 — Short Text, Spoofing, Damage to Facts
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
+tool, so their figures must be rechecked before any normative use. Nothing
+here is a requirement (`DEC-009`).
+
+- **Short text.** At 100 tokens and a false-positive rate of 1%, a common
+  watermark is found in 99% of unedited financial texts, 86% after light
+  edits and 14% to 27% after one paraphrase (R-0137†). On medical summaries of
+  fewer than 100 tokens detection varies from 57% to 9% with the model
+  (R-0142).
+- **Spoofing.** A model trained on the output of a watermarked model imitates
+  its mark: 70% to 99% of its texts are accepted as the victim's in one test.
+  Against another scheme the rate ranges from about 85% to 6%, depending on
+  the dataset (R-0140). A detected mark is therefore not proof of origin.
+- **Damage to facts.** On medical models watermarking lowers judged accuracy
+  by about 11% on average, while automatic consistency metrics barely move
+  (R-0142). A clean metric is not evidence that facts survived.
+- **Removal.** One class of attack, the random walk, succeeds in 26% of cases
+  and in 10% when quality must be kept (R-0138). This limits what R-0096
+  implies in practice; it says nothing on paraphrase or translation.
+- **Language.** In eleven languages detection gaps follow language families,
+  and a threshold set for base models fails for instruction-tuned ones
+  (R-0151). Translation to English and back brings detection in Bangla from
+  about 90% to about 10% (R-0152). Tokenization mismatch at 100 tokens touches
+  10% to 18% of texts, with one model per language (R-0144).
+
+These readings close two items of §37.5: the cross-lingual audit (R-0151) and
+the tokenization paper (R-0144) are now read, as is BanglaLorica (R-0152).
+
+**Still unread:** R-0139, R-0143, R-0145.

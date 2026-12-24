@@ -580,3 +580,25 @@ paper.
 5. As with prior passes, all AUTHOR-REPORTED figures cited above remain
    unverified pending independent replication; none should be cited as
    established fact in a normative document without that verification.
+
+## 58.9 Update of 2026-12-24 — Automatic Measures of Factual Fidelity
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Nothing
+here is a requirement (`DEC-009`).
+
+- **Six metrics under harmless changes.** Scores move when a summary is
+  rephrased without changing its facts. AlignScore and SummaC-ZS are the least
+  reliable; UniEval and MiniCheck are more robust, but fail on logically
+  equivalent negations. The test is in English, on summaries, with altered
+  texts written by a model (R-0146).
+- **Multilingual evaluators.** One method brings an open model to a balanced
+  accuracy of 77% to 79% on average. Its Italian result comes from
+  machine-translated data only (R-0147, read in part).
+- **Labels at word level.** A dataset in 14 languages, Italian included, exists;
+  its labels come from a model and people checked 100 English examples (R-0148,
+  read in part).
+
+None of these compares an original with its revision, which is this project's
+task. The bridging study named in KB-012 is still missing.

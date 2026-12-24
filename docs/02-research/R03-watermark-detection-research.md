@@ -498,3 +498,30 @@ source-paper lineage) was not performed in this pass and remains open.
    or a dedicated follow-up research task.
 3. As in R02 §37.5, all AUTHOR-REPORTED figures cited above (from R-0040,
    R-0041, R-0044) remain unverified pending independent replication.
+
+## 43.7 Update of 2026-12-24 — What Detection Can Conclude
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
+tool, so their figures must be rechecked before any normative use. Nothing
+here is a requirement (`DEC-009`).
+
+- **A threshold is local.** With the threshold unchanged, mean detection falls
+  below 70% in 16 of 18 cases for instruction-tuned models, although the
+  signal is still separable in 197 of 198 (R-0151). A failed detection may be a
+  calibration failure, not an absent mark.
+- **Detection without the key** (§43.2) is possible in one design, with an AUC
+  from 0.83 to above 0.99 by scheme. It needs reference texts from the
+  provider, so it is not independent of the provider (R-0141, read in part).
+- **A positive does not identify the author model**, because marks can be
+  imitated (R-0140).
+- **A negative on a short or edited text means little** (R-0137†, R-0152).
+- **Tokenization mismatch** between generation and detection is frequent at
+  text level and rare at token level; correcting it helps only a little
+  (R-0144).
+
+The European code of practice on marking AI content exists in final form and
+is voluntary (R-0153). Its technical content was not read.
+
+**Still unread:** R-0139, R-0143, R-0145.
