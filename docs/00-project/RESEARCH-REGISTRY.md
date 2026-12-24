@@ -646,6 +646,12 @@ PARTIALLY_RELEVANT — conflict of interest noted; existence of humanizer
 evasion risk is the load-bearing claim, not the specific comparative
 numbers
 
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "DAMAGE: Detecting Adversarially Modified AI
+Generated Text," Proceedings of the 1st Workshop on GenAI Content Detection
+(GenAIDetect), January 2025, https://aclanthology.org/2025.genaidetect-1.9/.
+
 ---
 
 ## R-0012 — Testing of Detection Tools for AI-Generated Text (Independent Multi-Tool Study)
@@ -1271,6 +1277,15 @@ closed/commercial)
 
 REVIEWED
 
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Identifying Bias in Machine-generated Text
+Detection," Proceedings of the 64th Annual Meeting of the Association for
+Computational Linguistics (Volume 1: Long Papers), July 2026,
+https://aclanthology.org/2026.acl-long.109/, DOI
+10.18653/v1/2026.acl-long.109. The abstract confirms the ACL 2026 venue
+already cited.
+
 ---
 
 ## R-0024 — Paraphrasing Evades Detectors of AI-Generated Text, But Retrieval Is an Effective Defense
@@ -1497,6 +1512,14 @@ Available (methodology described)
 ### Status
 
 REVIEWED
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "A Practical Examination of AI-Generated Text
+Detectors for Large Language Models," Findings of the Association for
+Computational Linguistics: NAACL 2025, April 2025,
+https://aclanthology.org/2025.findings-naacl.271/, DOI
+10.18653/v1/2025.findings-naacl.271.
 
 ---
 
@@ -2032,6 +2055,15 @@ Available (methodology described)
 
 REVIEWED
 
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "WaterSeeker: Pioneering Efficient Detection of
+Watermarked Segments in Large Documents," Findings of the Association for
+Computational Linguistics: NAACL 2025, April 2025,
+https://aclanthology.org/2025.findings-naacl.156/, DOI
+10.18653/v1/2025.findings-naacl.156. The published title reads "Pioneering
+Efficient Detection".
+
 ---
 
 ## R-0039 — Watermark Under Fire: A Robustness Evaluation of LLM Watermarking (WaterPark)
@@ -2083,6 +2115,14 @@ Partial (methodology described; specific paraphraser versions matter)
 ### Status
 
 REVIEWED
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Watermark under Fire: A Robustness Evaluation of
+LLM Watermarking," Findings of the Association for Computational
+Linguistics: EMNLP 2025, November 2025,
+https://aclanthology.org/2025.findings-emnlp.1148/, DOI
+10.18653/v1/2025.findings-emnlp.1148.
 
 ---
 
@@ -2381,6 +2421,18 @@ independently re-verified)
 ### Status
 
 REVIEWED — core negative finding credible, proposed-fix figures unverified
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Is Multilingual LLM Watermarking Truly
+Multilingual? Scaling Robustness to 100+ Languages via Back-Translation,"
+Findings of the Association for Computational Linguistics: EMNLP 2026,
+October 2026, https://aclanthology.org/2026.findings-emnlp.1115/, DOI
+10.18653/2026.findings-emnlp.1115. Peer review is now confirmed. The
+published abstract speaks of 126 candidate languages for the
+back-translation search, while this entry says 133: both are preserved, to
+be checked in the full text. The improvement figures (+0.23 AUC, +37 points
+TPR at 1% FPR) are in the published abstract and remain AUTHOR-REPORTED.
 
 ---
 
@@ -2764,6 +2816,15 @@ Available (benchmark released)
 
 PARTIALLY_RELEVANT — peer-review status unconfirmed
 
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "MultiSocial: Multilingual Benchmark of
+Machine-Generated Text Detection of Social-Media Texts," Proceedings of the
+63rd Annual Meeting of the Association for Computational Linguistics (Volume
+1: Long Papers), July 2025, https://aclanthology.org/2025.acl-long.36/, DOI
+10.18653/v1/2025.acl-long.36. This resolves the "peer-review status
+unconfirmed" note in the Limitations and Status sections.
+
 ---
 
 ## R-0051 — CEAID: Benchmark of Multilingual Machine-Generated Text Detection Methods for Central European Languages
@@ -2822,6 +2883,16 @@ Unknown (not confirmed in this pass)
 ### Status
 
 UNREVIEWED — requires follow-up direct read
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "CEAID: Benchmark of Multilingual
+Machine-Generated Text Detection Methods for Central European Languages,"
+Findings of the Association for Computational Linguistics: ACL 2026, July
+2026, https://aclanthology.org/2026.findings-acl.1458/, DOI
+10.18653/v1/2026.findings-acl.1458. The published abstract confirms the
+finding on supervised fine-tuned detectors. The language list and figures
+still require a full read.
 
 ---
 
@@ -3003,6 +3074,16 @@ Partial (benchmark described, release status not confirmed)
 ### Status
 
 PARTIALLY_RELEVANT — preprint, not independently verified
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "C-ReD: A Comprehensive Chinese Benchmark for
+AI-Generated Text Detection Derived from Real-World Prompts," Findings of
+the Association for Computational Linguistics: ACL 2026, July 2026,
+https://aclanthology.org/2026.findings-acl.2119/, DOI
+10.18653/v1/2026.findings-acl.2119. This resolves the "preprint" note in the
+Status section. The published abstract also reports generalization to unseen
+LLMs and external Chinese datasets (AUTHOR-REPORTED).
 
 ---
 
@@ -3557,6 +3638,16 @@ Unknown (not confirmed in this pass)
 
 PARTIALLY_RELEVANT — to-appear, narrow language set
 
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Linguistics-Aware Non-Distortionary LLM
+Watermarking," Proceedings of the 2026 Conference on Empirical Methods in
+Natural Language Processing, October 2026,
+https://aclanthology.org/2026.emnlp-main.1203/, DOI
+10.18653/2026.emnlp-main.1203. **Correction:** the venue is EMNLP 2026, not
+ACL 2026 as written in the Citation and Limitations sections; the ACL 2026
+paper of the same group is R-0064. This resolves the "to-appear" note.
+
 ---
 
 ## R-0064 — STELA: A Linguistics-Aware LLM Watermarking via Syntactic Predictability
@@ -3614,6 +3705,15 @@ Unknown (not confirmed in this pass)
 ### Status
 
 PARTIALLY_RELEVANT — narrow language set, same-group as R-0063
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "A Linguistics-Aware LLM Watermarking via
+Syntactic Predictability," Proceedings of the 64th Annual Meeting of the
+Association for Computational Linguistics (Volume 1: Long Papers), July
+2026, https://aclanthology.org/2026.acl-long.2115/, DOI
+10.18653/v1/2026.acl-long.2115. Peer review is confirmed. The languages
+named in the published abstract are English, Chinese and Korean.
 
 ---
 
@@ -3746,6 +3846,17 @@ Partial (methodology described)
 ### Status
 
 RELEVANT
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Evaluating the Robustness and Accuracy of Text
+Watermarking Under Real-World Cross-Lingual Manipulations," Findings of the
+Association for Computational Linguistics: EMNLP 2025, November 2025,
+https://aclanthology.org/2025.findings-emnlp.390/, DOI
+10.18653/v1/2025.findings-emnlp.390. This resolves the "venue not confirmed"
+note. The title changed between versions: version 2 of arXiv:2502.16699
+carries the published title, according to a search result (arXiv itself was
+not reachable). This is the same work and not a new source.
 
 ---
 
@@ -4231,6 +4342,16 @@ Unknown (not confirmed in this pass)
 
 RELEVANT
 
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Detector-Evasive LLM Paraphrasing via
+Constrained Policy Optimization," Findings of the Association for
+Computational Linguistics: EMNLP 2026, October 2026,
+https://aclanthology.org/2026.findings-emnlp.1361/, DOI
+10.18653/2026.findings-emnlp.1361. This resolves the "preprint, not
+independently reviewed" note as regards peer review; replication is still
+missing.
+
 ---
 
 ## R-0075 — The Mark Fades: Adaptive Evolutionary Paraphrase-based Attack against LLM Watermarks
@@ -4291,6 +4412,17 @@ Unknown (not confirmed in this pass)
 ### Status
 
 RELEVANT
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "The Mark Fades: Adaptive Evolutionary
+Paraphrase-based Attack against LLM Watermarks," Findings of the Association
+for Computational Linguistics: ACL 2026, July 2026,
+https://aclanthology.org/2026.findings-acl.459/, DOI
+10.18653/v1/2026.findings-acl.459. Bibliographic record now captured. The
+published abstract reports "over 90%" attack success, while this entry says
+"near-100%" at moderate settings: both are preserved, to be checked in the
+full text.
 
 ---
 
@@ -4469,6 +4601,17 @@ Unknown (not confirmed in this pass)
 ### Status
 
 RELEVANT
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "From 'May' to 'Is': Certainty Distortion in
+Language Model Rewriting," Proceedings of the 2026 Conference on Empirical
+Methods in Natural Language Processing, October 2026,
+https://aclanthology.org/2026.emnlp-main.931/, DOI
+10.18653/2026.emnlp-main.931. Peer review is confirmed. The abstract
+confirms the 1.5-2x asymmetry and the increase from 20% to 40% over five
+iterations in the medical domain. It adds that prompt-based interventions
+reduce the distortion without eliminating it.
 
 ---
 
@@ -5237,6 +5380,14 @@ Unknown (not confirmed in this pass)
 ### Status
 
 RELEVANT
+
+### Update (2026-12-24, publication check)
+
+Publisher record verified: "Spotlights and Blindspots: Evaluating
+Machine-Generated Text Detection," Proceedings of the Fifteenth Language
+Resources and Evaluation Conference, May 2026,
+https://aclanthology.org/2026.lrec-1.329/, DOI 10.63317/3mzmq2zqni35. This
+resolves the "preprint" note in the Limitations section.
 
 ---
 
@@ -7085,6 +7236,1775 @@ Available (open weights, community-maintained conversion).
 ### Status
 
 RELEVANT — corroborating evidence
+
+---
+
+# Targeted Update of 2026-12-24 (R-0122 to R-0150)
+
+Scope: peer-reviewed work of 2025-2026 on detection, watermarking and the
+fidelity questions of KB-008 to KB-015. Titles were searched by keyword in
+the publisher metadata of the ACL Anthology; the selection is not a
+systematic review.
+
+**What was verified.** Title, authors, venue, date, pages and DOI of every
+entry were read in the publisher's own metadata (repository
+`acl-org/acl-anthology`, commit `52af33d`), together with the abstract.
+**What was not.** The full texts were not reachable from the session. Every
+claim below therefore comes from an abstract, is AUTHOR-REPORTED, and must
+be checked against the full text before a normative document relies on it.
+'Not stated in the abstract' does not mean absent from the paper.
+
+---
+
+## R-0122 — DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection
+
+### Citation
+
+Junchao Wu, Yefeng Liu, Chenyu Zhu, Hao Zhang, Zeyu Wu, Tianqi Shi, Yichao
+Du, Longyue Wang, Weihua Luo, Jinsong Su, Derek F. Wong. "DetectRL-X:
+Towards Reliable Multilingual and Real-World LLM-Generated Text Detection."
+Proceedings of the 64th Annual Meeting of the Association for Computational
+Linguistics (Volume 1: Long Papers), July 2026, pp. 38247-38294.
+
+### Source
+
+https://aclanthology.org/2026.acl-long.1773/ ; DOI 10.18653/v1/2026.acl-long.1773
+
+### Publication Date
+
+2026-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL
+
+### Languages
+
+8 languages; the abstract does not name them.
+
+### Claims Relevant to Project
+
+Multilingual detection benchmark: 8 languages, 6 domains, 4 commercial LLMs.
+It includes AI-assisted writing (polishing, expanding, condensing) and
+paraphrasing and perturbation attacks. The abstract reports that performance
+depends on domain, generator, attack, text length and refinement operation,
+differently by language.
+
+### Methodology
+
+Benchmark construction and detector evaluation across 8 dimensions.
+
+### Limitations
+
+Abstract read, full text not read. No per-language figure is given in the
+abstract.
+
+### Relevance
+
+Most recent peer-reviewed multilingual detection benchmark found in this
+pass; candidate source for Q-004 and KB-008 once its language list and
+tables are read.
+
+### Potential Project Impact
+
+Research (R04, R05, R08); Validation (benchmark choice)
+
+### Reproducibility
+
+Unknown (release not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0123 — GhostWriter: Hidden AI-Generated Texts over Multiple Languages, Domains and Generators
+
+### Citation
+
+Manuel Schaaf, Kevin Bönisch, Alexander Mehler. "GhostWriter: Hidden
+AI-Generated Texts over Multiple Languages, Domains and Generators."
+Proceedings of the Fifteenth Language Resources and Evaluation Conference,
+May 2026, pp. 10497-10516.
+
+### Source
+
+https://aclanthology.org/2026.lrec-1.823/ ; DOI 10.63317/57fd7juh5zek
+
+### Publication Date
+
+2026-05 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL
+
+### Languages
+
+German, English.
+
+### Claims Relevant to Project
+
+Large bilingual dataset with several generators and domains. It includes AI
+passages placed inside human-written texts, and deliberately deceptive
+ghostwriting scenarios.
+
+### Methodology
+
+Dataset construction.
+
+### Limitations
+
+Abstract read, full text not read. The abstract reports no detector result.
+
+### Relevance
+
+Dedicated German detection resource; German was among the languages with
+thin evidence in KB-008.
+
+### Potential Project Impact
+
+Research (R05, R08)
+
+### Reproducibility
+
+Unknown (release terms not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0124 — Śmigiel Dataset: Laying Foundations for Investigating Machine-Generated Text Detection in Polish
+
+### Citation
+
+Jakub Strebeyko, Alina Wróblewska, Piotr Przybyła. "Śmigiel Dataset: Laying
+Foundations for Investigating Machine-Generated Text Detection in Polish."
+Proceedings of the Fifteenth Language Resources and Evaluation Conference,
+May 2026, pp. 10556-10568.
+
+### Source
+
+https://aclanthology.org/2026.lrec-1.828/ ; DOI 10.63317/3p7ghe9pfm8v
+
+### Publication Date
+
+2026-05 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL
+
+### Languages
+
+Polish.
+
+### Claims Relevant to Project
+
+Presented by its authors as the first open dataset for machine-generated
+text in Polish: human fragments from 6 domains, 8 generators, over 462K
+generated texts. General-purpose classifiers generalize well to new
+generators but struggle on genres absent from training (AUTHOR-REPORTED).
+
+### Methodology
+
+Dataset construction and preliminary classifier experiments.
+
+### Limitations
+
+Abstract read, full text not read. Experiments are described by the authors
+as preliminary. The "first" claim is theirs; compare R-0052, an earlier
+Polish shared-task system.
+
+### Relevance
+
+Dedicated Polish evidence for KB-008 and Q-004; separates generator shift
+from genre shift.
+
+### Potential Project Impact
+
+Research (R05, R08)
+
+### Reproducibility
+
+Partial (described as open; licence not checked)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0125 — DeSegMa-IT at EVALITA 2026: Overview of the "Detection and Segmentation of Machine Generated Texts in Italian"
+
+### Citation
+
+Giovanni Puccetti, Andrea Pedrotti, Andrea Esuli. "DeSegMa-IT at EVALITA
+2026: Overview of the "Detection and Segmentation of Machine Generated Texts
+in Italian"." Proceedings of the Ninth Evaluation Campaign of Natural
+Language Processing and Speech Tools for Italian. Final Workshop (EVALITA
+2026), February 2026, pp. 27-41.
+
+### Source
+
+https://aclanthology.org/2026.evalita-1.5/ ; no DOI in the publisher record
+
+### Publication Date
+
+2026-02 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL
+
+### Languages
+
+Italian.
+
+### Claims Relevant to Project
+
+Overview paper of an EVALITA 2026 shared task on detecting and segmenting
+machine-generated text in Italian. The publisher record has no abstract, so
+no content or result is recorded here.
+
+### Methodology
+
+Shared task; not reviewed.
+
+### Limitations
+
+Only the bibliographic record was verified. Task design, data and results:
+TO BE VERIFIED.
+
+### Relevance
+
+First shared task found on detection in Italian. High priority for a full
+read, because Italian is the owner's language and a project target.
+
+### Potential Project Impact
+
+Research (R05); Q-004
+
+### Reproducibility
+
+Unknown
+
+### Status
+
+UNREVIEWED — record verified, content TO BE VERIFIED
+
+---
+
+## R-0126 — GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human
+
+### Citation
+
+Yuxia Wang, Artem Shelmanov, Jonibek Mansurov, Akim Tsvigun, Vladislav
+Mikhailov, Rui Xing, et al. (26 authors). "GenAI Content Detection Task 1:
+English and Multilingual Machine-Generated Text Detection: AI vs. Human."
+Proceedings of the 1st Workshop on GenAI Content Detection (GenAIDetect),
+January 2025, pp. 244-261.
+
+### Source
+
+https://aclanthology.org/2025.genaidetect-1.27/ ; no DOI in the publisher record
+
+### Publication Date
+
+2025-01 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL, EVALUATION
+
+### Languages
+
+English and a multilingual subtask; the abstract does not list the
+languages.
+
+### Claims Relevant to Project
+
+Overview of a shared task on binary detection, with a monolingual English
+subtask (36 teams) and a multilingual subtask (27 teams).
+
+### Methodology
+
+Shared task with common data and rankings.
+
+### Limitations
+
+Abstract read, full text not read. The abstract gives no score.
+
+### Relevance
+
+Multi-team comparison on common data, which KB-008 names as missing outside
+English.
+
+### Potential Project Impact
+
+Research (R04, R05, R08)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0127 — EvoBench: Towards Real-world LLM-Generated Text Detection Benchmarking for Evolving Large Language Models
+
+### Citation
+
+Xiao Yu, Yi Yu, Dongrui Liu, Kejiang Chen, Weiming Zhang, Nenghai Yu, Jing
+Shao. "EvoBench: Towards Real-world LLM-Generated Text Detection
+Benchmarking for Evolving Large Language Models." Findings of the
+Association for Computational Linguistics: ACL 2025, July 2025, pp.
+14605-14620.
+
+### Source
+
+https://aclanthology.org/2025.findings-acl.754/ ; DOI 10.18653/v1/2025.findings-acl.754
+
+### Publication Date
+
+2025-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Dynamic benchmark covering 7 LLM families and 29 versions, both updates over
+time and derived models (fine-tuning, pruning). All 14 detection methods
+tested struggle to generalize to evolving LLMs (AUTHOR-REPORTED).
+
+### Methodology
+
+Benchmark plus a metric of generalization across versions of the same model
+family.
+
+### Limitations
+
+Abstract read, full text not read. Measures drift of the generating models,
+not drift of the detectors themselves.
+
+### Relevance
+
+Direct evidence for Q-006: a detector result ages when generators are
+updated, even if the detector does not change. Supports DEC-007.
+
+### Potential Project Impact
+
+Research (R04, R07); Validation (re-evaluation triggers)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0128 — Formatting and Surface Feature Confounds in AI Text Detection: A Clever Hans Effect
+
+### Citation
+
+Koel Dutta Chowdhury, Cristina España-Bonet, Josef Van Genabith. "Formatting
+and Surface Feature Confounds in AI Text Detection: A Clever Hans Effect."
+Findings of the Association for Computational Linguistics: EMNLP 2026,
+October 2026, pp. 22266-22277.
+
+### Source
+
+https://aclanthology.org/2026.findings-emnlp.1051/ ; DOI 10.18653/2026.findings-emnlp.1051
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Surface form alone strongly separates human from machine text in three
+detection benchmarks, but the learned patterns differ between benchmarks.
+Detector scores are substantially predictable from surface form, although
+detectors keep some signal beyond it. Benchmark performance alone does not
+show a stable, transferable signal of machine generation.
+
+### Methodology
+
+Surface-feature classifiers and controlled reformatting on three benchmarks.
+
+### Limitations
+
+Abstract read, full text not read. Three benchmarks. Causal effects are
+described as partial and detector-specific.
+
+### Relevance
+
+Direct evidence for Q-003: a good benchmark score is not sufficient
+evidence. Consistent with R-0087 (benchmark contamination) and R-0089.
+
+### Potential Project Impact
+
+Research (R07, R08); Validation (detector protocol)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0129 — Shortcut-Controlled Evaluation for AI-Generated Text Detection
+
+### Citation
+
+Hee-Young Jung, Jae-Eon Ahn, Seong-Jin Park, Kang-Min Kim.
+"Shortcut-Controlled Evaluation for AI-Generated Text Detection."
+Proceedings of the 2026 Conference on Empirical Methods in Natural Language
+Processing, October 2026, pp. 49501-49530.
+
+### Source
+
+https://aclanthology.org/2026.emnlp-main.2177/ ; DOI 10.18653/2026.emnlp-main.2177
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+A logistic regression using only surface shortcut features performs strongly
+on existing benchmarks. Existing detectors lose performance consistently
+when the shortcuts are removed. Presents a shortcut-controlled benchmark,
+AIGT-SignalBench.
+
+### Methodology
+
+Decomposition of detection signals; controlled benchmark.
+
+### Limitations
+
+Abstract read, full text not read. Magnitudes are not in the abstract.
+
+### Relevance
+
+Second source, by a different author group, for the confound reported in
+R-0128: two papers from the same month reach the same conclusion.
+
+### Potential Project Impact
+
+Research (R07, R08); Validation (detector protocol)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0130 — Almost AI, Almost Human: The Challenge of Detecting AI-Polished Writing
+
+### Citation
+
+Shoumik Saha, Soheil Feizi. "Almost AI, Almost Human: The Challenge of
+Detecting AI-Polished Writing." Findings of the Association for
+Computational Linguistics: ACL 2025, July 2025, pp. 25414-25431.
+
+### Source
+
+https://aclanthology.org/2025.findings-acl.1303/ ; DOI 10.18653/v1/2025.findings-acl.1303
+
+### Publication Date
+
+2025-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Twelve detectors on 15K samples with different degrees of AI polishing
+(APT-Eval). Detectors frequently flag even minimally polished human text as
+AI-generated, and do not separate degrees of AI involvement well
+(AUTHOR-REPORTED).
+
+### Methodology
+
+Dataset of human texts refined at controlled levels of AI involvement.
+
+### Limitations
+
+Abstract read, full text not read. False-alarm rates are not in the
+abstract.
+
+### Relevance
+
+Light AI revision of human text is the ordinary case for this project's
+users. A binary human/AI label does not describe it.
+
+### Potential Project Impact
+
+Research (R04); Scientific Specification (what a detection result may claim)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0131 — When AI-Text Detectors Become Evidence: Rethinking Detection for Human Decisions
+
+### Citation
+
+Jiatao Li, Mao Ye, Xinyu Hu, Cheng Peng, Xunjian Yin, Xiaojun Wan. "When
+AI-Text Detectors Become Evidence: Rethinking Detection for Human
+Decisions." Findings of the Association for Computational Linguistics: EMNLP
+2026, October 2026, pp. 32727-32757.
+
+### Source
+
+https://aclanthology.org/2026.findings-emnlp.1539/ ; DOI 10.18653/2026.findings-emnlp.1539
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Argues that detection should be evaluated as decision support and not as
+proof of authorship. In a controlled user study, participants given evidence
+records had decision accuracy 19.8 points higher than with a score alone and
+11.3 points higher than with score plus explanation; overtrust when the
+detector was wrong was 17.8 and 18.3 points lower (AUTHOR-REPORTED).
+
+### Methodology
+
+Position, system (AGENT-XTrust) and controlled user study.
+
+### Limitations
+
+Abstract read, full text not read. The evaluated system is the authors' own.
+The study compares complete interface packages, so the effect of a single
+element is not isolated.
+
+### Relevance
+
+Supports KB-002 and the reporting design: show local evidence, not a bare
+score.
+
+### Potential Project Impact
+
+Architecture (REPORTING-ARCHITECTURE); Scientific Specification
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0132 — Style as a Confound: False Positives in AI Detection of Non-Native Academic Writing
+
+### Citation
+
+Hyeonchu Park, Gahye Jeong, Bugeun Kim. "Style as a Confound: False
+Positives in AI Detection of Non-Native Academic Writing." Proceedings of
+the 2026 Conference on Empirical Methods in Natural Language Processing:
+Industry Track, October 2026, pp. 1872-1887.
+
+### Source
+
+https://aclanthology.org/2026.emnlp-industry.109/ ; DOI 10.18653/2026.emnlp-industry.109
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+English (academic writing by non-native authors).
+
+### Claims Relevant to Project
+
+135,389 document pairs from a professional editing service (2018-2025):
+non-native manuscripts and their edited versions. For 13 detectors,
+false-positive rates on human text ranged from 0.0% to 100.0%. The same
+edits raised scores in some detectors and lowered them in others; score
+changes correlated with the extent of editing (AUTHOR-REPORTED).
+
+### Methodology
+
+Paired comparison that controls for content and authorship.
+
+### Limitations
+
+Abstract read, full text not read. Data from a single service. The abstract
+does not name the detectors.
+
+### Relevance
+
+Extends R-0022 and R-0023 with a design that holds author and content fixed;
+relevant to DCQ-007 (bias against non-native writers).
+
+### Potential Project Impact
+
+Research (R04, R07); Scientific Specification (FPR claims)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0133 — Different Time, Different Language: Revisiting the Bias Against Non-Native Speakers in GPT Detectors
+
+### Citation
+
+Adnan Al Ali, Jindřich Helcl, Jindřich Libovický. "Different Time, Different
+Language: Revisiting the Bias Against Non-Native Speakers in GPT Detectors."
+Proceedings of the 19th Conference of the European Chapter of the
+Association for Computational Linguistics (Volume 4: Student Research
+Workshop), March 2026, pp. 277-291.
+
+### Source
+
+https://aclanthology.org/2026.eacl-srw.20/ ; DOI 10.18653/v1/2026.eacl-srw.20
+
+### Publication Date
+
+2026-03 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL
+
+### Languages
+
+Czech.
+
+### Claims Relevant to Project
+
+In Czech, texts by non-native speakers do not have lower perplexity than
+texts by native speakers, and detectors from three families show no
+systematic bias against non-native speakers (AUTHOR-REPORTED).
+
+### Methodology
+
+Perplexity analysis and tests of three detector families.
+
+### Limitations
+
+Abstract read, full text not read. One language, not among the 13 project
+targets. Student research workshop paper.
+
+### Relevance
+
+Contradicts a generalization of R-0022 to other languages and newer
+detectors. Both findings are preserved, per RESEARCH-MAP.md §22.
+
+### Potential Project Impact
+
+Research (R04, R05); DCQ-007 wording
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0134 — Reliably Bounding False Positives: A Zero-Shot Machine-Generated Text Detection Framework via Multiscaled Conformal Prediction
+
+### Citation
+
+Xiaowei Zhu, Yubing Ren, Yanan Cao, Xixun Lin, Fang Fang, Yangxi Li.
+"Reliably Bounding False Positives: A Zero-Shot Machine-Generated Text
+Detection Framework via Multiscaled Conformal Prediction." Proceedings of
+the 63rd Annual Meeting of the Association for Computational Linguistics
+(Volume 1: Long Papers), July 2025, pp. 12298-12319.
+
+### Source
+
+https://aclanthology.org/2025.acl-long.601/ ; DOI 10.18653/v1/2025.acl-long.601
+
+### Publication Date
+
+2025-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Uses conformal prediction to put an upper bound on the false-positive rate
+of zero-shot detectors. Applied directly, it bounds the rate but
+significantly reduces detection; a multiscaled variant is proposed to
+recover it (AUTHOR-REPORTED). Presents a calibration dataset, RealDet.
+
+### Methodology
+
+Conformal calibration on human-written text.
+
+### Limitations
+
+Abstract read, full text not read. How the bound behaves when the text
+differs from the calibration data was not checked. Does not address
+prevalence (R-0086).
+
+### Relevance
+
+A method for stating a false-positive bound instead of a fixed threshold;
+candidate input for Q-003 and Q-004.
+
+### Potential Project Impact
+
+Research (R07); Validation (statistical methodology)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0135 — Interpretable Predictability-Based AI Text Detection: A Replication Study
+
+### Citation
+
+Adam Skurla, Dominik Macko, Jakub Simko. "Interpretable Predictability-Based
+AI Text Detection: A Replication Study." Findings of the Association for
+Computational Linguistics: EMNLP 2026, October 2026, pp. 43613-43633.
+
+### Source
+
+https://aclanthology.org/2026.findings-emnlp.2049/ ; DOI 10.18653/2026.findings-emnlp.2049
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+AI-DETECTION, REPRODUCIBILITY
+
+### Languages
+
+English, Spanish.
+
+### Claims Relevant to Project
+
+Replicates and extends a system from the AuTexTification shared task
+(compare R-0055, R-0056). Exact replication was not possible, because of
+data splits, model availability and missing details. Added stylometric
+features stay within seed variance once predictability-based features are
+used.
+
+### Methodology
+
+Replication over three random seeds, with ablation.
+
+### Limitations
+
+Abstract read, full text not read. Concerns attribution as well as
+detection; one system.
+
+### Relevance
+
+Direct evidence on reproducibility: record splits, model versions and seeds.
+
+### Potential Project Impact
+
+Research (R07); Data (experiment integrity)
+
+### Reproducibility
+
+Partial (documented by the authors as incomplete)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0136 — MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization
+
+### Citation
+
+Yongtong Gu, Songze Li, Xia Hu. "MASH: Evading Black-Box AI-Generated Text
+Detectors via Style Humanization." Findings of the Association for
+Computational Linguistics: ACL 2026, July 2026, pp. 29749-29769.
+
+### Source
+
+https://aclanthology.org/2026.findings-acl.1487/ ; DOI 10.18653/v1/2026.findings-acl.1487
+
+### Publication Date
+
+2026-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+ADVERSARIAL-ROBUSTNESS, TEXT-TRANSFORMATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Black-box evasion by style transfer (MASH). Average attack success rate of
+92% over 6 datasets and 5 detectors, 24 points on average above the
+strongest baselines (AUTHOR-REPORTED).
+
+### Methodology
+
+Supervised fine-tuning, preference optimization and refinement at inference.
+
+### Limitations
+
+Abstract read, full text not read. Single group; the success metric and
+preservation figures were not checked. Registered as evidence of detector
+fragility only.
+
+### Relevance
+
+A peer-reviewed measurement of the humanizer risk that KB-009 could trace
+only to secondary sources. It does not confirm the specific figure in
+KB-009.
+
+### Potential Project Impact
+
+Research (R04, R06); Security
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0137 — The Provenance Horizon: Short Regulated Text Resists Reliable Watermarking Under Editing
+
+### Citation
+
+Yanmin Zhao, Jikun Wu, Tengjiao Zheng, Yang Liu, Dongxin Guo, SM Yiu. "The
+Provenance Horizon: Short Regulated Text Resists Reliable Watermarking Under
+Editing." Proceedings of the 2026 Conference on Empirical Methods in Natural
+Language Processing, October 2026, pp. 41316-41333.
+
+### Source
+
+https://aclanthology.org/2026.emnlp-main.1813/ ; DOI 10.18653/2026.emnlp-main.1813
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Proves that a bounded-distortion watermark acting on the token distribution
+cannot, below a critical text length, at once avoid flagging third-party
+writing, survive routine edits and work on short outputs. The authors
+estimate that most sentence-length regulated outputs fall below that length
+under realistic paraphrase. A tamper-evident log with calibrated retrieval
+avoids the barrier for false positives, without a guarantee on coverage.
+
+### Methodology
+
+Theoretical lower bound with a matching bound for one watermark family under
+a simplified edit channel.
+
+### Limitations
+
+Abstract read, full text not read. The bound is proven for the simplified
+channel; for realistic paraphrase it is an estimate. The authors state that
+the barrier appears at negligible distortion, not at deployed budgets.
+
+### Relevance
+
+Formal support for caution on short text (S04 FID-082); relevant to the
+limits disclosed in R-0042.
+
+### Potential Project Impact
+
+Research (R02, R03); Scientific Specification (short-text limits)
+
+### Reproducibility
+
+Not applicable (theory); empirical part not checked
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0138 — Sandcastles in the Storm: Revisiting the (Im)possibility of Strong Watermarking
+
+### Citation
+
+Fabrice Y Harel-Canada, Boran Erol, Connor Choi, Jason Liu, Gary Jiarui
+Song, Nanyun Peng, Amit Sahai. "Sandcastles in the Storm: Revisiting the
+(Im)possibility of Strong Watermarking." Proceedings of the 63rd Annual
+Meeting of the Association for Computational Linguistics (Volume 1: Long
+Papers), July 2025, pp. 29698-29735.
+
+### Source
+
+https://aclanthology.org/2025.acl-long.1436/ ; DOI 10.18653/v1/2025.acl-long.1436
+
+### Publication Date
+
+2025-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, ADVERSARIAL-ROBUSTNESS
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Tests the assumptions behind the impossibility result for strong
+watermarking (R-0096). Automated random-walk attacks removed watermarks 26%
+of the time, 10% under human quality review; quality detectors misjudged
+edits (77% accuracy) (AUTHOR-REPORTED).
+
+### Methodology
+
+Large-scale experiments with human-validated assessment.
+
+### Limitations
+
+Abstract read, full text not read. Covers random-walk attacks only, not LLM
+paraphrasing (R-0039) or translation (R-0065, R-0066).
+
+### Relevance
+
+Qualifies R-0096: a theoretical impossibility is not a measured removal
+rate. Both are preserved.
+
+### Potential Project Impact
+
+Research (R02, R03)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0139 — EntroBench: Evaluating LLM Watermarking Under Multi-Entropy Scenarios and Practical User Operations
+
+### Citation
+
+Pengyuan Qin, Linnan Tu, Yuhan Ke, Hefei Ling. "EntroBench: Evaluating LLM
+Watermarking Under Multi-Entropy Scenarios and Practical User Operations."
+Findings of the Association for Computational Linguistics: ACL 2026, July
+2026, pp. 42101-42118.
+
+### Source
+
+https://aclanthology.org/2026.findings-acl.2089/ ; DOI 10.18653/v1/2026.findings-acl.2089
+
+### Publication Date
+
+2026-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Benchmark of 8 watermarking methods over 3 entropy levels and 7 tasks. No
+method performs consistently across entropy levels, detectability trades off
+with output quality, and common non-adversarial user operations
+substantially degrade the signal.
+
+### Methodology
+
+Benchmark with hyper-parameter search on an anchored dataset.
+
+### Limitations
+
+Abstract read, full text not read. Figures are not in the abstract.
+
+### Relevance
+
+Ordinary editing, not only attack, weakens watermarks; low-entropy text such
+as facts and numbers is a distinct condition.
+
+### Potential Project Impact
+
+Research (R02, R03, R08)
+
+### Reproducibility
+
+Available (code and data linked in the abstract; not opened)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0140 — DITTO: A Spoofing Attack Framework on Watermarked LLMs via Knowledge Distillation
+
+### Citation
+
+Hyeseon An, Shinwoo Park, Suyeon Woo, Yo-Sub Han. "DITTO: A Spoofing Attack
+Framework on Watermarked LLMs via Knowledge Distillation." Proceedings of
+the 19th Conference of the European Chapter of the Association for
+Computational Linguistics (Volume 1: Long Papers), March 2026, pp.
+4922-4936.
+
+### Source
+
+https://aclanthology.org/2026.eacl-long.229/ ; DOI 10.18653/v1/2026.eacl-long.229
+
+### Publication Date
+
+2026-03 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, SECURITY
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Spoofing attack (DITTO): a model distilled from a watermarked model
+reproduces its watermark, so text can be falsely attributed to the victim
+model.
+
+### Methodology
+
+Knowledge distillation from a watermarked teacher; uses the effect described
+in R-0045.
+
+### Limitations
+
+Abstract read, full text not read. Success rates are not in the abstract.
+
+### Relevance
+
+A detected watermark does not prove which model wrote a text. Adds a route
+to the spoofing evidence of R-0015 and R-0040.
+
+### Potential Project Impact
+
+Research (R03); Security
+
+### Reproducibility
+
+Available (code linked in the abstract; not opened)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0141 — Rethinking LLM Watermark Detection in Black-Box Settings: A Non-Intrusive Third-Party Framework
+
+### Citation
+
+Zhuoshang Wang, Yubing Ren, Yanan Cao, Fang Fang, Xiaoxue Li, Li Guo.
+"Rethinking LLM Watermark Detection in Black-Box Settings: A Non-Intrusive
+Third-Party Framework." Findings of the Association for Computational
+Linguistics: ACL 2026, July 2026, pp. 19773-19790.
+
+### Source
+
+https://aclanthology.org/2026.findings-acl.990/ ; DOI 10.18653/v1/2026.findings-acl.990
+
+### Publication Date
+
+2026-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Third-party watermark verification without the provider's key (TTP-Detect),
+framed as relative hypothesis testing with a proxy model (AUTHOR-REPORTED
+performance).
+
+### Methodology
+
+Black-box detection with a proxy model and relative measurements.
+
+### Limitations
+
+Abstract read, full text not read. Figures and required access were not
+checked.
+
+### Relevance
+
+Addresses the key-agnostic detection question that KB-010 left open. R-0042
+describes a deployment that can be checked only with the provider's key.
+
+### Potential Project Impact
+
+Research (R03); Architecture (external evidence)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0142 — Factuality Beyond Coherence: Evaluating LLM Watermarking Methods for Medical Texts
+
+### Citation
+
+Rochana Prih Hastuti, Rian Adam Rajagede, Mansour Al Ghanim, Mengxin Zheng,
+Qian Lou. "Factuality Beyond Coherence: Evaluating LLM Watermarking Methods
+for Medical Texts." Findings of the Association for Computational
+Linguistics: EMNLP 2025, November 2025, pp. 15129-15147.
+
+### Source
+
+https://aclanthology.org/2025.findings-emnlp.818/ ; DOI 10.18653/v1/2025.findings-emnlp.818
+
+### Publication Date
+
+2025-11 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, SEMANTIC-PRESERVATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Current watermarking methods substantially compromise factual accuracy in
+medical text, because they reweight low-entropy tokens that often carry key
+terminology (AUTHOR-REPORTED). Proposes a factuality-weighted score.
+
+### Methodology
+
+LLM judge plus human validation.
+
+### Limitations
+
+Abstract read, full text not read. One domain; the composite score is the
+authors' own.
+
+### Relevance
+
+Watermarking itself can alter facts, not only later rewriting: relevant to
+FID-003 and to numeric integrity.
+
+### Potential Project Impact
+
+Research (R02, R06); Scientific Specification (S04)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0143 — Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness
+
+### Citation
+
+Rochana Prih Hastuti, Rian Adam Rajagede, Mengxin Zheng, Qian Lou.
+"Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts,
+and Helpfulness." Proceedings of the 2026 Conference on Empirical Methods in
+Natural Language Processing, October 2026, pp. 58616-58639.
+
+### Source
+
+https://aclanthology.org/2026.emnlp-main.2579/ ; DOI 10.18653/2026.emnlp-main.2579
+
+### Publication Date
+
+2026-10 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, SEMANTIC-PRESERVATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Five watermarking methods on two tasks that simplify clinical notes.
+Detection rates are 7.7%-24.2% with default parameters, against more than
+90% in narrative tasks; tuning for detection lowers helpfulness by
+24.6%-32.5% (AUTHOR-REPORTED).
+
+### Methodology
+
+Task-based evaluation of accuracy, style and readability.
+
+### Limitations
+
+Abstract read, full text not read. One domain. Shares authors with R-0142,
+so it is not independent corroboration.
+
+### Relevance
+
+Detection rates measured on narrative text do not transfer to constrained
+transformation tasks.
+
+### Potential Project Impact
+
+Research (R02, R03, R07)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0144 — Addressing Tokenization Inconsistency in Steganography and Watermarking Based on Large Language Models
+
+### Citation
+
+Ruiyi Yan, Yugo Murawaki. "Addressing Tokenization Inconsistency in
+Steganography and Watermarking Based on Large Language Models." Proceedings
+of the 2025 Conference on Empirical Methods in Natural Language Processing,
+November 2025, pp. 7076-7098.
+
+### Source
+
+https://aclanthology.org/2025.emnlp-main.361/ ; DOI 10.18653/v1/2025.emnlp-main.361
+
+### Publication Date
+
+2025-11 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Differences between generation-time and detection-time tokenization weaken
+watermark detection. The tokens responsible are infrequent and temporary; a
+post-hoc rollback method improves detectability and robustness
+(AUTHOR-REPORTED).
+
+### Methodology
+
+Analysis of inconsistent tokens and proposed corrections.
+
+### Limitations
+
+Abstract read, full text not read. Effect by language is not in the
+abstract.
+
+### Relevance
+
+One of the four papers that KB-010 listed as identified but unread; abstract
+now read.
+
+### Potential Project Impact
+
+Research (R02, R03)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0145 — Synthetic Text Detection in the Age of Large Language Models: Watermark vs. Automatic Detection
+
+### Citation
+
+Adaku Uchendu. "Synthetic Text Detection in the Age of Large Language
+Models: Watermark vs. Automatic Detection." Proceedings of the 64th Annual
+Meeting of the Association for Computational Linguistics (Volume 6: Industry
+Track), July 2026, pp. 113-126.
+
+### Source
+
+https://aclanthology.org/2026.acl-industry.9/ ; DOI 10.18653/v1/2026.acl-industry.9
+
+### Publication Date
+
+2026-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+WATERMARKING, AI-DETECTION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Compares six watermark schemes with two automatic detectors on original and
+altered text. No detector is best in all scenarios; automatic detectors do
+better on short text, watermark detectors do better against the word-level
+attack.
+
+### Methodology
+
+Six sizes of Qwen2.5, three obfuscation methods, two datasets.
+
+### Limitations
+
+Abstract read, full text not read. One model family; single author.
+
+### Relevance
+
+One of the few direct comparisons of the two families that this project
+studies separately (R03, R04).
+
+### Potential Project Impact
+
+Research (R03, R04, R07)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0146 — Stress Testing Factual Consistency Metrics for Long-Document Summarization
+
+### Citation
+
+Zain Muhammad Mujahid, Dustin Wright, Isabelle Augenstein. "Stress Testing
+Factual Consistency Metrics for Long-Document Summarization." Proceedings of
+the 64th Annual Meeting of the Association for Computational Linguistics
+(Volume 1: Long Papers), July 2026, pp. 31914-31933.
+
+### Source
+
+https://aclanthology.org/2026.acl-long.1472/ ; DOI 10.18653/v1/2026.acl-long.1472
+
+### Publication Date
+
+2026-07 (day not given); record verified 2026-12-24.
+
+### Category
+
+SEMANTIC-PRESERVATION, EVALUATION
+
+### Languages
+
+Not stated in the abstract.
+
+### Claims Relevant to Project
+
+Six widely used reference-free factuality metrics give inconsistent scores
+to semantically equivalent summaries when these are paraphrased, simplified,
+compressed, given synonyms or logically equivalent negations. Reliability
+falls for information-dense claims; no metric is consistent in long
+contexts.
+
+### Methodology
+
+Seven factuality-preserving perturbations on three long-document datasets.
+
+### Limitations
+
+Abstract read, full text not read. Summaries of long documents, not
+rewriting of a full text. The six metrics are not named in the abstract.
+
+### Relevance
+
+Partly fills the gap stated in KB-012: tests factuality metrics under
+paraphrase. Bears on Q-001: a similarity or factuality score can move while
+the meaning does not.
+
+### Potential Project Impact
+
+Research (R06); Scientific Specification (S04)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0147 — Multilingual Self-Taught Faithfulness Evaluators
+
+### Citation
+
+Carlo Alfano, Aymen Al Marjani, Zeno Jonke, Amin Mantrach, Saab Mansour,
+Marcello Federico. "Multilingual Self-Taught Faithfulness Evaluators."
+Findings of the Association for Computational Linguistics: EACL 2026, March
+2026, pp. 5035-5051.
+
+### Source
+
+https://aclanthology.org/2026.findings-eacl.266/ ; DOI 10.18653/v1/2026.findings-eacl.266
+
+### Publication Date
+
+2026-03 (day not given); record verified 2026-12-24.
+
+### Category
+
+SEMANTIC-PRESERVATION, MULTILINGUAL
+
+### Languages
+
+Multilingual; the abstract does not list the languages.
+
+### Claims Relevant to Project
+
+Framework (STEMF) to train faithfulness evaluators from synthetic
+multilingual data only. Reports improvement over existing baselines,
+including English evaluators and translation-based approaches; evaluator
+quality follows the general language ability of the model (AUTHOR-REPORTED).
+
+### Methodology
+
+Synthetic data and cross-lingual transfer; language-specific against mixed
+fine-tuning.
+
+### Limitations
+
+Abstract read, full text not read. Model size, languages and release were
+not checked.
+
+### Relevance
+
+A multilingual faithfulness option after R-0109 to R-0112: relevant to
+KB-013, but not evidence for the 13 target languages until read in full.
+
+### Potential Project Impact
+
+Research (R06, R09)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0148 — When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA
+
+### Citation
+
+Elisei Rykov, Kseniia Petrushina, Maksim Savkin, Valerii Olisov, Artem
+Vazhentsev, Kseniia Titova, Alexander Panchenko, Vasily Konovalov, Julia
+Belikova. "When Models Lie, We Learn: Multilingual Span-Level Hallucination
+Detection with PsiloQA." Findings of the Association for Computational
+Linguistics: EMNLP 2025, November 2025, pp. 11663-11682.
+
+### Source
+
+https://aclanthology.org/2025.findings-emnlp.626/ ; DOI 10.18653/v1/2025.findings-emnlp.626
+
+### Publication Date
+
+2025-11 (day not given); record verified 2026-12-24.
+
+### Category
+
+SEMANTIC-PRESERVATION, MULTILINGUAL
+
+### Languages
+
+14 languages; the abstract does not list them.
+
+### Claims Relevant to Project
+
+Multilingual dataset with span-level hallucination labels (PsiloQA).
+Fine-tuned encoder models perform best across languages and generalize
+cross-lingually (AUTHOR-REPORTED).
+
+### Methodology
+
+Automated pipeline on Wikipedia question-answer pairs; spans labelled by
+GPT-4o.
+
+### Limitations
+
+Abstract read, full text not read. Labels come from a model, not from
+people. The task is question answering, not comparison of an original with
+its revision.
+
+### Relevance
+
+Small encoders are compatible with the local-storage constraint (KB-007);
+task fit for this project is unproven (KB-013).
+
+### Potential Project Impact
+
+Research (R06, R09)
+
+### Reproducibility
+
+Partial (dataset described as released; not opened)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0149 — Calibrating Beyond English: Language Diversity for Better Quantized Multilingual LLMs
+
+### Citation
+
+Everlyn Asiko Chimoto, Mostafa Elhoushi, Bruce Bassett. "Calibrating Beyond
+English: Language Diversity for Better Quantized Multilingual LLMs."
+Proceedings of the 19th Conference of the European Chapter of the
+Association for Computational Linguistics (Volume 1: Long Papers), March
+2026, pp. 4822-4838.
+
+### Source
+
+https://aclanthology.org/2026.eacl-long.223/ ; DOI 10.18653/v1/2026.eacl-long.223
+
+### Publication Date
+
+2026-03 (day not given); record verified 2026-12-24.
+
+### Category
+
+MULTILINGUAL, EVALUATION
+
+### Languages
+
+10 languages; the abstract does not list them.
+
+### Claims Relevant to Project
+
+Eight calibration settings with two quantizers (GPTQ, AWQ) on Llama 3.1 8B
+and Qwen2.5 7B. Non-English and multilingual calibration sets improve
+perplexity over English-only ones; some language-quantizer combinations
+degrade (AUTHOR-REPORTED).
+
+### Methodology
+
+Controlled comparison of calibration sets.
+
+### Limitations
+
+Abstract read, full text not read. Perplexity is the reported measure. GPTQ
+and AWQ are not the llama.cpp formats of R-0119 to R-0121.
+
+### Relevance
+
+Shows that the question of KB-015 is now being studied: quantization does
+not affect all languages equally.
+
+### Potential Project Impact
+
+Research (R09); Architecture (quantization defaults)
+
+### Reproducibility
+
+Unknown (not stated in the abstract)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0150 — Multilinguality after Quantization: Low-Bits, Calibration Languages, Mixed-Precisions, and Cross-Linguality
+
+### Citation
+
+Muhammad Rafif Priyo Waskito, Alfan Farizki Wicaksono, Alham Fikri Aji,
+Haryo Akbarianto Wibowo. "Multilinguality after Quantization: Low-Bits,
+Calibration Languages, Mixed-Precisions, and Cross-Linguality." Findings of
+the Association for Computational Linguistics: IJCNLP-AACL 2026, November
+2026, pp. 155-180.
+
+### Source
+
+https://aclanthology.org/2026.findings-aacl.9/ ; DOI 10.18653/2026.findings-aacl.9
+
+### Publication Date
+
+2026-11 (day not given); record verified 2026-12-24.
+
+### Category
+
+MULTILINGUAL, EVALUATION
+
+### Languages
+
+Five language families; the abstract does not list the languages.
+
+### Claims Relevant to Project
+
+GPTQ and mixed-precision variants at three low-bit settings. A suitable
+calibration language is generally beneficial, but the effect varies with
+bit-width, target language and task difficulty (AUTHOR-REPORTED).
+
+### Methodology
+
+Perplexity and downstream tasks.
+
+### Limitations
+
+Abstract read, full text not read. Low-bit settings only; the abstract does
+not compare with full precision by language.
+
+### Relevance
+
+Second source for KB-015, by a different author group from R-0149, and with
+downstream tasks as well as perplexity.
+
+### Potential Project Impact
+
+Research (R09); Architecture (quantization defaults)
+
+### Reproducibility
+
+Available (code linked in the abstract; not opened)
+
+### Status
+
+RELEVANT — record verified, claims at abstract level only
 
 ---
 

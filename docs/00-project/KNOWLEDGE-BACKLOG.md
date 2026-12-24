@@ -409,6 +409,17 @@ the item remains `TRIAGED` because the underlying evidence gaps
 unresolved research questions, not something a documentation update can
 close.
 
+### Update (2026-12-24, targeted source update)
+
+New peer-reviewed resources exist for German (R-0123), Polish (R-0124) and
+Italian (R-0125, content not yet read), and new multilingual benchmarks
+(R-0122, R-0126). R-0050, R-0051 and R-0054 are now confirmed as
+peer-reviewed.
+
+They reduce the shortage of resources; they do not establish performance per
+language, because only abstracts were read. No change of capability state
+follows. The item remains `TRIAGED`. Next: read R-0125 and R-0122 in full.
+
 ---
 
 ## KB-009 — Unverified Secondary-Sourced Figures From R04 Literature Pass
@@ -485,6 +496,13 @@ primary Common Sense Media report if it exists, (4) arXiv:2603.23146's
 full text. Update RESEARCH-REGISTRY.md entries and this item's status once
 done.
 
+### Update (2026-12-24, targeted source update)
+
+R-0136 is a peer-reviewed measurement of evasion by humanizer-style
+rewriting (92% average attack success, AUTHOR-REPORTED). It supports the
+general risk. It does not confirm the 91.3% to 27.8% figure listed here,
+which stays unresolved, as does the Common Sense Media item.
+
 ---
 
 ## KB-010 — Watermarking Field Confirms the Multilingual Evidence Gap (KB-008) and Adds Unverified Figures of Its Own
@@ -558,6 +576,20 @@ When R05 is populated, cross-check against this item alongside KB-008. A
 follow-up pass should independently verify the R-0040/R-0041/R-0044
 figures and deep-read the four identified-but-unread papers listed above
 before any of their specific claims are relied upon.
+
+### Update (2026-12-24, targeted source update)
+
+(1) The STEAM figures (R-0044) appear in the published abstract and remain
+AUTHOR-REPORTED; the R-0040 and R-0041 figures were not checked. (2) Of the
+four unread papers, the EMNLP 2025 tokenization paper is now registered as
+R-0144 (abstract only). Search results point to the cross-lingual fairness
+audit and to BanglaLorica: see KB-016. WaterMax was not pursued. (3) On
+detection without the key, R-0141 is a new candidate source.
+
+New limits for watermarks: short text (R-0137), ordinary editing (R-0139),
+spoofing (R-0140), damage to facts and low detection in constrained tasks
+(R-0142, R-0143). In the other direction, R-0138 finds one class of removal
+attacks less effective than theory suggests. The item remains `TRIAGED`.
 
 ---
 
@@ -640,6 +672,13 @@ naming update (§37.2, §43.4) described above remains not yet performed —
 this item's `Required Action` is not fully satisfied and it remains
 `TRIAGED`.
 
+### Update (2026-12-24, targeted source update)
+
+R-0066 is now confirmed as peer-reviewed (Findings of EMNLP 2025), and so is
+R-0044 (Findings of EMNLP 2026). Translation-based evasion therefore rests
+on more peer-reviewed sources than when this item was written. BanglaLorica
+(KB-016) would add a further language, once verified.
+
 ---
 
 ## KB-012 — Factual-Consistency Metrics Are Unvalidated, and Certainty/Hedging Is an Unnamed Preservation Dimension
@@ -715,6 +754,15 @@ revisited, evaluate whether to add certainty/hedging as a named
 preservation dimension, and do not treat FactCC/SummaC/QAFactEval/
 AlignScore as validated for this project's use case without a bridging
 study.
+
+### Update (2026-12-24, targeted source update)
+
+R-0146 partly fills gap (1): six factuality metrics give inconsistent scores
+to equivalent summaries after paraphrase, simplification or logically
+equivalent negation. This is evidence against adopting such a metric without
+a project-specific test. The bridging study on original and revised pairs is
+still missing. On gap (2), R-0078 is now peer-reviewed. The item remains
+`TRIAGED`.
 
 ---
 
@@ -798,6 +846,16 @@ capability across all 12 non-English target languages (English:
 `RESEARCH_ONLY`), explicitly distinguishing "a candidate model exists"
 from "an evidence-backed capability exists" per this item's own finding.
 The bridging study remains not performed; the item remains `TRIAGED`.
+
+### Update (2026-12-24, targeted source update)
+
+Two candidate sources now exist: R-0147, a framework for multilingual
+faithfulness evaluators, and R-0148, a dataset with span labels in 14
+languages on which small encoders perform best. Neither tests an original
+against its revision, and their language lists were not read. The title of
+this item is therefore too strong as a statement about the field; it still
+holds for this project's task. The `NOT_SUPPORTED` states of
+`SPECIFICATION-MAP.md` §22.1 are unchanged.
 
 ---
 
@@ -888,6 +946,15 @@ and Indonesian's near-chance leave-one-language-out accuracy collapse
 (R-0118) as a failure-mode caveat rather than treating them as merely
 thin-evidence languages. The item remains `TRIAGED`.
 
+### Update (2026-12-24, targeted source update)
+
+R-0127 (14 detectors struggle with evolving LLMs), R-0128 and R-0129
+(benchmarks partly solvable from surface form) and R-0130 (light polishing
+flagged as AI) strengthen this item: accuracy on a static benchmark
+overstates real use. One web search found no study on whether quantization
+preserves the detection quality of Binoculars or Fast-DetectGPT; the
+experiment proposed here remains open.
+
 ---
 
 ## KB-015 — Quantization's Interaction With Multilingual Capability Is Unstudied
@@ -954,3 +1021,71 @@ MEDIUM
 Flag as an open item for whichever future work scopes a local
 general-purpose LLM component; do not select a quantization level based
 solely on English-benchmark quality-retention figures.
+
+### Update (2026-12-24, targeted source update)
+
+The statement that the field has not studied this question no longer holds.
+R-0149 and R-0150 study quantization across languages and find that the
+calibration language matters, with effects that differ by language,
+bit-width and task. They use GPTQ and AWQ, not the llama.cpp formats of
+R-0119 to R-0121, and their abstracts give no loss per language against full
+precision. The caution of this item is reinforced: do not infer non-English
+quality from English benchmarks. The project-run comparison is still useful.
+
+---
+
+## KB-016 — Leads Found by Search but Not Verified at the Source
+
+### Source
+
+Targeted source update, 2026-12-24. The sites that hold these documents were
+not reachable from the session; the information below comes from search
+results only.
+
+### Observation
+
+TO BE VERIFIED. None of these is registered as a source:
+
+- "Auditing Cross-Lingual Fairness in Language Model Watermarking,"
+arXiv:2608.20047, also listed as a NeurIPS 2026 poster. Probably the
+"cross-lingual watermarking fairness audit" of KB-010. It reportedly finds
+detection gaps that follow language families.
+- "BanglaLorica," arXiv:2601.04534 (January 2026). It reportedly finds that
+round-trip translation reduces KGW and EXP detection accuracy in Bangla from
+above 88% to 9-13%.
+- EU Code of Practice on marking and labelling AI-generated content,
+reportedly published in final form by the European Commission on 10 June
+2026, with transparency obligations applying from 2 August 2026. Context for
+R-0042.
+- Participant papers of the Italian shared task of R-0125 (EVALITA 2026).
+
+### Proposal / Hypothesis
+
+Open each source, then register it or discard it. For the EU code, use the
+Commission's own document, not commentary.
+
+### Potential Impact
+
+Research Registry; R02, R03, R05; KB-008; KB-010; KB-011.
+
+### Related Research
+
+R-0042, R-0044, R-0066, R-0125
+
+### Related Decisions
+
+None.
+
+### Status
+
+TRIAGED
+
+### Priority
+
+MEDIUM
+
+### Required Action
+
+A session with access to arxiv.org, aclanthology.org, neurips.cc and
+europa.eu should read these leads, and the full texts of R-0122 to R-0150,
+starting with R-0125, R-0122, R-0128, R-0129 and R-0146.

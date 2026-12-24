@@ -89,6 +89,14 @@ single metric should define preservation universally; (c) use a
 task-based/extrinsic protocol (per R-0083's reading-comprehension
 approach) instead of a similarity score. None of these has been decided.
 
+### Current Evidence (added 2026-12-24, abstract level)
+
+R-0146 tests six factuality metrics on changes that preserve facts and finds
+inconsistent scores for equivalent texts. This supports the conclusion
+above: one automatic score cannot define sufficient equivalence. It weighs
+against option (a) used alone and is compatible with (b) and (c). Nothing is
+decided.
+
 ---
 
 ## Q-002 — How should conflicting external detector evidence be represented?
@@ -165,6 +173,20 @@ proposal; (c) require a minimum evidence *class* (per NO-INVENTION-RULES —
 at least RESEARCH EVIDENCE, not merely INFERENCE or PROPOSAL) rather than
 a numeric threshold.
 
+### Current Evidence (added 2026-12-24, abstract level)
+
+Four findings bear on this question. Benchmarks can be solved in part from
+formatting and other surface features (R-0128, R-0129), so a benchmark score
+needs a control for shortcuts. Detectors flag lightly polished human text
+(R-0130) and vary from 0% to 100% false positives on human academic writing
+(R-0132). Conformal calibration can bound the false-positive rate (R-0134),
+but does not replace the prevalence estimate required by R-0086. Detector
+output helps people more when the evidence is shown than when only a score
+is shown (R-0131).
+
+Possible addition to option (a), not decided: require a shortcut control and
+a test on human text lightly revised with AI.
+
 ---
 
 ## Q-004 — How should multilingual validation thresholds vary by language?
@@ -188,6 +210,16 @@ constraint on this question is now: a validated detection threshold could
 plausibly be derived, with appropriate caution about evidence depth, for
 most of the 13 languages; a validated watermarking threshold currently
 cannot be derived from independent evidence for almost any of them.
+
+### Current Evidence (added 2026-12-24, abstract level)
+
+New resources cover German (R-0123), Polish (R-0124) and Italian (R-0125),
+and a benchmark covers 8 languages under attack (R-0122). For Polish the
+abstract reports good transfer to new generators and weak transfer to new
+genres, which suggests that a threshold may need to vary by genre as well as
+by language (INFERENCE). In Czech, R-0133 finds no bias against non-native
+speakers, unlike R-0022 in English: a bias measured in one language should
+not be assumed in another. No threshold can be derived from these abstracts.
 
 ---
 
@@ -249,6 +281,15 @@ externally-controlled tools/schemes rather than treating a one-time
 evaluation as durable; (c) this may require its own dedicated
 research/monitoring process (a "watch registry" per RESEARCH-MAP.md §36)
 rather than a one-time documentation decision.
+
+### Current Evidence (added 2026-12-24, abstract level)
+
+R-0127 tests 14 detection methods on 29 versions of 7 LLM families and
+reports that all struggle to generalize. Drift therefore has a third source
+besides detectors and watermark schemes: the generating models. It supports
+options (a) and (b), and suggests recording the generator versions used in
+each evaluation, not only the detector version (INFERENCE). Nothing is
+decided.
 
 ---
 
@@ -340,6 +381,14 @@ Per R09 §10.6 and DEC-013, the storage budget dimension of this question is **r
   - `KB-014` (Local detection bounded by accuracy/cross-lingual robustness);
   - `KB-015` (Quantization impact on non-English capability).
 
+### Current Evidence (added 2026-12-24, abstract level)
+
+On the open quality sub-question: two candidate sources for multilingual
+faithfulness checking (R-0147, R-0148; see KB-013) and two on quantization
+across languages (R-0149, R-0150; see KB-015). None is tested on this
+project's task. No study was found on Binoculars with quantized models
+(KB-014). Status unchanged.
+
 ---
 
 ## Q-009 — How should newly published scientific findings affect an
@@ -373,6 +422,14 @@ so a later reviewer can see exactly what evidence has since changed; (c)
 this project's own experience in this session (KB-008 revised within 24
 hours by R05) suggests re-certification triggers may need to fire more
 often, at least early on, than a mature/stable field would require.
+
+### Current Evidence (added 2026-12-24, abstract level)
+
+The update of 2026-12-24 shows the same effect again. Within a few months,
+several of the 16 entries checked had moved from preprint to peer-reviewed
+publication; one had a wrong venue (R-0063). Two results were qualified by
+later work (R-0096 by R-0138, R-0022 by R-0133). This supports option (b):
+record the last `R-` identifier against which a claim was made.
 
 ---
 
