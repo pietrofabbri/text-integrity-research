@@ -663,20 +663,18 @@ own human-text sources under R08 §4/§22.
 
 ## 69.9 Update of 2026-12-24 — New Benchmarks and Their Coverage
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 | Source | Languages | Size | Useful for | Main limit |
 |---|---|---|---|---|
 | R-0122 | 8, no Italian | 3,456,000 samples | attacks, length, refined text | non-commercial use |
 | R-0123 | German, English | per-domain counts only in a figure | mixed human and generated text, German | mixed licences, some non-commercial |
 | R-0124 | Polish | 64,538 texts, balanced | unseen generators against unseen domains | accuracy only; licence not checked |
-| R-0125† | Italian | 28,403 texts | Italian news | one domain; data terms not verified |
+| R-0125 | Italian | 28,403 texts | Italian news | one domain; data terms not verified |
 | R-0126 | 15 in the test, Italian included | 5,296 Italian test texts | comparison across languages | no human Italian text in the training data |
-| R-0129† | not established | 1,260 texts | shortcut control | small |
+| R-0129 | not established | 1,260 texts | shortcut control | small |
 | R-0130 | English | 14.7K from 300 human texts | lightly polished text | few source texts |
 | R-0134 | Chinese, English | 847k texts | calibration of false positives | two languages |
 | R-0148 | 14, Italian included | 63,792 + 2,897 examples | errors at word level | labels from a model |

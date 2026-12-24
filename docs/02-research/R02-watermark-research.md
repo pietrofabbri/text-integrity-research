@@ -566,15 +566,13 @@ is thin for most of the project's 13 target languages.
 
 ## 37.6 Update of 2026-12-24 — Short Text, Spoofing, Damage to Facts
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **Short text.** At 100 tokens and a false-positive rate of 1%, a common
   watermark is found in 99% of unedited financial texts, 86% after light
-  edits and 14% to 27% after one paraphrase (R-0137†). On medical summaries of
+  edits and 14% to 27% after one paraphrase (R-0137). On medical summaries of
   fewer than 100 tokens detection varies from 57% to 9% with the model
   (R-0142).
 - **Spoofing.** A model trained on the output of a watermarked model imitates

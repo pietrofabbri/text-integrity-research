@@ -426,8 +426,13 @@ R-0122 and R-0125 are read. R-0122 does not cover Italian, Japanese, Polish,
 Dutch, Turkish or Indonesian. For Italian there is now a dedicated task on
 news (R-0125) and one figure on short texts (R-0154); the poor
 Italian result of R-0126 probably reflects training data without human Italian
-texts. Outside news nothing was found for Italian in this pass. R-0123 and R-0124 remain unread. The item remains
-`TRIAGED`.
+texts. Outside news nothing was found for Italian
+in this pass.
+
+R-0123 (German) and R-0124 (Polish) are read. In German, a zero-shot detector
+flags 14.0% of human parliamentary texts. In Polish, classifiers hold on a new
+generator and lose ten points or more on new domains; no false-positive rate
+is given. The item remains `TRIAGED`.
 
 ---
 
@@ -605,8 +610,9 @@ attacks less effective than theory suggests. The item remains `TRIAGED`.
 Of the four unread papers, three are now read: the cross-lingual audit
 (R-0151), BanglaLorica (R-0152) and the tokenization paper (R-0144). WaterMax
 is not. Detection without the key (R-0141) still needs the provider's
-cooperation, so that question stays open. R-0139, R-0143 and R-0145 remain
-unread. The item remains `TRIAGED`.
+cooperation, so that question stays open. R-0139, R-0143
+and R-0145 are read: detection falls with ordinary edits, in constrained tasks
+and under 100 words. The item remains `TRIAGED`.
 
 ---
 
@@ -1078,7 +1084,8 @@ quality from English benchmarks. The project-run comparison is still useful.
 
 R-0149 is read: the calibration language matters much more for GPTQ than for
 AWQ, and little for downstream accuracy. It has no Italian and no llama.cpp
-format. R-0150 remains unread.
+format. R-0150 is read: the calibration language weighs more at 3 and 2 bits
+than at 4. It has no Italian and no llama.cpp format either.
 
 ---
 
@@ -1149,7 +1156,5 @@ All four leads were checked at the source. None is discarded.
 | EU code of practice | Existence, date and voluntary nature verified on the Commission's pages. The code itself was not opened | R-0153 |
 | Papers of the Italian task | Five exist (`2026.evalita-1.6` to `1.10`). One consulted, four not read | R-0154 |
 
-Remaining: the text of the EU code; papers 1.6 to 1.9; R-0123, R-0124,
-R-0131, R-0139, R-0143, R-0145 and R-0150. arXiv can be read directly from the
-session; the ACL Anthology only through an extraction tool with an hourly
-limit. The item remains `TRIAGED` until the EU code is read.
+Remaining: the text of the EU code; papers 1.6 to 1.9. R-0122 to R-0150 have
+all been opened (reading levels in the registry). The item remains `TRIAGED` until the EU code is read.

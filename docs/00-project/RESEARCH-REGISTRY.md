@@ -7254,20 +7254,18 @@ claim below therefore comes from an abstract, is AUTHOR-REPORTED, and must
 be checked against the full text before a normative document relies on it.
 'Not stated in the abstract' does not mean absent from the paper.
 
-**Reading update (2026-12-24, second pass).** 22 of the 29 texts have now
-been opened. arXiv versions were read where they exist; the others were
-consulted at the publisher. The Status line of each entry states the level:
+**Reading update (2026-12-24, third pass).** All 29 texts have now been
+opened, on arXiv or at the publisher. The Status line of each entry states
+the level:
 
 - *full text read (main body)*: read from introduction to conclusion,
-  appendices excluded (R-0122, R-0126, R-0130, R-0132 to R-0135, R-0138,
-  R-0140, R-0142, R-0144, R-0146, R-0149);
+  appendices excluded (R-0122 to R-0124, R-0126, R-0130 to R-0135, R-0138 to
+  R-0140, R-0142 to R-0146, R-0149, R-0150);
 - *main results read in part*: method, main tables and limitations (R-0136,
   R-0141, R-0147, R-0148);
-- *full text consulted through an extraction tool*: a language model answered
-  precise questions on the publisher's PDF; figures must be rechecked before
-  any normative use (R-0125, R-0127, R-0128, R-0129, R-0137);
-- *claims at abstract level only*: text still not read (R-0123, R-0124,
-  R-0131, R-0139, R-0143, R-0145, R-0150).
+- *figures rechecked in the text*: first consulted through an extraction tool;
+  every figure cited here was then found in the publisher's PDF, the rest was
+  not read line by line (R-0125, R-0127, R-0128, R-0129, R-0137; also R-0154).
 
 Reading a text does not verify its results: every figure stays
 AUTHOR-REPORTED. No code or dataset was opened. R-0151 to R-0154 were added in
@@ -7556,8 +7554,8 @@ Shared task with common data and rankings; two sub-tasks.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. One domain. Licence of the data not
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. One domain. Licence of the data not
 found. The false-positive rate of the second system is 0.0176 in the table
 and 0.178 in the text: recorded as inconsistent, not resolved.
 
@@ -7576,7 +7574,7 @@ Partial (task website desegma.github.io; data terms not verified)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7702,8 +7700,8 @@ family.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. Measures drift of the generating
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. Measures drift of the generating
 models, not drift of the detectors themselves.
 
 ### Relevance
@@ -7721,7 +7719,7 @@ Available (code linked at github.com/happy-Moer/EvoBench; not opened)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7772,8 +7770,8 @@ Surface-feature classifiers and controlled reformatting on three benchmarks.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. English only. Three benchmarks.
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. English only. Three benchmarks.
 Causal effects are described as partial and detector-specific.
 
 ### Relevance
@@ -7791,7 +7789,7 @@ Unknown (no code link found)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7840,8 +7838,8 @@ Decomposition of detection signals; controlled benchmark.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. Small benchmark; the authors state
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. Small benchmark; the authors state
 that not every shortcut is removed.
 
 ### Relevance
@@ -7859,7 +7857,7 @@ Unknown (not established)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -8398,8 +8396,8 @@ a simplified edit channel.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. One domain, one main model of 6.7
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. One domain, one main model of 6.7
 billion parameters. The bound is proven for the simplified channel; for
 realistic paraphrase it is an estimate. The authors state that the barrier
 appears at negligible distortion, not at deployed budgets.
@@ -8420,7 +8418,7 @@ github.com/phx0i/provenance-horizon, not opened)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -9290,7 +9288,7 @@ MULTILINGUAL, EVALUATION
 
 ### Languages
 
-Five language families; the abstract does not list the languages.
+English, Tamil, Indonesian, Swahili, Chinese.
 
 ### Claims Relevant to Project
 
@@ -9298,14 +9296,22 @@ GPTQ and mixed-precision variants at three low-bit settings. A suitable
 calibration language is generally beneficial, but the effect varies with
 bit-width, target language and task difficulty (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): at 4 bits,
+calibrating on the target language keeps perplexity within about 10% of the
+unquantized model. The advantage over other calibration grows at 3 and above
+all at 2 bits (one case: 6.7%, 21.1%, 96.8% lower perplexity). Gains on
+downstream tasks are rarely substantial. Closeness between two languages
+does not predict whether calibration carries over.
+
 ### Methodology
 
-Perplexity and downstream tasks.
+GPTQ and two mixed-precision methods at 2, 3 and 4 bits; three models of
+about 8 billion parameters; perplexity and two downstream tests.
 
 ### Limitations
 
-Abstract read, full text not read. Low-bit settings only; the abstract does
-not compare with full precision by language.
+Full text read (main body; appendices not read). No Italian. No llama.cpp
+format. Three small models; correlations are weak.
 
 ### Relevance
 
@@ -9318,11 +9324,12 @@ Research (R09); Architecture (quantization defaults)
 
 ### Reproducibility
 
-Available (code linked in the abstract; not opened)
+Partial (code linked at
+github.com/rafifpriyo/multilingual-calibration-study; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -9522,8 +9529,9 @@ PARTIALLY_RELEVANT — existence and dates verified on the Commission's pages, t
 ### Citation
 
 Federico Borazio, Giacomo De Luca, Daniele Pasquini, Danilo Croce, Roberto
-Basili. Paper of the UniTor team at the DeSegMa-IT task, Proceedings of
-EVALITA 2026, paper 10 (exact title and pages TO BE VERIFIED).
+Basili. "UniTor at DeSegMa-It: Analyzing Supervision and Encoder
+Representations for Italian Machine-Generated Text Detection." Proceedings
+of EVALITA 2026, February 2026, pp. 78-95.
 
 ### Source
 
@@ -9555,8 +9563,8 @@ Fine-tuned encoder models, with extra training data and an error analysis.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. In the training data human texts are
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. In the training data human texts are
 about twice as long as machine texts, so length may act as a shortcut
 (compare R-0129). Some figures in the paper are not consistent with each
 other.
@@ -9575,7 +9583,7 @@ Unknown (not established)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 

@@ -396,10 +396,9 @@ not filled with plausible assumptions:
 
 ## 10.8 Update of 2026-12-24 — Quantization Across Languages
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - §10.5 and item 5 of §10.7 say that no source measures how quantization
   interacts with language. One now does, in part. The language of the
@@ -409,11 +408,14 @@ here is a requirement (`DEC-009`).
 - The study covers English, French, Chinese and seven African languages, at 4
   bits. It does not cover Italian, nor the llama.cpp formats of R-0119 to
   R-0121. It does not settle whether non-English quality falls faster.
+- A second study covers English, Tamil, Indonesian, Swahili and Chinese. At
+  4 bits, calibrating on the target language keeps perplexity within about
+  10% of the full model; its advantage grows at 3 and 2 bits; downstream
+  gains are rarely substantial (R-0150). INFERENCE: the
+  choice of calibration language weighs more below 4 bits.
 - Small encoders do well at marking errors at word level in 14 languages, on a
   question-answering task (R-0148, read in part). They would fit the storage
   budget; their fit to this project's task is not measured.
-
-**Still unread:** R-0150.
 
 ---
 

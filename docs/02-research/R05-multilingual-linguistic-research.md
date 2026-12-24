@@ -569,17 +569,15 @@ explicit, honestly-recorded gap rather than an assumption.
 
 ## 47.9 Update of 2026-12-24 — Italian and Other Languages
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **Italian, news.** In a dedicated shared task the best system reaches an
   accuracy of 0.946 with 0.5% false positives; models trained from scratch on
-  Italian are caught only about half of the time (R-0125†). One participant
+  Italian are caught only about half of the time (R-0125). One participant
   reports 76.83% on texts shorter than 128 tokens, mostly missed machine text
-  (R-0154†).
+  (R-0154).
 - **Italian, a warning.** In a multilingual task nearly every system stops at
   52.9% on Italian news (R-0126). That is exactly the share of machine texts in
   the test, and the training data held no human Italian text. INFERENCE: the

@@ -583,10 +583,9 @@ paper.
 
 ## 58.9 Update of 2026-12-24 — Automatic Measures of Factual Fidelity
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **Six metrics under harmless changes.** Scores move when a summary is
   rephrased without changing its facts. AlignScore and SummaC-ZS are the least

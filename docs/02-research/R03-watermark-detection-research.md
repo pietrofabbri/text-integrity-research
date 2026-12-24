@@ -501,11 +501,9 @@ source-paper lineage) was not performed in this pass and remains open.
 
 ## 43.7 Update of 2026-12-24 — What Detection Can Conclude
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **A threshold is local.** With the threshold unchanged, mean detection falls
   below 70% in 16 of 18 cases for instruction-tuned models, although
@@ -516,7 +514,7 @@ here is a requirement (`DEC-009`).
   provider, so it is not independent of the provider (R-0141, read in part).
 - **A positive does not identify the author model**, because marks can be
   imitated (R-0140).
-- **A negative means little** on a short or edited text (R-0137†, R-0152), and
+- **A negative means little** on a short or edited text (R-0137, R-0152), and
   on code, mathematics, translation or clinical notes (R-0139, R-0143). A rate measured on ordinary web text does not carry over.
 - **Length decides.** For most schemes detection stays below 10% under 100
   words and passes 90% above 450 (R-0145). The unmarked texts of that

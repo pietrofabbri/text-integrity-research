@@ -147,7 +147,7 @@ one being silently "fixed" — see
 # 6. Current state snapshot (2026-09-15, updated)
 
 - **Research**: 154 sources registered (`R-0001`–`R-0154`; `R-0122`–`R-0154`
-  added 2026-12-24; seven of them read only as abstracts, see `DCQ-009`) across **nine**
+  added 2026-12-24; all opened, reading levels in the registry) across **nine**
   domains, R01–R09 — R09 (Local Deployment Feasibility Research) was
   confirmed 2026-09-12 (`DECISION-LOG.md` DEC-013); each domain document
   has a populated "Literature Findings" section.

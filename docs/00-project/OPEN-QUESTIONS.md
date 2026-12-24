@@ -182,7 +182,8 @@ needs a control for shortcuts. Detectors flag lightly polished human text
 (R-0132). Conformal calibration can bound the false-positive rate (R-0134),
 but does not replace the prevalence estimate required by R-0086. Detector
 output helps people more when the evidence is shown than when only a score
-is shown (R-0131).
+is shown (R-0131). The text of R-0131 adds a caution: a generic explanation
+next to the score did not lower false accusations.
 
 Possible addition to option (a), not decided: require a shortcut control and
 a test on human text lightly revised with AI.
@@ -221,11 +222,12 @@ by language (INFERENCE). In Czech, R-0133 finds no bias against non-native
 speakers, unlike R-0022 in English: a bias measured in one language should
 not be assumed in another. No threshold can be derived from these abstracts.
 
-After reading the texts (R05 §47.9; R-0123 and R-0124 still unread): R-0122
+After reading the texts (R05 §47.9): R-0122
 does not include Italian. R-0125 gives good Italian results on news. The poor
 Italian result of R-0126 probably comes from training data without human
 Italian texts: before a threshold is set for a language, the balance of the
-data in that language must be checked. No threshold follows.
+data in that language must be checked. R-0124 confirms the weak transfer to new
+genres in Polish (accuracy 0.968 to 0.868). No threshold follows.
 
 ---
 
