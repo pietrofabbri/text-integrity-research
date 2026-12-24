@@ -584,6 +584,13 @@ here is a requirement (`DEC-009`).
 - **Damage to facts.** On medical models watermarking lowers judged accuracy
   by about 11% on average, while automatic consistency metrics barely move
   (R-0142). A clean metric is not evidence that facts survived.
+- **Names can vanish.** In clinical outputs whose automatic accuracy stayed
+  high, proper nouns fell by 20.9% and generic nouns rose by 12.4% (R-0143;
+  it shares authors with R-0142).
+- **Ordinary use.** Eight methods tuned to find 98% of marked texts find
+  28.6% to 57.5% on average over seven tasks. A summary or a list of bullet
+  points made by another model can bring detection down to 3% (R-0139). On
+  clinical notes default settings find 4% to 24% (R-0143).
 - **Removal.** One class of attack, the random walk, succeeds in 26% of cases
   and in 10% when quality must be kept (R-0138). This limits what R-0096
   implies in practice; it says nothing on paraphrase or translation.
@@ -595,5 +602,3 @@ here is a requirement (`DEC-009`).
 
 Of the four unread papers in §37.5, item 4, three are now read: R-0144, R-0151
 and R-0152. WaterMax is not.
-
-**Still unread:** R-0139, R-0143, R-0145.

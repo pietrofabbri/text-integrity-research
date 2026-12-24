@@ -8516,7 +8516,7 @@ WATERMARKING, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English, plus one Chinese-to-English translation task.
 
 ### Claims Relevant to Project
 
@@ -8525,13 +8525,25 @@ method performs consistently across entropy levels, detectability trades off
 with output quality, and common non-adversarial user operations
 substantially degrade the signal.
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): the eight methods
+were first tuned to find 98% of marked texts at a false-positive rate of 1%
+on ordinary web text. With the same settings, average detection over the
+seven tasks falls to between 28.6% and 57.5%. In translation, mathematics
+and code single methods range from 1.5% to 53%.
+
+After ordinary requests to a second model, detection is 2.6% to 49.4% for a
+summary, 2.8% to 59.8% for bullet points and 1.0% to 20.0% when only the
+code is kept (Qwen2.5-14B). No method keeps quality in every task.
+
 ### Methodology
 
 Benchmark with hyper-parameter search on an anchored dataset.
 
 ### Limitations
 
-Abstract read, full text not read. Figures are not in the abstract.
+Full text read (main body; appendices not read). Three simulated user
+operations and few models. One results table prints the same method name
+twice.
 
 ### Relevance
 
@@ -8548,7 +8560,7 @@ Available (code and data linked in the abstract; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8780,7 +8792,7 @@ WATERMARKING, SEMANTIC-PRESERVATION
 
 ### Languages
 
-Not stated in the abstract.
+English (INFERENCE from the datasets; not stated).
 
 ### Claims Relevant to Project
 
@@ -8789,14 +8801,27 @@ Detection rates are 7.7%-24.2% with default parameters, against more than
 90% in narrative tasks; tuning for detection lowers helpfulness by
 24.6%-32.5% (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): Llama 3 8B, five
+types of clinical note, first 200 tokens of each output. Tuning raises
+detection to between 72.7% and 93.0% for the three methods that respond to
+it. The helpfulness loss of 24.6% to 32.5% is judged by a language model; a
+traditional formula gives 4.7% to 11.8%.
+
+In outputs whose automatic accuracy stayed high, proper nouns fell by 20.9%
+and generic nouns rose by 12.4%: names can disappear without the accuracy
+score showing it.
+
 ### Methodology
 
 Task-based evaluation of accuracy, style and readability.
 
 ### Limitations
 
-Abstract read, full text not read. One domain. Shares authors with R-0142,
-so it is not independent corroboration.
+Full text read (main body; appendices not read). One domain and one main
+model. The abstract gives 7.7% as the lowest default detection rate, a table
+gives 4.0% for one note type. The averages include two methods that detect
+almost nothing. Three health professionals checked 120 items, for one method
+only. Shares authors with R-0142, so it is not independent corroboration.
 
 ### Relevance
 
@@ -8809,11 +8834,11 @@ Research (R02, R03, R07)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (code linked at github.com/rochanaph/style-eval-wllm; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8932,8 +8957,9 @@ three alterations; 1,066 short and 1,035 long prompts.
 
 ### Limitations
 
-Full text read (main body; appendices not read). No human-written text was
-tested, so there is no false-positive rate: a detector that calls everything
+Full text read (main body; appendices not read). No human-written text was tested
+(the unmarked texts were generated too), so there is no false-positive rate
+on human writing: a detector that calls everything
 generated would score well. One watermark (TS) also flags texts without a
 mark, so its robustness is partly an artefact. Most results are readable
 only from plots. One model family; single author.
