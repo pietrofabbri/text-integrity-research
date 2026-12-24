@@ -582,9 +582,10 @@ AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 - **Damage to facts.** On medical models watermarking lowers judged accuracy
   by about 11% on average, while automatic consistency metrics barely move
   (R-0142). A clean metric is not evidence that facts survived.
-- **Names can vanish.** In clinical outputs whose automatic accuracy stayed
-  high, proper nouns fell by 20.9% and generic nouns rose by 12.4% (R-0143;
-  it shares authors with R-0142).
+- **Loss of detail.** In clinical outputs judged less helpful despite high
+  automatic accuracy, proper nouns fell by 20.9% and generic nouns rose by
+  12.4%. The authors consider the content still accurate (R-0143; it shares
+  authors with R-0142).
 - **Ordinary use.** Eight methods tuned to find 98% of marked texts find
   28.6% to 57.5% on average over seven tasks. A summary or a list of bullet
   points made by another model can bring detection down to 3% (R-0139). On

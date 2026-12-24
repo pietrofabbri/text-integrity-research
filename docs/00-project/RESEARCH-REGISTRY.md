@@ -8805,9 +8805,9 @@ detection to between 72.7% and 93.0% for the three methods that respond to
 it. The helpfulness loss of 24.6% to 32.5% is judged by a language model; a
 traditional formula gives 4.7% to 11.8%.
 
-In outputs whose automatic accuracy stayed high, proper nouns fell by 20.9%
-and generic nouns rose by 12.4%: names can disappear without the accuracy
-score showing it.
+In the outputs judged less helpful despite high automatic accuracy, proper
+nouns fell by 20.9% and generic nouns rose by 12.4%. The authors consider
+the content still accurate but less specific.
 
 ### Methodology
 
