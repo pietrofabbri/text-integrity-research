@@ -7254,6 +7254,25 @@ claim below therefore comes from an abstract, is AUTHOR-REPORTED, and must
 be checked against the full text before a normative document relies on it.
 'Not stated in the abstract' does not mean absent from the paper.
 
+**Reading update (2026-12-24, second pass).** 22 of the 29 texts have now
+been opened. arXiv versions were read where they exist; the others were
+consulted at the publisher. The Status line of each entry states the level:
+
+- *full text read (main body)*: read from introduction to conclusion,
+  appendices excluded (R-0122, R-0126, R-0130, R-0132 to R-0135, R-0138,
+  R-0140, R-0142, R-0144, R-0146, R-0149);
+- *main results read in part*: method, main tables and limitations (R-0136,
+  R-0141, R-0147, R-0148);
+- *full text consulted through an extraction tool*: a language model answered
+  precise questions on the publisher's PDF; figures must be rechecked before
+  any normative use (R-0125, R-0127, R-0128, R-0129, R-0137);
+- *claims at abstract level only*: text still not read (R-0123, R-0124,
+  R-0131, R-0139, R-0143, R-0145, R-0150).
+
+Reading a text does not verify its results: every figure stays
+AUTHOR-REPORTED. No code or dataset was opened. R-0151 to R-0154 were added in
+the same pass from the leads of KB-016.
+
 ---
 
 ## R-0122 — DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection
@@ -7280,7 +7299,8 @@ AI-DETECTION, MULTILINGUAL
 
 ### Languages
 
-8 languages; the abstract does not name them.
+English, Chinese, Spanish, Arabic, French, Russian, Portuguese, German.
+Italian, Japanese, Polish and Dutch are not included.
 
 ### Claims Relevant to Project
 
@@ -7290,20 +7310,31 @@ paraphrasing and perturbation attacks. The abstract reports that performance
 depends on domain, generator, attack, text length and refinement operation,
 differently by language.
 
+Full text (arXiv 2605.15518v2, 2026-12-24; AUTHOR-REPORTED): 3,456,000
+samples of 64 to 512 tokens, 12 detectors, 8 attacks. The best trained
+detectors reach an average F1 of 95.58 and 95.48 on human against machine
+text; at a false-positive rate of 1% they reach 91.31 and 93.20. The best
+statistical detector reaches 70.10 and 57.36. When LLM-refined human text is
+a third class the best average F1 falls to 87.68 (81.10 at 1%). Trained
+detectors lose 28.1% under unseen paraphrase and 13.1% under unseen
+perturbation. Tested on a language not used in training, their F1 falls from
+95.3 to 91.4 with two classes and from 87.10 to 66.28 with three.
+
 ### Methodology
 
 Benchmark construction and detector evaluation across 8 dimensions.
 
 ### Limitations
 
-Abstract read, full text not read. No per-language figure is given in the
-abstract.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Eight languages; ageing of the
+generators; watermarks excluded; human texts from before 2022 (all stated by
+the authors).
 
 ### Relevance
 
 Most recent peer-reviewed multilingual detection benchmark found in this
-pass; candidate source for Q-004 and KB-008 once its language list and
-tables are read.
+pass; candidate source for Q-004 and KB-008 in the languages it covers.
 
 ### Potential Project Impact
 
@@ -7311,11 +7342,12 @@ Research (R04, R05, R08); Validation (benchmark choice)
 
 ### Reproducibility
 
-Unknown (release not stated in the abstract)
+Partial (code and data linked at github.com/AIDC-AI/Marco-LLM, for
+non-commercial research; not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7462,27 +7494,40 @@ AI-DETECTION, MULTILINGUAL
 
 ### Languages
 
-Italian.
+Italian (news only).
 
 ### Claims Relevant to Project
 
 Overview paper of an EVALITA 2026 shared task on detecting and segmenting
-machine-generated text in Italian. The publisher record has no abstract, so
-no content or result is recorded here.
+machine-generated text in Italian.
+
+Text consulted (publisher PDF, two passes, 2026-12-24; AUTHOR-REPORTED): Two
+tasks: classify a whole text, and find the character where machine text
+begins. Human texts come from two Italian newspapers. 15,135 training and
+13,268 test texts; the test generators differ from the training ones and
+include models trained from scratch on Italian. Six teams, 35 runs. The best
+submitted run reaches an accuracy of 0.9458 with a false-positive rate of
+0.0048; the baseline reaches 0.8769 and 0.0315. A commercial detector run
+outside the competition reaches 0.8893 with no false positive. Models
+trained from scratch on Italian are the hardest to detect, with recall near
+50%. On the boundary task the best mean error is 52.54 characters, against
+57.56 for the baseline.
 
 ### Methodology
 
-Shared task; not reviewed.
+Shared task with common data and rankings; two sub-tasks.
 
 ### Limitations
 
-Only the bibliographic record was verified. Task design, data and results:
-TO BE VERIFIED.
+Full text consulted through an extraction tool, not line by line: recheck
+every figure before any normative use. One domain. Licence of the data not
+found. The false-positive rate of the second system is 0.0176 in the table
+and 0.178 in the text: recorded as inconsistent, not resolved.
 
 ### Relevance
 
-First shared task found on detection in Italian. High priority for a full
-read, because Italian is the owner's language and a project target.
+First shared task found on detection in Italian, a project target. The much
+lower Italian result of R-0126 is probably due to its training data.
 
 ### Potential Project Impact
 
@@ -7490,11 +7535,11 @@ Research (R05); Q-004
 
 ### Reproducibility
 
-Unknown
+Partial (task website desegma.github.io; data terms not verified)
 
 ### Status
 
-UNREVIEWED — record verified, content TO BE VERIFIED
+RELEVANT — record verified, full text consulted through an extraction tool
 
 ---
 
@@ -7522,13 +7567,29 @@ AI-DETECTION, MULTILINGUAL, EVALUATION
 
 ### Languages
 
-English and a multilingual subtask; the abstract does not list the
-languages.
+English subtask; multilingual test set in 15 languages, among them Italian,
+German, Spanish, Dutch, Chinese, Japanese, Russian and Arabic.
 
 ### Claims Relevant to Project
 
 Overview of a shared task on binary detection, with a monolingual English
 subtask (36 teams) and a multilingual subtask (27 teams).
+
+Full text and the appendix tables on data (arXiv 2501.11012v2, 2026-12-24;
+AUTHOR-REPORTED): Best macro-F1: 83.07 in English (baseline 73.42) and 79.16
+in the multilingual subtask (baseline 74.16, passed by seven teams only).
+For the top team accuracy is 88.3 in German, 89.5 in Spanish, 82.2 in Dutch,
+94.2 in Chinese and 77.0 in Japanese (600 texts). Several teams lose 8 to 15
+points when the generator is given better prompts.
+
+**Italian needs care.** The 5,296 test texts are news from one source, with
+one generator. Nearly every system stops at an accuracy of 52.9%, and one
+reaches 78.3%. The authors' prose calls this competitive; their Table 11
+does not support that. INFERENCE: 52.9% is the share of machine texts in
+that test (2,800 of 5,296), and Table 13 lists no human Italian text in the
+training data, so most systems probably label every Italian text as
+machine-written. The result would then measure a gap in the training data,
+not the difficulty of Italian.
 
 ### Methodology
 
@@ -7536,7 +7597,9 @@ Shared task with common data and rankings.
 
 ### Limitations
 
-Abstract read, full text not read. The abstract gives no score.
+Full text read (main body, and the data tables of the appendix). The arXiv version was read,
+not compared with the published one. Two classes only; possible leakage
+between public sources; overlap of the datasets is not analysed.
 
 ### Relevance
 
@@ -7549,11 +7612,11 @@ Research (R04, R05, R08)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Available (texts and labels described as public on GitHub; not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7581,13 +7644,19 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+Not found in the consulted text.
 
 ### Claims Relevant to Project
 
 Dynamic benchmark covering 7 LLM families and 29 versions, both updates over
 time and derived models (fine-tuning, pruning). All 14 detection methods
 tested struggle to generalize to evolving LLMs (AUTHOR-REPORTED).
+
+Text consulted (publisher PDF, 2026-12-24; AUTHOR-REPORTED): 29 versions of
+7 model families, 5 datasets, 21,750 machine texts. Example of drift: the
+score of Fast-DetectGPT falls from 0.8003 to 0.7422 between versions of
+GPT-4o, and from 0.91 to 0.65 for a Claude Haiku model; a pruned Llama model
+gives 0.61.
 
 ### Methodology
 
@@ -7596,8 +7665,9 @@ family.
 
 ### Limitations
 
-Abstract read, full text not read. Measures drift of the generating models,
-not drift of the detectors themselves.
+Full text consulted through an extraction tool, not line by line: recheck
+every figure before any normative use. Measures drift of the generating
+models, not drift of the detectors themselves.
 
 ### Relevance
 
@@ -7610,11 +7680,11 @@ Research (R04, R07); Validation (re-evaluation triggers)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Available (code linked at github.com/happy-Moer/EvoBench; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text consulted through an extraction tool
 
 ---
 
@@ -7641,7 +7711,7 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English (RAID, the English part of M4, and a news dataset).
 
 ### Claims Relevant to Project
 
@@ -7651,14 +7721,23 @@ Detector scores are substantially predictable from surface form, although
 detectors keep some signal beyond it. Benchmark performance alone does not
 show a stable, transferable signal of machine generation.
 
+Text consulted (publisher PDF, 2026-12-24; AUTHOR-REPORTED): A classifier
+that sees only 86 formatting and surface features reaches an AUROC of 0.974,
+0.968 and 0.999 inside the three benchmarks, and 0.281 to 0.72 when moved
+from one benchmark to another. Those features explain up to 69%, 60% and 77%
+of the variance of the scores of ten detectors. Normalising paragraphs
+lowers one detector from 0.842 to 0.812 and another from 0.673 to 0.649, and
+leaves the others almost unchanged.
+
 ### Methodology
 
 Surface-feature classifiers and controlled reformatting on three benchmarks.
 
 ### Limitations
 
-Abstract read, full text not read. Three benchmarks. Causal effects are
-described as partial and detector-specific.
+Full text consulted through an extraction tool, not line by line: recheck
+every figure before any normative use. English only. Three benchmarks.
+Causal effects are described as partial and detector-specific.
 
 ### Relevance
 
@@ -7671,11 +7750,11 @@ Research (R07, R08); Validation (detector protocol)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no code link found)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text consulted through an extraction tool
 
 ---
 
@@ -7702,7 +7781,7 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+Not established in the consulted text.
 
 ### Claims Relevant to Project
 
@@ -7711,13 +7790,22 @@ on existing benchmarks. Existing detectors lose performance consistently
 when the shortcuts are removed. Presents a shortcut-controlled benchmark,
 AIGT-SignalBench.
 
+Text consulted (publisher PDF, first 100,000 of about 118,000 characters,
+2026-12-24; AUTHOR-REPORTED): A logistic regression on nine shortcut
+features falls from an AUROC of 0.884 to 0.528 once the shortcuts are
+controlled. Zero-shot detectors lose 0.214 to 0.286 on average, trained
+detectors 0.097 to 0.123. The controlled benchmark has 1,260 texts, 7
+domains and 6 generators.
+
 ### Methodology
 
 Decomposition of detection signals; controlled benchmark.
 
 ### Limitations
 
-Abstract read, full text not read. Magnitudes are not in the abstract.
+Full text consulted through an extraction tool, not line by line: recheck
+every figure before any normative use. Small benchmark; the authors state
+that not every shortcut is removed.
 
 ### Relevance
 
@@ -7730,11 +7818,11 @@ Research (R07, R08); Validation (detector protocol)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (not established)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text consulted through an extraction tool
 
 ---
 
@@ -7760,7 +7848,7 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English texts; the paper does not state the language explicitly.
 
 ### Claims Relevant to Project
 
@@ -7769,14 +7857,25 @@ Twelve detectors on 15K samples with different degrees of AI polishing
 AI-generated, and do not separate degrees of AI involvement well
 (AUTHOR-REPORTED).
 
+Full text (arXiv 2502.15666v2, 2026-12-24; AUTHOR-REPORTED): 14.7K samples
+built from 300 human texts in 6 domains, with 5 polishing models. Thresholds
+were tuned first, to a false-positive rate of 1% to 8% on untouched human
+text. One detector goes from 6.83% on untouched text to 40.87% on extremely
+lightly polished text, and flags 26.85% of texts with 1% of words changed.
+With one weaker polishing model, extremely light edits are flagged by three
+commercial detectors in 32.31%, 42.56% and 64.71% of cases. Another detector
+flags 47.69% of lightly and 51.98% of heavily polished texts, so it does not
+measure the degree of AI use.
+
 ### Methodology
 
 Dataset of human texts refined at controlled levels of AI involvement.
 
 ### Limitations
 
-Abstract read, full text not read. False-alarm rates are not in the
-abstract.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Few source texts (300). Commercial
+detectors were measured at one moment.
 
 ### Relevance
 
@@ -7789,11 +7888,11 @@ Research (R04); Scientific Specification (what a detection result may claim)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Available (github.com/ShoumikSaha/ai-polished-text; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7892,14 +7991,24 @@ false-positive rates on human text ranged from 0.0% to 100.0%. The same
 edits raised scores in some detectors and lowered them in others; score
 changes correlated with the extent of editing (AUTHOR-REPORTED).
 
+Full text (arXiv 2608.26710v1, 2026-12-24; AUTHOR-REPORTED): False-positive
+rates on manuscripts written before ChatGPT: 88% to 100% for six older or
+statistical detectors, 25.2% and 19.9% for two recent zero-shot detectors,
+16.7% for a trained one, and below 1% for four others. After professional
+human editing the two zero-shot detectors rise to 31.6% and 27.3%, while the
+trained one falls to 7.6%. The amount of editing explains at most 4.1% of
+the variation in score.
+
 ### Methodology
 
 Paired comparison that controls for content and authorship.
 
 ### Limitations
 
-Abstract read, full text not read. Data from a single service. The abstract
-does not name the detectors.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Data from a single service. Absolute
+rates depend on the thresholds used. No machine-written control texts, so
+nothing is measured about detection. No commercial detector.
 
 ### Relevance
 
@@ -7912,11 +8021,11 @@ Research (R04, R07); Scientific Specification (FPR claims)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no release found in the main body)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7944,7 +8053,7 @@ AI-DETECTION, MULTILINGUAL
 
 ### Languages
 
-Czech.
+Czech; one check on English essays.
 
 ### Claims Relevant to Project
 
@@ -7952,19 +8061,28 @@ In Czech, texts by non-native speakers do not have lower perplexity than
 texts by native speakers, and detectors from three families show no
 systematic bias against non-native speakers (AUTHOR-REPORTED).
 
+Full text (arXiv 2602.05769v1, 2026-12-24; AUTHOR-REPORTED): Entropy is
+higher in texts by non-native writers than in those by young native writers
+(3.48 against 3.19). On the English essays used by the earlier study on this
+bias, the commercial detector tested still flags 23.1% of non-native texts
+and none of the native ones; the earlier study reported a mean of 61.3%. The
+absence of bias therefore holds for Czech, not in general.
+
 ### Methodology
 
 Perplexity analysis and tests of three detector families.
 
 ### Limitations
 
-Abstract read, full text not read. One language, not among the 13 project
-targets. Student research workshop paper.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. One main language, not among the 13
+project targets. Samples of at most 100 texts, 29 for the advanced learners.
+Student research workshop paper.
 
 ### Relevance
 
-Contradicts a generalization of R-0022 to other languages and newer
-detectors. Both findings are preserved, per RESEARCH-MAP.md §22.
+Contradicts a generalization of R-0022 to other languages. For newer detectors
+on English the gap is smaller, but does not disappear. Both findings are preserved, per RESEARCH-MAP.md §22.
 
 ### Potential Project Impact
 
@@ -7972,11 +8090,11 @@ Research (R04, R05); DCQ-007 wording
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no release found in the main body)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8004,7 +8122,7 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+Chinese and English.
 
 ### Claims Relevant to Project
 
@@ -8013,15 +8131,23 @@ of zero-shot detectors. Applied directly, it bounds the rate but
 significantly reduces detection; a multiscaled variant is proposed to
 recover it (AUTHOR-REPORTED). Presents a calibration dataset, RealDet.
 
+Full text (arXiv 2505.05084v2, 2026-12-24; AUTHOR-REPORTED): The bound is
+computed separately for groups of texts of similar length, from 5,000 human
+texts. At a false-positive rate of 0.5% on the authors' dataset, detection
+rises from 70.16% to 84.34% for one zero-shot detector and from 51.22% to
+69.32% for another. The guarantee holds only when the text comes from the
+same distribution as the calibration texts. The authors oppose punitive use.
+
 ### Methodology
 
 Conformal calibration on human-written text.
 
 ### Limitations
 
-Abstract read, full text not read. How the bound behaves when the text
-differs from the calibration data was not checked. Does not address
-prevalence (R-0086).
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. The guarantee is lost when the text
+differs from the calibration data. Does not address prevalence (R-0086). Two
+languages.
 
 ### Relevance
 
@@ -8034,11 +8160,11 @@ Research (R07); Validation (statistical methodology)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (dataset described; release not checked)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8074,14 +8200,21 @@ data splits, model availability and missing details. Added stylometric
 features stay within seed variance once predictability-based features are
 used.
 
+Full text (arXiv 2603.15034v2, 2026-12-24; AUTHOR-REPORTED): The replicated
+scores differ from the published ones by 0.008 to 0.070 F1 points. Reported
+causes: a different data split, Spanish models no longer available, and
+early stopping missing from the released code. A single multilingual
+configuration is comparable on detection and better on attribution.
+
 ### Methodology
 
 Replication over three random seeds, with ablation.
 
 ### Limitations
 
-Abstract read, full text not read. Concerns attribution as well as
-detection; one system.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Concerns attribution as well as
+detection; one system; three random seeds.
 
 ### Relevance
 
@@ -8097,7 +8230,7 @@ Partial (documented by the authors as incomplete)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8123,7 +8256,7 @@ ADVERSARIAL-ROBUSTNESS, TEXT-TRANSFORMATION
 
 ### Languages
 
-Not stated in the abstract.
+English.
 
 ### Claims Relevant to Project
 
@@ -8131,15 +8264,21 @@ Black-box evasion by style transfer (MASH). Average attack success rate of
 92% over 6 datasets and 5 detectors, 24 points on average above the
 strongest baselines (AUTHOR-REPORTED).
 
+Text read in part (arXiv 2601.08564v2, 2026-12-24; AUTHOR-REPORTED): Against
+commercial detectors the average success is 89%. It is near zero on one
+dataset when the attack is moved to another domain. Training the detector
+against the attack brings the success rate from 92% to near zero, but costs
+18.7% of accuracy on clean texts.
+
 ### Methodology
 
 Supervised fine-tuning, preference optimization and refinement at inference.
 
 ### Limitations
 
-Abstract read, full text not read. Single group; the success metric and
-preservation figures were not checked. Registered as evidence of detector
-fragility only.
+Main results read in part (method, main tables, limitations). The arXiv
+version was read, not compared with the published one. Single group; English
+only. Registered as evidence of detector fragility only.
 
 ### Relevance
 
@@ -8153,11 +8292,11 @@ Research (R04, R06); Security
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (code linked in the abstract; not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, main results read in part
 
 ---
 
@@ -8184,7 +8323,7 @@ WATERMARKING, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English (financial filings and earnings calls).
 
 ### Claims Relevant to Project
 
@@ -8195,6 +8334,14 @@ estimate that most sentence-length regulated outputs fall below that length
 under realistic paraphrase. A tamper-evident log with calibrated retrieval
 avoids the barrier for false positives, without a guarantee on coverage.
 
+Text consulted (publisher PDF, 2026-12-24; AUTHOR-REPORTED): Detection rate
+at 100 tokens and a false-positive rate of 1%, for a common watermark: 0.99
+unedited, 0.86 after light edits, 0.27 and 0.14 after two kinds of
+paraphrase, 0.05 after repeated paraphrase. A second scheme behaves alike
+(0.98 to 0.04); the most robust falls from 0.98 to 0.11. Looking the text up
+in a log keeps 1.00 to 0.79. The authors' example of a critical length is
+about 216 tokens, under assumed parameters.
+
 ### Methodology
 
 Theoretical lower bound with a matching bound for one watermark family under
@@ -8202,9 +8349,11 @@ a simplified edit channel.
 
 ### Limitations
 
-Abstract read, full text not read. The bound is proven for the simplified
-channel; for realistic paraphrase it is an estimate. The authors state that
-the barrier appears at negligible distortion, not at deployed budgets.
+Full text consulted through an extraction tool, not line by line: recheck
+every figure before any normative use. One domain, one main model of 6.7
+billion parameters. The bound is proven for the simplified channel; for
+realistic paraphrase it is an estimate. The authors state that the barrier
+appears at negligible distortion, not at deployed budgets.
 
 ### Relevance
 
@@ -8217,11 +8366,12 @@ Research (R02, R03); Scientific Specification (short-text limits)
 
 ### Reproducibility
 
-Not applicable (theory); empirical part not checked
+Partial (theory; code for the experiments linked at
+github.com/phx0i/provenance-horizon, not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text consulted through an extraction tool
 
 ---
 
@@ -8249,7 +8399,7 @@ WATERMARKING, ADVERSARIAL-ROBUSTNESS
 
 ### Languages
 
-Not stated in the abstract.
+English data; the text read does not state the language as a choice.
 
 ### Claims Relevant to Project
 
@@ -8258,14 +8408,22 @@ watermarking (R-0096). Automated random-walk attacks removed watermarks 26%
 of the time, 10% under human quality review; quality detectors misjudged
 edits (77% accuracy) (AUTHOR-REPORTED).
 
+Full text (arXiv 2505.06827v1, 2026-12-24; AUTHOR-REPORTED): Three
+watermarks, 270 watermarked texts from one model. Average attack success
+26.13%, and 10.47% when a successful attack must also keep quality: people
+judged 59.52% of the reviewed successes degraded. The best automatic quality
+judge has an F1 of 77.4%.
+
 ### Methodology
 
 Large-scale experiments with human-validated assessment.
 
 ### Limitations
 
-Abstract read, full text not read. Covers random-walk attacks only, not LLM
-paraphrasing (R-0039) or translation (R-0065, R-0066).
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Three schemes, one generator, ten
+volunteer annotators. Covers random-walk attacks only, not LLM paraphrasing
+(R-0039) or translation (R-0065, R-0066).
 
 ### Relevance
 
@@ -8278,11 +8436,11 @@ Research (R02, R03)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no release found in the main body)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8369,13 +8527,20 @@ WATERMARKING, SECURITY
 
 ### Languages
 
-Not stated in the abstract.
+English data; the text read does not state the language as a choice.
 
 ### Claims Relevant to Project
 
 Spoofing attack (DITTO): a model distilled from a watermarked model
 reproduces its watermark, so text can be falsely attributed to the victim
 model.
+
+Full text (arXiv 2510.10987v3, 2026-12-24; AUTHOR-REPORTED): At a
+false-positive rate of 1%, text from the imitating model is accepted as the
+victim's in 70% of cases for an 8-billion-parameter victim model and 99% for
+a smaller one. Against a deployed-type scheme the result depends on the
+dataset: 84% to 89% on one, 13% and 6% on another. Across model families:
+43% to 55%. No defence is proposed.
 
 ### Methodology
 
@@ -8384,7 +8549,9 @@ in R-0045.
 
 ### Limitations
 
-Abstract read, full text not read. Success rates are not in the abstract.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Quality is measured by perplexity only.
+Open models only.
 
 ### Relevance
 
@@ -8397,11 +8564,11 @@ Research (R03); Security
 
 ### Reproducibility
 
-Available (code linked in the abstract; not opened)
+Available (github.com/hsannn/ditto; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8428,7 +8595,7 @@ WATERMARKING
 
 ### Languages
 
-Not stated in the abstract.
+English data; the text read does not state the language as a choice.
 
 ### Claims Relevant to Project
 
@@ -8436,18 +8603,26 @@ Third-party watermark verification without the provider's key (TTP-Detect),
 framed as relative hypothesis testing with a proxy model (AUTHOR-REPORTED
 performance).
 
+Text read in part (arXiv 2603.14968v2, 2026-12-24; AUTHOR-REPORTED): The
+verifier does not need the key, but does need the provider to generate
+reference texts with and without the watermark. AUC above 0.99 for one
+common scheme, 0.896 to 0.957 for a second, 0.826 to 0.920 for a third;
+weaker for schemes that do not distort the distribution.
+
 ### Methodology
 
 Black-box detection with a proxy model and relative measurements.
 
 ### Limitations
 
-Abstract read, full text not read. Figures and required access were not
-checked.
+Main results read in part (method, main tables, limitations). The arXiv
+version was read, not compared with the published one. Not usable by a third
+party without the provider's cooperation. English only.
 
 ### Relevance
 
-Addresses the key-agnostic detection question that KB-010 left open. R-0042
+Addresses in part the key-agnostic detection question that KB-010 left open:
+the provider must still cooperate. R-0042
 describes a deployment that can be checked only with the provider's key.
 
 ### Potential Project Impact
@@ -8456,11 +8631,11 @@ Research (R03); Architecture (external evidence)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no release found in the parts read)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, main results read in part
 
 ---
 
@@ -8487,7 +8662,7 @@ WATERMARKING, SEMANTIC-PRESERVATION
 
 ### Languages
 
-Not stated in the abstract.
+English data; the text read does not state the language as a choice.
 
 ### Claims Relevant to Project
 
@@ -8495,14 +8670,24 @@ Current watermarking methods substantially compromise factual accuracy in
 medical text, because they reweight low-entropy tokens that often carry key
 terminology (AUTHOR-REPORTED). Proposes a factuality-weighted score.
 
+Full text (arXiv 2509.07755v2, 2026-12-24; AUTHOR-REPORTED): Four watermarks
+on medical language models of about 7 billion parameters. A model used as
+judge lowers its scores by 12.42% for relevance, 11.58% for coherence and
+11.09% for accuracy on average. Automatic consistency metrics hardly move
+(less than 1%), so they do not see this damage. On summaries of fewer than
+100 tokens a common scheme is detected in 57% of cases with one model and 9%
+with another.
+
 ### Methodology
 
 LLM judge plus human validation.
 
 ### Limitations
 
-Abstract read, full text not read. One domain; the composite score is the
-authors' own.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. One domain; the composite score is the
+authors' own. Quality is judged mostly by a model; six human respondents, on
+one task and one scheme.
 
 ### Relevance
 
@@ -8515,11 +8700,11 @@ Research (R02, R06); Scientific Specification (S04)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (code linked at github.com/rochanaph; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8606,7 +8791,7 @@ WATERMARKING
 
 ### Languages
 
-Not stated in the abstract.
+English, Japanese, Chinese (one model each).
 
 ### Claims Relevant to Project
 
@@ -8615,19 +8800,25 @@ watermark detection. The tokens responsible are infrequent and temporary; a
 post-hoc rollback method improves detectability and robustness
 (AUTHOR-REPORTED).
 
+Full text (arXiv 2508.20718v1, 2026-12-24; AUTHOR-REPORTED): At 100 tokens
+the mismatch touches 17.7% of texts with the English model, 9.6% with the
+Japanese one and 18.1% with the Chinese one; it grows with length. Fewer
+than 0.5% of tokens are involved. The gain in watermark detection from the
+rollback method is small, as the authors state.
+
 ### Methodology
 
 Analysis of inconsistent tokens and proposed corrections.
 
 ### Limitations
 
-Abstract read, full text not read. Effect by language is not in the
-abstract.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. One model per language, so language and
+model cannot be separated.
 
 ### Relevance
 
-One of the four papers that KB-010 listed as identified but unread; abstract
-now read.
+One of the four papers that KB-010 listed as identified but unread; now read.
 
 ### Potential Project Impact
 
@@ -8635,11 +8826,11 @@ Research (R02, R03)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Available (github.com/ryehr/Consistency; not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8725,7 +8916,7 @@ SEMANTIC-PRESERVATION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English.
 
 ### Claims Relevant to Project
 
@@ -8735,14 +8926,25 @@ compressed, given synonyms or logically equivalent negations. Reliability
 falls for information-dense claims; no metric is consistent in long
 contexts.
 
+Full text (arXiv 2511.07689v2, 2026-12-24; AUTHOR-REPORTED): Metrics tested:
+BARTScore, SummaC-Conv, SummaC-ZS, AlignScore, UniEval, MiniCheck.
+AlignScore and SummaC-ZS are the least reliable; UniEval and MiniCheck are
+relatively robust, but also fail on logically equivalent negations. Giving
+the metric more source context helps most of them. Information-dense claims
+score lower on two datasets and higher on the third, which qualifies the
+abstract.
+
 ### Methodology
 
 Seven factuality-preserving perturbations on three long-document datasets.
 
 ### Limitations
 
-Abstract read, full text not read. Summaries of long documents, not
-rewriting of a full text. The six metrics are not named in the abstract.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Summaries of long documents, not
+rewriting of a full text. English only. The altered texts were written by a
+model and checked by another, not by people; no comparison with human
+judgement.
 
 ### Relevance
 
@@ -8756,11 +8958,11 @@ Research (R06); Scientific Specification (S04)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (github.com/zainmujahid/metricEval-longSum; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8787,7 +8989,7 @@ SEMANTIC-PRESERVATION, MULTILINGUAL
 
 ### Languages
 
-Multilingual; the abstract does not list the languages.
+English, French, German, Spanish, Hindi, Arabic, Italian.
 
 ### Claims Relevant to Project
 
@@ -8796,6 +8998,14 @@ multilingual data only. Reports improvement over existing baselines,
 including English evaluators and translation-based approaches; evaluator
 quality follows the general language ability of the model (AUTHOR-REPORTED).
 
+Text read in part (arXiv 2507.20752v1, 2026-12-24; AUTHOR-REPORTED): Average
+balanced accuracy rises from 65.1 to 77.4 for one open model and from 75.6
+to 78.5 for another; a specialised English evaluator has 76.1 and a model of
+72 billion parameters, untrained, has 80.0. Training on English data alone
+gives the best average gain. In Italian the best evaluator reaches 85.0, on
+machine-translated data. Translating the text to English first often lowers
+the result.
+
 ### Methodology
 
 Synthetic data and cross-lingual transfer; language-specific against mixed
@@ -8803,13 +9013,15 @@ fine-tuning.
 
 ### Limitations
 
-Abstract read, full text not read. Model size, languages and release were
-not checked.
+Main results read in part (method, main tables, limitations). The arXiv
+version was read, not compared with the published one. Italian was tested
+only on a machine-translated dataset. Covers faithfulness only. Does not
+compare an original with its revision.
 
 ### Relevance
 
 A multilingual faithfulness option after R-0109 to R-0112: relevant to
-KB-013, but not evidence for the 13 target languages until read in full.
+KB-013. It covers five of the 13 target languages, for summaries only.
 
 ### Potential Project Impact
 
@@ -8817,11 +9029,11 @@ Research (R06, R09)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no release found in the parts read)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, main results read in part
 
 ---
 
@@ -8849,13 +9061,19 @@ SEMANTIC-PRESERVATION, MULTILINGUAL
 
 ### Languages
 
-14 languages; the abstract does not list them.
+14 languages, among them English, Italian, Spanish, German, French and
+Chinese.
 
 ### Claims Relevant to Project
 
 Multilingual dataset with span-level hallucination labels (PsiloQA).
 Fine-tuned encoder models perform best across languages and generalize
 cross-lingually (AUTHOR-REPORTED).
+
+Text read in part (arXiv 2510.04849v1, 2026-12-24; AUTHOR-REPORTED): 63,792
+training and 2,897 test examples. For Italian the best encoder reaches an
+average precision of 73.81 and an overlap of 66.57 with the labels. People
+checked only 100 English examples (overlap 71.0 with the model's labels).
 
 ### Methodology
 
@@ -8864,9 +9082,11 @@ GPT-4o.
 
 ### Limitations
 
-Abstract read, full text not read. Labels come from a model, not from
-people. The task is question answering, not comparison of an original with
-its revision.
+Main results read in part (method, main tables, limitations). The arXiv
+version was read, not compared with the published one. Labels come from one
+model, not from people; no human check outside English. Wikipedia only. The
+task is question answering, not comparison of an original with its revision.
+Languages are unevenly represented.
 
 ### Relevance
 
@@ -8879,11 +9099,11 @@ Research (R06, R09)
 
 ### Reproducibility
 
-Partial (dataset described as released; not opened)
+Available (github.com/s-nlp/psiloqa; not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, main results read in part
 
 ---
 
@@ -8911,7 +9131,8 @@ MULTILINGUAL, EVALUATION
 
 ### Languages
 
-10 languages; the abstract does not list them.
+English, French, Swahili, Chinese, Xhosa, Sesotho, Zulu, Yoruba, Igbo,
+Hausa. Italian is not included.
 
 ### Claims Relevant to Project
 
@@ -8920,14 +9141,21 @@ and Qwen2.5 7B. Non-English and multilingual calibration sets improve
 perplexity over English-only ones; some language-quantizer combinations
 degrade (AUTHOR-REPORTED).
 
+Full text (arXiv 2601.18306v1, 2026-12-24; AUTHOR-REPORTED): The choice of
+calibration language changes perplexity by up to 3.52 points with GPTQ and
+by about 0.35 with AWQ. On downstream tasks accuracy moves by about one or two
+points, often within the margin of error.
+
 ### Methodology
 
 Controlled comparison of calibration sets.
 
 ### Limitations
 
-Abstract read, full text not read. Perplexity is the reported measure. GPTQ
-and AWQ are not the llama.cpp formats of R-0119 to R-0121.
+Full text read (main body; appendices not read). The arXiv version was read,
+not compared with the published one. Two of the 13 project languages besides
+English. 4-bit only. GPTQ and AWQ are not the llama.cpp formats of R-0119 to
+R-0121.
 
 ### Relevance
 
@@ -8940,11 +9168,11 @@ Research (R09); Architecture (quantization defaults)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Unknown (no release found in the main body)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -9005,6 +9233,259 @@ Available (code linked in the abstract; not opened)
 ### Status
 
 RELEVANT — record verified, claims at abstract level only
+
+---
+
+## R-0151 — Auditing Cross-Lingual Fairness in Language Model Watermarking
+
+### Citation
+
+Alexander Nemecek, Osama Zafar, Debargha Ganguly, Vikash Singh, Vipin
+Chaudhary, Erman Ayday. "Auditing Cross-Lingual Fairness in Language Model
+Watermarking." arXiv:2608.20047v2. The arXiv record states acceptance at the
+NeurIPS 2026 Evaluations and Datasets Track; not checked at the venue.
+
+### Source
+
+https://arxiv.org/abs/2608.20047
+
+### Publication Date
+
+2026-08-20 (v1); 2026-11-10 (v2, read 2026-12-24)
+
+### Category
+
+WATERMARKING, MULTILINGUAL
+
+### Languages
+
+English, Dutch, French, Spanish, Portuguese, Turkish, Vietnamese, Hindi,
+Arabic, Chinese, Japanese. Italian and German are not included.
+
+### Claims Relevant to Project
+
+Six schemes, three open generators, 500 text pairs per case
+(AUTHOR-REPORTED). With base models four of the six schemes detect more than
+93% of texts on average, at a false-positive rate of 1%. With
+instruction-tuned models the average falls below 70% in 16 of 18 cases, if
+the same threshold is kept. The signal is mostly still there: separation
+stays above chance in 197 of 198 cases, so much of the loss is a threshold
+that no longer fits. Differences in detection follow language families more
+than chance would give. No single language is always the worst.
+
+### Methodology
+
+Measures detection at a calibrated threshold and, separately, without a
+threshold; three kinds of quality measure; comparison with a chance model.
+
+### Limitations
+
+Full text read (main body; appendices not read). Six of the eight language
+families are represented by one language. Open models of up to 12 billion
+parameters.
+
+### Relevance
+
+First lead of KB-016, verified. A watermark threshold set in one language or
+for one kind of model does not transfer. Bears on KB-008 and KB-010.
+
+### Potential Project Impact
+
+Research (R03, R05, R08); Validation (thresholds per language)
+
+### Reproducibility
+
+Unknown (no release found in the main body)
+
+### Status
+
+RELEVANT — record verified, full text read (main body)
+
+---
+
+## R-0152 — BanglaLorica: Design and Evaluation of a Robust Watermarking Algorithm for Large Language Models in Bangla Text Generation
+
+### Citation
+
+Amit Bin Tariqul, A N M Zahid Hossain Milkan, Sahab-Al-Chowdhury, Syed Rifat
+Raiyan, Hasan Mahmud, Md Kamrul Hasan. "BanglaLorica: Design and Evaluation
+of a Robust Watermarking Algorithm for Large Language Models in Bangla Text
+Generation." arXiv:2601.04534v1. Preprint, marked as under review.
+
+### Source
+
+https://arxiv.org/abs/2601.04534
+
+### Publication Date
+
+2026-01-08 (v1, read 2026-12-24)
+
+### Category
+
+WATERMARKING, ADVERSARIAL-ROBUSTNESS, MULTILINGUAL
+
+### Languages
+
+Bangla. Not among the 13 project targets.
+
+### Claims Relevant to Project
+
+Translating a watermarked text to English and back lowers the share of
+recognised texts from 88.5% to 9% for one scheme and from 91.2% to 13% for
+another. Adding a second watermark after generation recovers 40% to 50%, with
+some loss of meaning (AUTHOR-REPORTED).
+
+### Methodology
+
+500 prompts, texts of 100, 150 and 200 tokens, one model, one translation
+system.
+
+### Limitations
+
+Full text read (main body; appendices not read). Not peer-reviewed as far as
+the record shows. The false-positive rate behind the figures is not given.
+The combined method was tested at 100 tokens only.
+
+### Relevance
+
+Second lead of KB-016, verified. Agrees with R-0065 and R-0066 on
+translation as a removal route, in a further language.
+
+### Potential Project Impact
+
+Research (R03, R05)
+
+### Reproducibility
+
+Unknown (no release found in the main body)
+
+### Status
+
+PARTIALLY_RELEVANT — record verified, full text read (main body)
+
+---
+
+## R-0153 — European Commission: Code of Practice on Marking and Labelling of AI-Generated Content
+
+### Citation
+
+European Commission. "Code of Practice on marking and labelling of
+AI-generated content." Final version announced on 10 June 2026.
+
+### Source
+
+https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content ;
+https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content
+
+### Publication Date
+
+2026-06-10; pages consulted 2026-12-24.
+
+### Category
+
+PROVENANCE, WATERMARKING
+
+### Languages
+
+Not applicable.
+
+### Claims Relevant to Project
+
+The Commission's pages state that the code is voluntary and supports the
+transparency obligations of Article 50 of the AI Act, which apply from 2
+August 2026. Providers must mark outputs in a machine-readable, detectable
+way, as far as technically feasible. About 190 organisations had signed by
+the end of July 2026.
+
+### Methodology
+
+Not applicable (public policy document).
+
+### Limitations
+
+Only the two web pages were consulted, through an extraction tool. The code
+itself was not opened: which techniques it asks for, and what it says about
+short or edited text, is TO BE VERIFIED. This entry is not legal advice.
+
+### Relevance
+
+Third lead of KB-016: the code exists and is final. More text may carry
+marks from 2026 on; this says nothing on how reliably they survive editing
+(R-0137, R-0152).
+
+### Potential Project Impact
+
+Research (R03, R07); no requirement follows from this entry.
+
+### Reproducibility
+
+Not applicable
+
+### Status
+
+PARTIALLY_RELEVANT — existence and dates verified on the Commission's pages, text of the code not read
+
+---
+
+## R-0154 — UniTor at DeSegMa-IT (EVALITA 2026, participant paper)
+
+### Citation
+
+Federico Borazio, Giacomo De Luca, Daniele Pasquini, Danilo Croce, Roberto
+Basili. Paper of the UniTor team at the DeSegMa-IT task, Proceedings of
+EVALITA 2026, paper 10 (exact title and pages TO BE VERIFIED).
+
+### Source
+
+https://aclanthology.org/2026.evalita-1.10/
+
+### Publication Date
+
+2026 (day not given); consulted 2026-12-24.
+
+### Category
+
+AI-DETECTION, MULTILINGUAL
+
+### Languages
+
+Italian (news only).
+
+### Claims Relevant to Project
+
+One system of the task of R-0125, seen from inside (AUTHOR-REPORTED). A
+trained classifier reaches an accuracy of 92.87% as submitted. A zero-shot
+detector, without training, reaches 82.86%. **On texts shorter than 128
+tokens accuracy is 76.83%**, and the errors are mostly machine texts taken
+for human.
+
+### Methodology
+
+Fine-tuned encoder models, with extra training data and an error analysis.
+
+### Limitations
+
+Full text consulted through an extraction tool, not line by line: recheck
+every figure before any normative use. In the training data human texts are
+about twice as long as machine texts, so length may act as a shortcut
+(compare R-0129). Some figures in the paper are not consistent with each
+other.
+
+### Relevance
+
+Fourth lead of KB-016. The only figure found so far on short Italian texts.
+
+### Potential Project Impact
+
+Research (R02, R04, R05)
+
+### Reproducibility
+
+Unknown (not established)
+
+### Status
+
+RELEVANT — record verified, full text consulted through an extraction tool
 
 ---
 

@@ -420,6 +420,15 @@ They reduce the shortage of resources; they do not establish performance per
 language, because only abstracts were read. No change of capability state
 follows. The item remains `TRIAGED`. Next: read R-0125 and R-0122 in full.
 
+### Update (2026-12-24, reading of the full texts)
+
+R-0122 and R-0125 are read. R-0122 does not cover Italian, Japanese, Polish,
+Dutch, Turkish or Indonesian. For Italian there is now a dedicated task on
+news (R-0125) and one figure on short texts (R-0154); the poor
+Italian result of R-0126 probably reflects training data without human Italian
+texts. Outside news nothing was found for Italian in this pass. R-0123 and R-0124 remain unread. The item remains
+`TRIAGED`.
+
 ---
 
 ## KB-009 — Unverified Secondary-Sourced Figures From R04 Literature Pass
@@ -591,6 +600,14 @@ spoofing (R-0140), damage to facts and low detection in constrained tasks
 (R-0142, R-0143). In the other direction, R-0138 finds one class of removal
 attacks less effective than theory suggests. The item remains `TRIAGED`.
 
+### Update (2026-12-24, reading of the full texts)
+
+Of the four unread papers, three are now read: the cross-lingual audit
+(R-0151), BanglaLorica (R-0152) and the tokenization paper (R-0144). WaterMax
+is not. Detection without the key (R-0141) still needs the provider's
+cooperation, so that question stays open. R-0139, R-0143 and R-0145 remain
+unread. The item remains `TRIAGED`.
+
 ---
 
 ## KB-011 — Translation-Based Evasion Is a Distinct, Materially Significant Attack Class Not Yet Reflected in R02/R03
@@ -679,6 +696,12 @@ R-0044 (Findings of EMNLP 2026). Translation-based evasion therefore rests
 on more peer-reviewed sources than when this item was written. BanglaLorica
 (KB-016) would add a further language, once verified.
 
+### Update (2026-12-24, reading of the full texts)
+
+R-0152 confirms the effect of round-trip translation in Bangla, for one model
+and one translation system. It is a preprint and gives no false-positive
+rate.
+
 ---
 
 ## KB-012 — Factual-Consistency Metrics Are Unvalidated, and Certainty/Hedging Is an Unnamed Preservation Dimension
@@ -763,6 +786,12 @@ equivalent negation. This is evidence against adopting such a metric without
 a project-specific test. The bridging study on original and revised pairs is
 still missing. On gap (2), R-0078 is now peer-reviewed. The item remains
 `TRIAGED`.
+
+### Update (2026-12-24, reading of the full texts)
+
+R-0146 is read in full. AlignScore (R-0085) is among the two least reliable of
+the six metrics tested. The study is in English, on summaries, with altered
+texts written by a model. The bridging study is still missing.
 
 ---
 
@@ -856,6 +885,14 @@ against its revision, and their language lists were not read. The title of
 this item is therefore too strong as a statement about the field; it still
 holds for this project's task. The `NOT_SUPPORTED` states of
 `SPECIFICATION-MAP.md` §22.1 are unchanged.
+
+### Update (2026-12-24, reading of the full texts)
+
+R-0147 covers English, French, German, Spanish, Hindi, Arabic and Italian;
+Italian only through machine translation. R-0148 covers 14 languages, Italian
+included, with labels from a model and a human check on 100 English examples.
+Both were read in part. The finding of this item still holds for this
+project's task.
 
 ---
 
@@ -955,6 +992,11 @@ overstates real use. One web search found no study on whether quantization
 preserves the detection quality of Binoculars or Fast-DetectGPT; the
 experiment proposed here remains open.
 
+### Update (2026-12-24, reading of the full texts)
+
+R-0127 to R-0130 are now read or consulted and confirm the direction. Losses:
+R04 §39.6.
+
 ---
 
 ## KB-015 — Quantization's Interaction With Multilingual Capability Is Unstudied
@@ -1032,6 +1074,12 @@ R-0119 to R-0121, and their abstracts give no loss per language against full
 precision. The caution of this item is reinforced: do not infer non-English
 quality from English benchmarks. The project-run comparison is still useful.
 
+### Update (2026-12-24, reading of the full texts)
+
+R-0149 is read: the calibration language matters much more for GPTQ than for
+AWQ, and little for downstream accuracy. It has no Italian and no llama.cpp
+format. R-0150 remains unread.
+
 ---
 
 ## KB-016 — Leads Found by Search but Not Verified at the Source
@@ -1089,3 +1137,19 @@ MEDIUM
 A session with access to arxiv.org, aclanthology.org, neurips.cc and
 europa.eu should read these leads, and the full texts of R-0122 to R-0150,
 starting with R-0125, R-0122, R-0128, R-0129 and R-0146.
+
+### Update (2026-12-24, reading of the full texts)
+
+All four leads were checked at the source. None is discarded.
+
+| Lead | Outcome | Entry |
+|---|---|---|
+| Cross-lingual audit | Verified, full text read. It does find gaps that follow language families | R-0151 |
+| BanglaLorica | Verified, full text read. The figures match; the false-positive rate is missing | R-0152 |
+| EU code of practice | Existence, date and voluntary nature verified on the Commission's pages. The code itself was not opened | R-0153 |
+| Papers of the Italian task | Five exist (`2026.evalita-1.6` to `1.10`). One consulted, four not read | R-0154 |
+
+Remaining: the text of the EU code; papers 1.6 to 1.9; R-0123, R-0124,
+R-0131, R-0139, R-0143, R-0145 and R-0150. arXiv can be read directly from the
+session; the ACL Anthology only through an extraction tool with an hourly
+limit. The item remains `TRIAGED` until the EU code is read.

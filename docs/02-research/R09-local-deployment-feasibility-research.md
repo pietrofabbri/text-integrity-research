@@ -394,6 +394,27 @@ not filled with plausible assumptions:
    entirely open question — no source in this pass measured it in either
    direction.
 
+## 10.8 Update of 2026-12-24 — Quantization Across Languages
+
+Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
+used; those known from the abstract alone are listed as unread. All figures
+are AUTHOR-REPORTED. Nothing
+here is a requirement (`DEC-009`).
+
+- §10.5 and item 5 of §10.7 say that no source measures how quantization
+  interacts with language. One now does, in part. The language of the
+  calibration texts moves perplexity by up to 3.52 points with one method
+  (GPTQ) and about 0.35 with another (AWQ); accuracy on downstream tasks moves
+  by one or two points, often within the margin of error (R-0149).
+- The study covers English, French, Chinese and seven African languages, at 4
+  bits. It does not cover Italian, nor the llama.cpp formats of R-0119 to
+  R-0121. It does not settle whether non-English quality falls faster.
+- Small encoders do well at marking errors at word level in 14 languages, on a
+  question-answering task (R-0148, read in part). They would fit the storage
+  budget; their fit to this project's task is not measured.
+
+**Still unread:** R-0150.
+
 ---
 
 # 11. Status of This Domain — Confirmed

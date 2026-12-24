@@ -581,6 +581,24 @@ abstracts were read:
   human texts lightly revised with AI;
 - documents that cite R-0063 or R-0066: check venue and title.
 
+### Progress (2026-12-24, second pass)
+
+Done, only with sources whose text was opened:
+
+- R02 §37.6, R03 §43.7, R04 §39.6, R05 §47.9, R06 §58.9, R07 §80.9, R08 §69.9,
+  R09 §10.8;
+- documents that cite R-0063 or R-0066: checked. They cite the identifier or
+  the short name, never the venue. "Uncovering the Hidden Threat" in R05 and
+  DEC-016 is the preprint title; the published title is in the registry.
+
+Not done:
+
+- the seven sources still at abstract level (R-0123, R-0124, R-0131, R-0139,
+  R-0143, R-0145, R-0150);
+- `DETECTOR-VALIDATION-PROTOCOL.md`: the shortcut control (R-0128, R-0129) and
+  the set of lightly polished human texts (R-0130, R-0132) are supported by
+  the reading. Adding them changes a protocol, so it is left to the owner.
+
 ### Potentially Affected Areas
 
 02-research, 03-scientific-specification, 05-validation.
@@ -592,4 +610,4 @@ abstracts were read:
 
 ### Status
 
-PENDING
+IN_PROGRESS

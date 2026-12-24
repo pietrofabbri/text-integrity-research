@@ -146,8 +146,8 @@ one being silently "fixed" — see
 
 # 6. Current state snapshot (2026-09-15, updated)
 
-- **Research**: 150 sources registered (`R-0001`–`R-0150`; `R-0122`–`R-0150`
-  added 2026-12-24 at abstract level, see `DCQ-009`) across **nine**
+- **Research**: 154 sources registered (`R-0001`–`R-0154`; `R-0122`–`R-0154`
+  added 2026-12-24; seven of them read only as abstracts, see `DCQ-009`) across **nine**
   domains, R01–R09 — R09 (Local Deployment Feasibility Research) was
   confirmed 2026-09-12 (`DECISION-LOG.md` DEC-013); each domain document
   has a populated "Literature Findings" section.
@@ -248,13 +248,13 @@ one being silently "fixed" — see
   `RESOLVED` (per DEC-022 and DEC-024 in Tranche 4); `Q-008` is `PARTIALLY RESOLVED`
   (storage budget resolved by R09/DEC-013, quality/robustness tracked in
   KB-013/KB-014); 7 remain `Status: OPEN`.
-- **Knowledge backlog**: 15 items (`KB-001`–`KB-015`); `KB-001` through `KB-006`
+- **Knowledge backlog**: 16 items (`KB-001`–`KB-016`); `KB-001` through `KB-006`
   are `INCORPORATED` following the formalization of 04-architecture (Tranches 1-4);
-  `KB-007` through `KB-015` remain `TRIAGED` with dedicated research and propagation
+  `KB-007` through `KB-016` remain `TRIAGED` with dedicated research and propagation
   updates.
-- **Documentation change queue**: 8 items (`DCQ-001`–`DCQ-008`); `DCQ-001` is
-  `PENDING`; 6 (`DCQ-002`–`DCQ-004`, `DCQ-006`–`DCQ-008`) are `IN_PROGRESS`
-  with their specification and/or architecture portions executed; 1 (`DCQ-005`)
+- **Documentation change queue**: 9 items (`DCQ-001`–`DCQ-009`); `DCQ-001` is
+  `PENDING`; 7 (`DCQ-002`–`DCQ-004`, `DCQ-006`–`DCQ-009`) are `IN_PROGRESS`
+  with part of their updates executed; 1 (`DCQ-005`)
   is `VERIFIED`.
 - **Cross-area audit**: `POST-INVENTORY-QUEUE.md` Q001 (the 18-point
   04→10 consistency audit) is `COMPLETE` — see

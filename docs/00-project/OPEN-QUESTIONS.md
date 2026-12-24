@@ -221,6 +221,12 @@ by language (INFERENCE). In Czech, R-0133 finds no bias against non-native
 speakers, unlike R-0022 in English: a bias measured in one language should
 not be assumed in another. No threshold can be derived from these abstracts.
 
+After reading the texts (R05 §47.9; R-0123 and R-0124 still unread): R-0122
+does not include Italian. R-0125 gives good Italian results on news. The poor
+Italian result of R-0126 probably comes from training data without human
+Italian texts: before a threshold is set for a language, the balance of the
+data in that language must be checked. No threshold follows.
+
 ---
 
 ## Q-005 — What is the optimal representation of minimality?
