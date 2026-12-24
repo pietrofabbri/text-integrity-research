@@ -45,7 +45,7 @@ The unit is the document. Intervals are exact 95% intervals.
 | Altered documents that were flagged | 11 of 11 | 100% | 71.5% to 100% |
 | Documents without such alterations that were flagged by mistake | 1 of 3 | 33% | 0.8% to 90.6% |
 
-**How to read this.** With 11 documents out of 11, the data are still compatible with a tool that misses more than one altered document in four. With only three controls, almost nothing is known about the rate of false alarms.
+**How to read this.** With 11 documents out of 11, the data are still compatible with a tool that misses more than one altered document in four. With only three controls, almost nothing is known about the rate of false alarms. One of the three was an unchanged copy, which is an easy case.
 
 Single changes, as counts only, because changes in the same document are not independent:
 
@@ -69,7 +69,7 @@ One structural `FAIL`, in the Russian document, came from the cut ending and is 
 - **It does not check names, quotations or sources.** A changed surname passes.
 - **It does not know what a number refers to.** If two people swap their figures, the check can pass.
 - **It does not read every number.** Number words made of several parts are read only up to 99 and in five languages. Japanese and Chinese numerals, and expressions such as "last week", are not read.
-- **It does not cover all 13 target languages equally.** Some word lists are missing, and none was checked by native speakers.
+- **It does not cover all 13 target languages equally.** Some word lists are missing, and those for negation and obligation were not checked by native speakers.
 - **It does not say whether a text was written by AI**, and it does not look for watermarks.
 - **It does not judge quality or truth.** If the original is wrong, the tool does not know.
 

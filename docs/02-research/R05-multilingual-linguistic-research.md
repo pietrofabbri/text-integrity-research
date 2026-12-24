@@ -580,10 +580,12 @@ here is a requirement (`DEC-009`).
   Italian are caught only about half of the time (R-0125†). One participant
   reports 76.83% on texts shorter than 128 tokens, mostly missed machine text
   (R-0154†).
-- **Italian, mixed sources.** In a multilingual task nearly every system stops
-  at 52.9% on Italian (R-0126). The two results are not in contradiction: the
-  first has training data in Italian news, the second tests transfer. Both are
-  kept.
+- **Italian, a warning.** In a multilingual task nearly every system stops at
+  52.9% on Italian news (R-0126). That is exactly the share of machine texts in
+  the test, and the training data held no human Italian text. INFERENCE: the
+  systems probably called every Italian text machine-written. The figure shows
+  what unbalanced training data does to one language; it does not measure how
+  hard Italian is.
 - **Eight languages under attack.** The benchmark R-0122 covers English,
   Chinese, Spanish, Arabic, French, Russian, Portuguese and German. **It does
   not cover Italian, Japanese, Polish, Dutch, Turkish or Indonesian.** Moving a

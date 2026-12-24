@@ -424,8 +424,9 @@ follows. The item remains `TRIAGED`. Next: read R-0125 and R-0122 in full.
 
 R-0122 and R-0125 are read. R-0122 does not cover Italian, Japanese, Polish,
 Dutch, Turkish or Indonesian. For Italian there is now a dedicated task on
-news (R-0125) and one figure on short texts (R-0154); outside news, transfer
-is poor (R-0126). R-0123 and R-0124 remain unread. The item remains
+news (R-0125) and one figure on short texts (R-0154); the poor
+Italian result of R-0126 probably reflects training data without human Italian
+texts. Outside news nothing was found for Italian in this pass. R-0123 and R-0124 remain unread. The item remains
 `TRIAGED`.
 
 ---

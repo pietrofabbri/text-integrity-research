@@ -521,6 +521,7 @@ here is a requirement (`DEC-009`).
   controlled, a surface-only model falls from 0.884 to 0.528, and existing
   detectors lose 0.10 to 0.29 on average (R-0129†). The two studies measure
   different things, but both show that a benchmark score can be inflated.
+  A possible third case is Italian in R-0126 (R05 §47.9).
 - **Polished text.** Detectors tuned to 1% to 8% false positives on untouched
   human text flag far more once the text is lightly polished: 40.87% for one
   detector, 32% to 65% for three commercial ones with one polishing model

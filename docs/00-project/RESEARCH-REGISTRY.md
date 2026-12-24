@@ -7526,8 +7526,8 @@ and 0.178 in the text: recorded as inconsistent, not resolved.
 
 ### Relevance
 
-First shared task found on detection in Italian, a project target. Compare
-R-0126, where Italian on mixed sources gives much lower results.
+First shared task found on detection in Italian, a project target. The much
+lower Italian result of R-0126 is probably due to its training data.
 
 ### Potential Project Impact
 
@@ -7575,15 +7575,21 @@ German, Spanish, Dutch, Chinese, Japanese, Russian and Arabic.
 Overview of a shared task on binary detection, with a monolingual English
 subtask (36 teams) and a multilingual subtask (27 teams).
 
-Full text (arXiv 2501.11012v2, 2026-12-24; AUTHOR-REPORTED): Best macro-F1:
-83.07 in English (baseline 73.42) and 79.16 in the multilingual subtask
-(baseline 74.16, passed by seven teams only). On the 5,296 Italian test
-texts nearly every system stops at an accuracy of 52.9%, and one reaches
-78.3%. The authors' prose calls the Italian results competitive; their Table
-11 does not support that reading, so the discrepancy is recorded here. For
-the top team accuracy is 88.3 in German, 89.5 in Spanish, 82.2 in Dutch,
+Full text and the appendix tables on data (arXiv 2501.11012v2, 2026-12-24;
+AUTHOR-REPORTED): Best macro-F1: 83.07 in English (baseline 73.42) and 79.16
+in the multilingual subtask (baseline 74.16, passed by seven teams only).
+For the top team accuracy is 88.3 in German, 89.5 in Spanish, 82.2 in Dutch,
 94.2 in Chinese and 77.0 in Japanese (600 texts). Several teams lose 8 to 15
 points when the generator is given better prompts.
+
+**Italian needs care.** The 5,296 test texts are news from one source, with
+one generator. Nearly every system stops at an accuracy of 52.9%, and one
+reaches 78.3%. The authors' prose calls this competitive; their Table 11
+does not support that. INFERENCE: 52.9% is the share of machine texts in
+that test (2,800 of 5,296), and Table 13 lists no human Italian text in the
+training data, so most systems probably label every Italian text as
+machine-written. The result would then measure a gap in the training data,
+not the difficulty of Italian.
 
 ### Methodology
 
@@ -7591,7 +7597,7 @@ Shared task with common data and rankings.
 
 ### Limitations
 
-Full text read (main body; appendices not read). The arXiv version was read,
+Full text read (main body, and the data tables of the appendix). The arXiv version was read,
 not compared with the published one. Two classes only; possible leakage
 between public sources; overlap of the datasets is not analysed.
 

@@ -673,7 +673,7 @@ here is a requirement (`DEC-009`).
 |---|---|---|---|---|
 | R-0122 | 8, no Italian | 3,456,000 samples | attacks, length, refined text | non-commercial use |
 | R-0125† | Italian | 28,403 texts | Italian news | one domain; data terms not verified |
-| R-0126 | 15 in the test, Italian included | 5,296 Italian test texts | transfer across languages | two classes only |
+| R-0126 | 15 in the test, Italian included | 5,296 Italian test texts | comparison across languages | no human Italian text in the training data |
 | R-0129† | not established | 1,260 texts | shortcut control | small |
 | R-0130 | English | 14.7K from 300 human texts | lightly polished text | few source texts |
 | R-0134 | Chinese, English | 847k texts | calibration of false positives | two languages |

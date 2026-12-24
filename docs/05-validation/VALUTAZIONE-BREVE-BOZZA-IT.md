@@ -48,7 +48,7 @@ I documenti erano in nove lingue: cinque in italiano, due in inglese e uno per c
 
 **Che cosa vuol dire l'ultima colonna?** Con così pochi documenti il valore vero può essere diverso da quello visto. La colonna dice tra quali valori può stare, con un metodo che sbaglia al massimo 5 volte su 100.
 
-Quindi 11 su 11 non vuol dire "non sbaglia mai". Con questi dati non si può escludere che gli sfugga più di un documento su quattro. Sui falsi allarmi sappiamo ancora molto poco.
+Quindi 11 su 11 non vuol dire "non sbaglia mai". Con questi dati non si può escludere che gli sfugga più di un documento su quattro. Sui falsi allarmi sappiamo ancora molto poco: i documenti erano tre, e uno era una copia identica dell'originale, cioè un caso facile.
 
 Guardiamo anche le singole modifiche:
 

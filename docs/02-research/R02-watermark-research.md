@@ -593,7 +593,7 @@ here is a requirement (`DEC-009`).
   about 90% to about 10% (R-0152). Tokenization mismatch at 100 tokens touches
   10% to 18% of texts, with one model per language (R-0144).
 
-These readings close two items of §37.5: the cross-lingual audit (R-0151) and
-the tokenization paper (R-0144) are now read, as is BanglaLorica (R-0152).
+Of the four unread papers in §37.5, item 4, three are now read: R-0144, R-0151
+and R-0152. WaterMax is not.
 
 **Still unread:** R-0139, R-0143, R-0145.

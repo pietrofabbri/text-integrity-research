@@ -508,8 +508,8 @@ tool, so their figures must be rechecked before any normative use. Nothing
 here is a requirement (`DEC-009`).
 
 - **A threshold is local.** With the threshold unchanged, mean detection falls
-  below 70% in 16 of 18 cases for instruction-tuned models, although the
-  signal is still separable in 197 of 198 (R-0151). A failed detection may be a
+  below 70% in 16 of 18 cases for instruction-tuned models, although
+  separation without a threshold stays above chance in 197 of 198 (R-0151). A failed detection may be a
   calibration failure, not an absent mark.
 - **Detection without the key** (§43.2) is possible in one design, with an AUC
   from 0.83 to above 0.99 by scheme. It needs reference texts from the
