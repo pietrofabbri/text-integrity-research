@@ -591,10 +591,12 @@ Done, only with sources whose text was opened:
   the short name, never the venue. "Uncovering the Hidden Threat" in R05 and
   DEC-016 is the preprint title; the published title is in the registry.
 
+Third pass (2026-12-24): the last seven sources are read (R-0123, R-0124,
+R-0131, R-0139, R-0143, R-0145, R-0150) and added to the same sections. The
+figures first taken through an extraction tool were rechecked in the PDFs.
+
 Not done:
 
-- the seven sources still at abstract level (R-0123, R-0124, R-0131, R-0139,
-  R-0143, R-0145, R-0150);
 - `DETECTOR-VALIDATION-PROTOCOL.md`: the shortcut control (R-0128, R-0129) and
   the set of lightly polished human texts (R-0130, R-0132) are supported by
   the reading. Adding them changes a protocol, so it is left to the owner.

@@ -718,17 +718,15 @@ assumption (RESEARCH-MAP.md §31).
 
 ## 80.9 Update of 2026-12-24 — Lessons for Evaluation Design
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **Control for shortcuts.** A model that sees only surface form is a cheap
   baseline: if it scores well, the benchmark is not measuring authorship
-  (R-0128†, R-0129†).
+  (R-0128, R-0129).
 - **Test away from the training data.** A score measured inside one benchmark
-  collapsed on another (R-0128†).
+  collapsed on another (R-0128).
 - **State the operating point.** An average score hides behaviour at low
   false-positive rates: the best statistical detector of R-0122 falls from 70
   to 57 when the false-positive rate is fixed at 1%.
@@ -736,7 +734,7 @@ here is a requirement (`DEC-009`).
   (R-0151).
 - **A bound has conditions.** The conformal guarantee needs texts like the
   calibration ones (R-0134).
-- **Record generator versions and splits.** They change results (R-0127†) and
+- **Record generator versions and splits.** They change results (R-0127) and
   their absence blocks replication (R-0135).
 
 **INFERENCE:** the first and the last points could also apply to this

@@ -7254,20 +7254,18 @@ claim below therefore comes from an abstract, is AUTHOR-REPORTED, and must
 be checked against the full text before a normative document relies on it.
 'Not stated in the abstract' does not mean absent from the paper.
 
-**Reading update (2026-12-24, second pass).** 22 of the 29 texts have now
-been opened. arXiv versions were read where they exist; the others were
-consulted at the publisher. The Status line of each entry states the level:
+**Reading update (2026-12-24, third pass).** All 29 texts have now been
+opened, on arXiv or at the publisher. The Status line of each entry states
+the level:
 
 - *full text read (main body)*: read from introduction to conclusion,
-  appendices excluded (R-0122, R-0126, R-0130, R-0132 to R-0135, R-0138,
-  R-0140, R-0142, R-0144, R-0146, R-0149);
+  appendices excluded (R-0122 to R-0124, R-0126, R-0130 to R-0135, R-0138 to
+  R-0140, R-0142 to R-0146, R-0149, R-0150);
 - *main results read in part*: method, main tables and limitations (R-0136,
   R-0141, R-0147, R-0148);
-- *full text consulted through an extraction tool*: a language model answered
-  precise questions on the publisher's PDF; figures must be rechecked before
-  any normative use (R-0125, R-0127, R-0128, R-0129, R-0137);
-- *claims at abstract level only*: text still not read (R-0123, R-0124,
-  R-0131, R-0139, R-0143, R-0145, R-0150).
+- *figures rechecked in the text*: first consulted through an extraction tool;
+  every figure cited here was then found in the publisher's PDF, the rest was
+  not read line by line (R-0125, R-0127, R-0128, R-0129, R-0137; also R-0154).
 
 Reading a text does not verify its results: every figure stays
 AUTHOR-REPORTED. No code or dataset was opened. R-0151 to R-0154 were added in
@@ -7382,13 +7380,35 @@ Large bilingual dataset with several generators and domains. It includes AI
 passages placed inside human-written texts, and deliberately deceptive
 ghostwriting scenarios.
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): human texts from
+seven domains, all older than 2021, and eight generators. Some texts are
+fully generated; in the "fusion" texts up to half of the segments are
+replaced. The best trained baseline (a fine-tuned RoBERTa) reaches a macro
+F1 of 0.892 and a false-positive rate of 0.047 on three classes.
+
+Without training, Binoculars scores F1 0.674 when fusion texts are included
+and 0.892 when they are not; Fast-DetectGPT 0.676 and 0.859. A single score
+therefore does not separate mixed texts from human ones. On German
+parliamentary text Binoculars has a false-positive rate of 0.140, a trained
+model 0.043.
+
+A classifier that sees only surface features reaches 0.706. Cleaning the
+texts lowered the F1 of a simple classifier by 0.238 on average: before it,
+the classifier was reading superficial traces. Ten people judged 20 texts:
+by majority they called every partly generated text human. The authors warn
+against punitive use.
+
 ### Methodology
 
-Dataset construction.
+Dataset construction; zero-shot and trained baselines; surface-feature
+check; small human evaluation.
 
 ### Limitations
 
-Abstract read, full text not read. The abstract reports no detector result.
+Full text read (main body; appendices not read). Zero-shot thresholds were
+fitted on the same domains, so those figures are a best case. The human
+evaluation is small. The number of texts per domain is given only in a
+figure. The paper is not consistent on the size of one of its models.
 
 ### Relevance
 
@@ -7401,11 +7421,12 @@ Research (R05, R08)
 
 ### Reproducibility
 
-Unknown (release terms not stated in the abstract)
+Partial (dataset linked on HuggingFace, not opened; licences differ by
+source, some non-commercial; German news removed for licence reasons)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7441,15 +7462,28 @@ text in Polish: human fragments from 6 domains, 8 generators, over 462K
 generated texts. General-purpose classifiers generalize well to new
 generators but struggle on genres absent from training (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): the eight generators
+are open models. After filtering, which discards 30% to 40% of the generated
+texts, the balanced set holds 64,538 texts, with length matched between the
+two classes.
+
+The best classifier (Gemma 2B, fine-tuned) reaches an accuracy of 0.969 on
+known generators, 0.968 on a generator absent from training and 0.868 on
+domains absent from training (news and parliament). For BERT the figures are
+0.898, 0.899 and 0.759. The loss comes from the change of domain, not of
+generator.
+
 ### Methodology
 
-Dataset construction and preliminary classifier experiments.
+Dataset construction and three trained classifiers, tested on known data, an
+unseen generator and unseen domains.
 
 ### Limitations
 
-Abstract read, full text not read. Experiments are described by the authors
-as preliminary. The "first" claim is theirs; compare R-0052, an earlier
-Polish shared-task system.
+Full text read (main body; appendices not read). Only accuracy is reported,
+no false-positive rate. The authors suggest that Polish may be easier
+because the models write it less well. The "first" claim is theirs; compare
+R-0052, an earlier Polish shared-task system.
 
 ### Relevance
 
@@ -7462,11 +7496,12 @@ Research (R05, R08)
 
 ### Reproducibility
 
-Partial (described as open; licence not checked)
+Partial (data on Zenodo, DOI 10.5281/zenodo.18919631; licence not checked,
+data not opened)
 
 ### Status
 
-PARTIALLY_RELEVANT — record verified, claims at abstract level only
+PARTIALLY_RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -7519,8 +7554,8 @@ Shared task with common data and rankings; two sub-tasks.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. One domain. Licence of the data not
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. One domain. Licence of the data not
 found. The false-positive rate of the second system is 0.0176 in the table
 and 0.178 in the text: recorded as inconsistent, not resolved.
 
@@ -7539,7 +7574,7 @@ Partial (task website desegma.github.io; data terms not verified)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7665,8 +7700,8 @@ family.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. Measures drift of the generating
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. Measures drift of the generating
 models, not drift of the detectors themselves.
 
 ### Relevance
@@ -7684,7 +7719,7 @@ Available (code linked at github.com/happy-Moer/EvoBench; not opened)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7735,8 +7770,8 @@ Surface-feature classifiers and controlled reformatting on three benchmarks.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. English only. Three benchmarks.
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. English only. Three benchmarks.
 Causal effects are described as partial and detector-specific.
 
 ### Relevance
@@ -7754,7 +7789,7 @@ Unknown (no code link found)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7803,8 +7838,8 @@ Decomposition of detection signals; controlled benchmark.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. Small benchmark; the authors state
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. Small benchmark; the authors state
 that not every shortcut is removed.
 
 ### Relevance
@@ -7822,7 +7857,7 @@ Unknown (not established)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -7919,7 +7954,7 @@ AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English.
 
 ### Claims Relevant to Project
 
@@ -7929,15 +7964,27 @@ records had decision accuracy 19.8 points higher than with a score alone and
 11.3 points higher than with score plus explanation; overtrust when the
 detector was wrong was 17.8 and 18.3 points lower (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): 90 participants were
+kept, 30 per group, each judging the same 18 texts. Accuracy was 54.3% with
+a score alone, 62.8% with score and explanation, 74.1% with evidence
+records. People trusted a wrong detector in 64.4%, 65.0% and 46.7% of cases.
+
+False accusations were 23.3%, 33.3% and 17.8%: adding a generic explanation
+to the score raised accuracy but did not lower false accusations. An audit
+found 79 of 90 evidence records (87.8%) fully in order. The authors'
+detector has a mean accuracy of 83.93, the best baseline 77.78.
+
 ### Methodology
 
-Position, system (AGENT-XTrust) and controlled user study.
+Position, system (AGENT-XTrust), detector benchmark on three domains and
+four generators, evidence audit, controlled user study with separate groups.
 
 ### Limitations
 
-Abstract read, full text not read. The evaluated system is the authors' own.
-The study compares complete interface packages, so the effect of a single
-element is not isolated.
+Full text read (main body; appendices not read). The evaluated system is the
+authors' own. Each group saw a different detector as well as a different
+interface, so the effect of the evidence alone is not isolated. Unedited
+texts only; 18 items.
 
 ### Relevance
 
@@ -7950,11 +7997,11 @@ Architecture (REPORTING-ARCHITECTURE); Scientific Specification
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (code linked at github.com/leejamesss/AGENT-XTrust; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8349,8 +8396,8 @@ a simplified edit channel.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. One domain, one main model of 6.7
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. One domain, one main model of 6.7
 billion parameters. The bound is proven for the simplified channel; for
 realistic paraphrase it is an estimate. The authors state that the barrier
 appears at negligible distortion, not at deployed budgets.
@@ -8371,7 +8418,7 @@ github.com/phx0i/provenance-horizon, not opened)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 
@@ -8467,7 +8514,7 @@ WATERMARKING, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English, plus one Chinese-to-English translation task.
 
 ### Claims Relevant to Project
 
@@ -8476,13 +8523,25 @@ method performs consistently across entropy levels, detectability trades off
 with output quality, and common non-adversarial user operations
 substantially degrade the signal.
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): the eight methods
+were first tuned to find 98% of marked texts at a false-positive rate of 1%
+on ordinary web text. With the same settings, average detection over the
+seven tasks falls to between 28.6% and 57.5%. In translation, mathematics
+and code single methods range from 1.5% to 53%.
+
+After ordinary requests to a second model, detection is 2.6% to 49.4% for a
+summary, 2.8% to 59.8% for bullet points and 1.0% to 20.0% when only the
+code is kept (Qwen2.5-14B). No method keeps quality in every task.
+
 ### Methodology
 
 Benchmark with hyper-parameter search on an anchored dataset.
 
 ### Limitations
 
-Abstract read, full text not read. Figures are not in the abstract.
+Full text read (main body; appendices not read). Three simulated user
+operations and few models. One results table prints the same method name
+twice.
 
 ### Relevance
 
@@ -8499,7 +8558,7 @@ Available (code and data linked in the abstract; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8731,7 +8790,7 @@ WATERMARKING, SEMANTIC-PRESERVATION
 
 ### Languages
 
-Not stated in the abstract.
+English (INFERENCE from the datasets; not stated).
 
 ### Claims Relevant to Project
 
@@ -8740,14 +8799,27 @@ Detection rates are 7.7%-24.2% with default parameters, against more than
 90% in narrative tasks; tuning for detection lowers helpfulness by
 24.6%-32.5% (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): Llama 3 8B, five
+types of clinical note, first 200 tokens of each output. Tuning raises
+detection to between 72.7% and 93.0% for the three methods that respond to
+it. The helpfulness loss of 24.6% to 32.5% is judged by a language model; a
+traditional formula gives 4.7% to 11.8%.
+
+In the outputs judged less helpful despite high automatic accuracy, proper
+nouns fell by 20.9% and generic nouns rose by 12.4%. The authors consider
+the content still accurate but less specific.
+
 ### Methodology
 
 Task-based evaluation of accuracy, style and readability.
 
 ### Limitations
 
-Abstract read, full text not read. One domain. Shares authors with R-0142,
-so it is not independent corroboration.
+Full text read (main body; appendices not read). One domain and one main
+model. The abstract gives 7.7% as the lowest default detection rate, a table
+gives 4.0% for one note type. The averages include two methods that detect
+almost nothing. Three health professionals checked 120 items, for one method
+only. Shares authors with R-0142, so it is not independent corroboration.
 
 ### Relevance
 
@@ -8760,11 +8832,11 @@ Research (R02, R03, R07)
 
 ### Reproducibility
 
-Unknown (not stated in the abstract)
+Partial (code linked at github.com/rochanaph/style-eval-wllm; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -8857,7 +8929,7 @@ WATERMARKING, AI-DETECTION, EVALUATION
 
 ### Languages
 
-Not stated in the abstract.
+English (INFERENCE from the datasets; not stated).
 
 ### Claims Relevant to Project
 
@@ -8866,13 +8938,29 @@ altered text. No detector is best in all scenarios; automatic detectors do
 better on short text, watermark detectors do better against the word-level
 attack.
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): on texts of fewer
+than 100 words watermarks are detected in less than 10% of cases, with one
+exception (about 60% for UPV on the smallest model); above 450 words in more
+than 90%. The trained detector MAGE finds 86% to 98% of the short texts, the
+zero-shot detector Binoculars 55% to 80%.
+
+Replacing letters with look-alikes defeats almost every detector. Against
+misspellings four watermarks hold and the automatic detectors fail. Against
+paraphrase only MAGE holds.
+
 ### Methodology
 
-Six sizes of Qwen2.5, three obfuscation methods, two datasets.
+Qwen2.5 in six sizes (1.5B to 72B), six watermarks, two automatic detectors,
+three alterations; 1,066 short and 1,035 long prompts.
 
 ### Limitations
 
-Abstract read, full text not read. One model family; single author.
+Full text read (main body; appendices not read). No human-written text was tested
+(the unmarked texts were generated too), so there is no false-positive rate
+on human writing: a detector that calls everything
+generated would score well. One watermark (TS) also flags texts without a
+mark, so its robustness is partly an artefact. Most results are readable
+only from plots. One model family; single author.
 
 ### Relevance
 
@@ -8889,7 +8977,7 @@ Unknown (not stated in the abstract)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -9200,7 +9288,7 @@ MULTILINGUAL, EVALUATION
 
 ### Languages
 
-Five language families; the abstract does not list the languages.
+English, Tamil, Indonesian, Swahili, Chinese.
 
 ### Claims Relevant to Project
 
@@ -9208,14 +9296,22 @@ GPTQ and mixed-precision variants at three low-bit settings. A suitable
 calibration language is generally beneficial, but the effect varies with
 bit-width, target language and task difficulty (AUTHOR-REPORTED).
 
+Full text (publisher PDF, 2026-12-24; AUTHOR-REPORTED): at 4 bits,
+calibrating on the target language keeps perplexity within about 10% of the
+unquantized model. The advantage over other calibration grows at 3 and above
+all at 2 bits (one case: 6.7%, 21.1%, 96.8% lower perplexity). Gains on
+downstream tasks are rarely substantial. Closeness between two languages
+does not predict whether calibration carries over.
+
 ### Methodology
 
-Perplexity and downstream tasks.
+GPTQ and two mixed-precision methods at 2, 3 and 4 bits; three models of
+about 8 billion parameters; perplexity and two downstream tests.
 
 ### Limitations
 
-Abstract read, full text not read. Low-bit settings only; the abstract does
-not compare with full precision by language.
+Full text read (main body; appendices not read). No Italian. No llama.cpp
+format. Three small models; correlations are weak.
 
 ### Relevance
 
@@ -9228,11 +9324,12 @@ Research (R09); Architecture (quantization defaults)
 
 ### Reproducibility
 
-Available (code linked in the abstract; not opened)
+Partial (code linked at
+github.com/rafifpriyo/multilingual-calibration-study; not opened)
 
 ### Status
 
-RELEVANT — record verified, claims at abstract level only
+RELEVANT — record verified, full text read (main body)
 
 ---
 
@@ -9432,8 +9529,9 @@ PARTIALLY_RELEVANT — existence and dates verified on the Commission's pages, t
 ### Citation
 
 Federico Borazio, Giacomo De Luca, Daniele Pasquini, Danilo Croce, Roberto
-Basili. Paper of the UniTor team at the DeSegMa-IT task, Proceedings of
-EVALITA 2026, paper 10 (exact title and pages TO BE VERIFIED).
+Basili. "UniTor at DeSegMa-It: Analyzing Supervision and Encoder
+Representations for Italian Machine-Generated Text Detection." Proceedings
+of EVALITA 2026, February 2026, pp. 78-95.
 
 ### Source
 
@@ -9465,8 +9563,8 @@ Fine-tuned encoder models, with extra training data and an error analysis.
 
 ### Limitations
 
-Full text consulted through an extraction tool, not line by line: recheck
-every figure before any normative use. In the training data human texts are
+Figures rechecked in the publisher's PDF (2026-12-24, third pass); the rest
+of the text was not read line by line. In the training data human texts are
 about twice as long as machine texts, so length may act as a shortcut
 (compare R-0129). Some figures in the paper are not consistent with each
 other.
@@ -9485,7 +9583,7 @@ Unknown (not established)
 
 ### Status
 
-RELEVANT — record verified, full text consulted through an extraction tool
+RELEVANT — record verified, figures rechecked in the text
 
 ---
 

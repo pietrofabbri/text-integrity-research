@@ -1,7 +1,7 @@
 # Un testo modificato conserva i suoi dati? Valutazione breve
 
 **Stato:** BOZZA, non pubblicata. Se e dove pubblicarla lo decide il proprietario del progetto.
-**Versione:** 0.1
+**Versione:** 0.2 (aggiunti gli studi letti il 24 dicembre; i risultati della prova sono gli stessi)
 **Data:** 24 dicembre 2026
 **Fonte:** solo risultati già presenti in questa repo. È la versione semplice di `SHORT-EVALUATION-DRAFT.md`. Se i due testi non coincidono, vale quello inglese.
 
@@ -27,6 +27,8 @@ Lo abbiamo provato su 14 documenti che non aveva mai visto. In 11 era stato camb
 Lo strumento lavora sul computer, senza inviare i testi a nessuno. Con gli stessi testi dà sempre la stessa risposta.
 
 Se dice che va bene, vuol dire: "non ho trovato cambiamenti tra quelli che so cercare". Non vuol dire: "il testo è giusto".
+
+Accanto alla risposta c'è l'elenco delle differenze trovate. Serve a chi legge, che controlla e decide.
 
 # 3. Come lo abbiamo provato
 
@@ -54,7 +56,7 @@ Guardiamo anche le singole modifiche:
 
 - **Cifre, date e somme:** 24 cambiate, 24 trovate.
 - **Parole come "almeno":** 8 cambiate, 7 trovate. Ne è sfuggita una, in olandese.
-- **Modifiche solo di forma,** per esempio "24" al posto di "ventiquattro": 22 in tutto. In 18 casi lo strumento ha capito che il dato era lo stesso. In 4 ha dato un falso allarme, sempre nello stesso documento.
+- **Modifiche solo di forma,** che non cambiano il dato: 22 in tutto. In 18 casi lo strumento non ha segnalato nulla, ed era giusto. In 4 ha dato un falso allarme, sempre nello stesso documento: per esempio "24" al posto di "ventiquattro".
 
 Altre 12 modifiche erano di un tipo che la versione provata non doveva controllare, per esempio un nome cambiato. Non le abbiamo contate come errori.
 
@@ -72,8 +74,18 @@ Altre 12 modifiche erano di un tipo che la versione provata non doveva controlla
 
 # 6. I limiti di questa prova
 
-- I documenti sono solo 14, tutti scritti da un'intelligenza artificiale. Nessuno è di un autore umano.
+- I documenti sono solo 14, tutti scritti dalla stessa intelligenza artificiale. Nessuno è di un autore umano. Con altri tipi di testo il risultato può cambiare.
 - Fuori dall'italiano c'erano solo uno o due documenti per lingua: non si può dire come va in ogni lingua.
 - Chi ha scritto il programma, un'intelligenza artificiale, ha anche fatto la prova e contato i risultati. L'elenco delle modifiche invece veniva da fuori.
 - Nessun altro ha ripetuto la prova.
 - Non avevamo fissato un voto minimo. Il risultato quindi descrive, non promuove.
+
+# 7. Che cosa aggiungono gli studi recenti
+
+I numeri qui sotto sono quelli dichiarati dagli autori degli studi. Nessuno di loro ha provato questo strumento.
+
+- **Un voto automatico può non vedere una perdita.** Due studi, con autori in comune, hanno guardato testi medici generati con un marchio nascosto. Non erano testi modificati, ma il problema è simile. Nel primo, un'intelligenza artificiale usata come giudice trovava i testi meno corretti di circa l'11%, ma i voti automatici quasi non cambiavano. Nel secondo, alcuni testi con un voto alto erano meno utili: avevano il 20,9% di nomi propri in meno e più parole generiche. Per gli autori il contenuto restava corretto. Da qui ricaviamo due cose: è utile controllare i dati uno per uno, e servirebbe anche un controllo dei nomi, che il nostro strumento non ha.
+- **Un buon risultato su un tipo di testo può non valere per un altro.** I programmi che riconoscono i testi scritti da un'intelligenza artificiale in polacco perdono dieci punti o più quando cambia il tipo di testo. Fanno un lavoro diverso dal nostro, ma la prudenza vale anche per i nostri 14 documenti.
+- **Alle persone servono le prove, non solo un verdetto.** In uno studio, 90 persone dovevano capire se un testo era scritto da un'intelligenza artificiale. Con il solo punteggio rispondevano bene nel 54,3% dei casi. Con le prove da guardare, nel 74,1%. I gruppi però usavano anche programmi diversi: il merito può non essere tutto delle prove.
+
+Gli studi sono nel registro della repo con i codici R-0142, R-0143, R-0124 e R-0131.

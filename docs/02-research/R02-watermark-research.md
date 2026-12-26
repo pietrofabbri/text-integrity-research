@@ -566,15 +566,13 @@ is thin for most of the project's 13 target languages.
 
 ## 37.6 Update of 2026-12-24 — Short Text, Spoofing, Damage to Facts
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **Short text.** At 100 tokens and a false-positive rate of 1%, a common
   watermark is found in 99% of unedited financial texts, 86% after light
-  edits and 14% to 27% after one paraphrase (R-0137†). On medical summaries of
+  edits and 14% to 27% after one paraphrase (R-0137). On medical summaries of
   fewer than 100 tokens detection varies from 57% to 9% with the model
   (R-0142).
 - **Spoofing.** A model trained on the output of a watermarked model imitates
@@ -584,6 +582,14 @@ here is a requirement (`DEC-009`).
 - **Damage to facts.** On medical models watermarking lowers judged accuracy
   by about 11% on average, while automatic consistency metrics barely move
   (R-0142). A clean metric is not evidence that facts survived.
+- **Loss of detail.** In clinical outputs judged less helpful despite high
+  automatic accuracy, proper nouns fell by 20.9% and generic nouns rose by
+  12.4%. The authors consider the content still accurate (R-0143; it shares
+  authors with R-0142).
+- **Ordinary use.** Eight methods tuned to find 98% of marked texts find
+  28.6% to 57.5% on average over seven tasks. A summary or a list of bullet
+  points made by another model can bring detection down to 3% (R-0139). On
+  clinical notes default settings find 4% to 24% (R-0143).
 - **Removal.** One class of attack, the random walk, succeeds in 26% of cases
   and in 10% when quality must be kept (R-0138). This limits what R-0096
   implies in practice; it says nothing on paraphrase or translation.
@@ -595,5 +601,3 @@ here is a requirement (`DEC-009`).
 
 Of the four unread papers in §37.5, item 4, three are now read: R-0144, R-0151
 and R-0152. WaterMax is not.
-
-**Still unread:** R-0139, R-0143, R-0145.

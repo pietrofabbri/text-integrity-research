@@ -569,17 +569,15 @@ explicit, honestly-recorded gap rather than an assumption.
 
 ## 47.9 Update of 2026-12-24 — Italian and Other Languages
 
-Registered on 2026-12-24 (`DCQ-009`). Only sources whose text was opened are
-used; those known from the abstract alone are listed as unread. All figures
-are AUTHOR-REPORTED. Entries marked † were consulted through an extraction
-tool, so their figures must be rechecked before any normative use. Nothing
-here is a requirement (`DEC-009`).
+Registered on 2026-12-24 (`DCQ-009`). The text of every source
+used here was opened; the level of reading is in the registry. All figures are
+AUTHOR-REPORTED. Nothing here is a requirement (`DEC-009`).
 
 - **Italian, news.** In a dedicated shared task the best system reaches an
   accuracy of 0.946 with 0.5% false positives; models trained from scratch on
-  Italian are caught only about half of the time (R-0125†). One participant
+  Italian are caught only about half of the time (R-0125). One participant
   reports 76.83% on texts shorter than 128 tokens, mostly missed machine text
-  (R-0154†).
+  (R-0154).
 - **Italian, a warning.** In a multilingual task nearly every system stops at
   52.9% on Italian news (R-0126). That is exactly the share of machine texts in
   the test, and the training data held no human Italian text. INFERENCE: the
@@ -597,6 +595,13 @@ here is a requirement (`DEC-009`).
 - **Watermarks.** The audit R-0151 covers eight of the 13 target languages, not
   Italian or German.
 
-No threshold follows for any language, and no capability state changes.
+- **German.** On parliamentary text a zero-shot detector flags 14.0% of
+  human texts by mistake, a trained one 4.3% (R-0123). Texts that mix human
+  and generated passages are the hard case: with them the zero-shot F1 falls
+  from 0.892 to 0.674, for German and English together.
+- **Polish.** Trained classifiers hold on a generator never seen (0.969 to
+  0.968) and lose ten points or more on domains never seen (0.868). No
+  false-positive rate is given (R-0124). INFERENCE: a threshold may need to
+  change with the genre as well as with the language.
 
-**Still unread:** R-0123 (German), R-0124 (Polish).
+No threshold follows for any language, and no capability state changes.
